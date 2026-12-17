@@ -263,7 +263,7 @@ def build_all():
     ]
     for n in range(1, 9):
         h = f'<section class="lab" id="lab-{n}" data-lab="{n}"></section>'
-        m = f"> **交互式实验 4-{n}：{lab_names[n-1]}**  \n> 👉 [在离线交互版 HTML 中运行实验 4-{n}](chapter04.html#lab-{n})"
+        m = f"> **交互式实验 4-{n}：{lab_names[n-1]}**  \n> 👉 [在离线交互版 HTML 中运行实验 4-{n}](jev-chapter04.html#lab-{n})"
         raw_md = raw_md.replace(f"{{{{lab{n}}}}}", register(h, m))
 
     # Scenes
@@ -303,7 +303,7 @@ def build_all():
         '<button type="button" id="quiz-reset">重置自测进度</button></div>'
         '</section>'
     )
-    quiz_md = "*交互自测版见 [chapter04.html#quiz](chapter04.html#quiz)。以下为全部 15 道自测题与参考答案：*\n\n" + "\n\n".join(
+    quiz_md = "*交互自测版见 [jev-chapter04.html#quiz](jev-chapter04.html#quiz)。以下为全部 15 道自测题与参考答案：*\n\n" + "\n\n".join(
         f"{i}. **{q}**  \n   参考答案：{a}" for i, (q, a) in enumerate(QUIZ, 1)
     )
     raw_md = raw_md.replace("{{quiz}}", register(quiz_h, quiz_md))
@@ -347,12 +347,12 @@ def build_all():
     md_out = (
         "> **风柳骑士 · Knowledge Visualization（知识可视化）**  \n"
         "> 系列：**AI 决策模型深度研究（JEV / GEV · 第 04 / 06 章）**｜研究基准日期：2026 年 11 月 30 日  \n"
-        "> 交互阅读版：[打开离线交互 HTML（含 8 组实时模拟实验、30 场景检索库与 15 题自测）](chapter04.html)\n\n"
+        "> 交互阅读版：[打开离线交互 HTML（含 8 组实时模拟实验、30 场景检索库与 15 题自测）](jev-chapter04.html)\n\n"
     ) + raw_md
     for k, v in md_blocks.items():
         md_out = md_out.replace(k, v)
     assert "FLVBLOCK" not in md_out
-    (ROOT / "chapter04.md").write_text(md_out, encoding="utf-8")
+    (ROOT / "jev-chapter04.md").write_text(md_out, encoding="utf-8")
 
     # Convert to HTML5 + MathML
     fragment = subprocess.run(
@@ -494,10 +494,10 @@ def build_all():
         .replace("{{CUSTOM_JS}}", CUSTOM_JS)
     )
 
-    (ROOT / "chapter04.html").write_text(out_html, encoding="utf-8")
+    (ROOT / "jev-chapter04.html").write_text(out_html, encoding="utf-8")
     (ROOT / "index.html").write_text(out_html, encoding="utf-8")
-    print(f"Built chapter04.html & index.html ({len(out_html):,} chars, {len(nav_items)} TOC links)")
-    print(f"Built chapter04.md ({len(md_out):,} chars)")
+    print(f"Built jev-chapter04.html & index.html ({len(out_html):,} chars, {len(nav_items)} TOC links)")
+    print(f"Built jev-chapter04.md ({len(md_out):,} chars)")
 
 
 if __name__ == "__main__":

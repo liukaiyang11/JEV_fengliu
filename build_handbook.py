@@ -19,7 +19,7 @@ CHAPTERS = [
     {"num": "01", "short": "认知 · 技术定位", "label": "认知", "dir": "jev-chapter01", "file": "jev-chapter01.html", "quiz_total": 10},
     {"num": "02", "short": "原理 · 架构训练", "label": "原理", "dir": "jev-chapter02", "file": "jev-chapter02.html", "quiz_total": 12},
     {"num": "03", "short": "性能 · 评测选型", "label": "性能", "dir": "jev-chapter03", "file": "jev-chapter03.html", "quiz_total": 14},
-    {"num": "04", "short": "业务 · 商业价值", "label": "业务", "dir": "chapter04", "file": "chapter04.html", "quiz_total": 15},
+    {"num": "04", "short": "业务 · 商业价值", "label": "业务", "dir": "jev-chapter04", "file": "jev-chapter04.html", "quiz_total": 15},
     {"num": "05", "short": "生态 · 开源拆解", "label": "生态", "dir": "jev-chapter05", "file": "jev-chapter05.html", "quiz_total": 17},
 ]
 
