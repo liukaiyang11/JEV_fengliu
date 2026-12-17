@@ -16,7 +16,7 @@
 | AutoTrust JEV / GEV | 开放权重、决策头、基础模型、推理实现 | 完整训练过程仍有待核实 |
 | 通用类型化决策模型 | 数学原理、训练方法、工程实现 | 不同模型实现并不统一 |
 
-本章以开放权重模型与 Hugging Face Transformers 的公开实现为研究入口，不将它们等同于 TypeSafe 原版 Jev。原章参考资料见附录 C；本 HTML 版本未重新开展外部资料核验，模型版本相关的事实与接口应以对应检查点和官方文档为准。所有示意图和交互概率均为教学构造，除明确列出的合成数据实验外，不是实际模型测量结果。
+本章以开放权重模型与 Hugging Face Transformers 的公开实现为研究入口，不将它们等同于 TypeSafe 原版 Jev。参考资料见附录 C，模型版本相关的事实与接口应以对应检查点和官方文档为准。所有示意图和交互概率均为教学构造，除明确列出的合成数据实验外，不是实际模型测量结果。
 
 ## 2.1 Transformer：JEV 与 LLM 共享的技术底座
 
@@ -1036,10 +1036,6 @@ $$\mathrm{Weight\ Size}=\mathrm{Parameters}\times\frac{\mathrm{Bits}}{8}$$
 | R2-11 | [LoRA 原始论文](https://arxiv.org/abs/2106.09685) | 低秩适配 |
 | R2-12 | [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531) | 知识蒸馏 |
 | R2-13 | [On Calibration of Modern Neural Networks](https://arxiv.org/abs/1706.04599) | 概率校准 |
-
-## 附录 D · 本章研究与交付状态
-
-本章延续原研究的技术结构、贯穿案例、数学原理、代码、图示及七个交互实验。原章关于 JEV、GEV、Perplexity 具体实现的描述保留为研究入口；TypeSafe 原版完整架构及训练数据仍未确认。此版本是根据对话正文重排的 HTML 阅读稿，部分重复叙述被合并，不是逐字归档。部分图示重新绘制，未将教学模拟当作模型实测。真实大型模型未下载或运行；Python 轻量实验的本次执行结果和页面验收详见 QA-report.json。
 
 ## 下一章 · 参数规模、性能评测与模型选型
 

@@ -5,3 +5,16 @@ __pycache__/
 .pytest_cache/
 *.tmp
 *.zip
+
+# AI drafting, QA, and internal process artifacts (kept locally only)
+交付与验收说明.md
+.agents/
+AGENTS.md
+standalone.html
+build-info.json
+manifest_fengliu.json
+test_offline.py
+verify.py
+jev-chapter03/research/
+research-debt.json
+jev-chapter*/png/

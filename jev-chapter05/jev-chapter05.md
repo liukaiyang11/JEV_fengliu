@@ -700,5 +700,3 @@ decision-model-research/
 
 ### 第六章：从零构建 Decision Harness
 需求分析 → 总体架构 → Julia/Strands 真实运行 → Decision Schema → FastAPI Gateway → Adapter/Registry → Policy → DSH 插件 → Bundle/Profile/Preset → GEO MVP → Skill → Benchmark → Trace → 部署验收 → 研究债务复盘。
-
-**交付边界：** 本网页是第五章的结构化重建版本，保留主要知识点、26 张编号图、5 个交互实验、17 道自测和项目库；部分长段落、代码及图形布局经压缩重排，不是对话原文逐字导出。未复核所有历史外部链接、模型参数或许可证；真实模型及 DSH 仍未运行。

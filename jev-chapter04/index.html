@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>AI 决策模型深度研究 · 第四章：决策模型的行业应用与商业价值 · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
@@ -192,112 +193,112 @@ footer a{float:right;font-weight:600;border:0}
 </head>
 <body id="top">
 <header>
-  <div>
-    <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+<div>
+<a class="logo" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 40 40" width="34"><path d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" fill="#172B3A"></path><path d="M17 28H32L24 38Z" fill="#D96C37"></path></svg>
       风柳骑士 <span>Knowledge Visualization</span>
-    </a>
-    <button id="toc" aria-expanded="false">目录与工具　☰</button>
-    <a class="jump" href="#quiz">自测与实验　↘</a>
-  </div>
-  <i id="reading"></i>
+</a>
+<button aria-expanded="false" id="toc">目录与工具　☰</button>
+<a class="jump" href="#quiz">自测与实验　↘</a>
+</div>
+<i id="reading"></i>
 </header>
 <div class="layout">
-  <aside>
-    <nav>
-      <div class="navtitle">章节目录</div>
-      <a href="#sec-intro"><span>导读</span>本章导读</a>
-      <a class="sub" data-parent="sec-intro" href="#sub-01">本章研究证据分级</a>
-      <a href="#sec-4-1"><span>4.1</span>行业决策任务全景：企业到底有哪些决策需要 AI？</a>
-      <a class="sub" data-parent="sec-4-1" href="#sec-4-1-1">4.1.1 企业软件的本质之一，就是组织决策与执行</a>
-      <a class="sub" data-parent="sec-4-1" href="#sec-4-1-2">4.1.2 企业中最常见的八类语义决策</a>
-      <a class="sub" data-parent="sec-4-1" href="#sec-4-1-3">4.1.3 决策模型最有价值的业务位置</a>
-      <a class="sub" data-parent="sec-4-1" href="#sec-4-1-4">4.1.4 当前真实市场已经在使用决策模型做什么？</a>
-      <a href="#sec-4-2"><span>4.2</span>AI Agent 与 Harness：哪些 LLM 调用值得被拆分？</a>
-      <a class="sub" data-parent="sec-4-2" href="#sec-4-2-1">4.2.1 从 Agent 的运行生命周期寻找决策节点</a>
-      <a class="sub" data-parent="sec-4-2" href="#sec-4-2-2">4.2.2 七类值得研究的 Agent 决策组件</a>
-      <a class="sub" data-parent="sec-4-2" href="#sec-4-2-3">4.2.3 真实案例：AWS 提出的确定性快速路径</a>
-      <a class="sub" data-parent="sec-4-2" href="#sec-4-2-4">4.2.4 真实案例：Perplexity 使用决策模型治理内部 Agent</a>
-      <a href="#sec-4-3"><span>4.3</span>智能客服与 AI 外呼：从话术机器人走向实时业务决策</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-1">4.3.1 智能外呼系统的发展路径</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-2">4.3.2 一个真实的外呼系统，其实包含两类 AI 任务</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-3">4.3.3 AI 外呼的完整混合架构</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-4">4.3.4 为什么不能只研究模型响应速度？</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-5">4.3.5 业务指标：不应该只看外呼转化率</a>
-      <a class="sub" data-parent="sec-4-3" href="#sec-4-3-6">4.3.6 实际行业证据：AI 客服是否已经证明了商业价值？</a>
-      <a href="#sec-4-4"><span>4.4</span>电商、智能营销与人才匹配：规模化判断的商业价值</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-1">4.4.1 从单次模型调用转向批量业务判断</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-2">4.4.2 真实商业案例：Jack &amp; Jill 使用 Jev 进行人才匹配</a>
-      <a class="sub" data-parent="sec-4-4" href="#sub-18">商业效果</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-3">4.4.3 这个商业案例真正证明了什么？</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-4">4.4.4 将这一思路迁移到电子商务</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-5">4.4.5 电商售后的决策与执行分离</a>
-      <a class="sub" data-parent="sec-4-4" href="#sec-4-4-6">4.4.6 面向营销的潜在商业价值</a>
-      <a href="#sec-4-5"><span>4.5</span>RAG 与企业知识治理：从生成答案走向决策式检索</a>
-      <a class="sub" data-parent="sec-4-5" href="#sec-4-5-1">4.5.1 传统 RAG 与决策增强 RAG</a>
-      <a class="sub" data-parent="sec-4-5" href="#sec-4-5-2">4.5.2 七个值得进行独立评测的 RAG 决策节点</a>
-      <a class="sub" data-parent="sec-4-5" href="#sec-4-5-3">4.5.3 真实研究证据：Perplexity 的检索与重排序实验</a>
-      <a class="sub" data-parent="sec-4-5" href="#sec-4-5-4">4.5.4 一个新的知识治理方向：证据级验证</a>
-      <a class="sub" data-parent="sec-4-5" href="#sec-4-5-5">4.5.5 RAG 中最容易被忽略的成本问题</a>
-      <a href="#sec-4-6"><span>4.6</span>GEO / SEO 工作台：从内容生成工具走向内容决策系统</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-1">4.6.1 传统 SEO 与 GEO 工作流程的任务拆解</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-2">4.6.2 决策模型在 GEO 工作台中的七个核心位置</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-3">4.6.3 重点研究：批量内容质检 Agent</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-4">4.6.4 交互实验：GEO 内容质量评分与发布策略</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-5">4.6.5 真正实现 GEO 自动化，必须解决哪些接口问题？</a>
-      <a class="sub" data-parent="sec-4-6" href="#sec-4-6-6">4.6.6 GEO 商业化必须注意的边界</a>
-      <a href="#sec-4-7"><span>4.7</span>AI Coding：决策模型如何参与编程智能体？</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-1">4.7.1 一个 Coding Agent 的核心计算任务</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-2">4.7.2 Skill Router：技能路由器</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-3">4.7.3 Context Selector：上下文治理</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-4">4.7.4 交互实验：上下文筛选是否真的划算？</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-5">4.7.5 决策模型能否成为 AI Coding 的安全守门员？</a>
-      <a class="sub" data-parent="sec-4-7" href="#sec-4-7-6">4.7.6 我们未来的 DSH 工作台如何引入决策模型？</a>
-      <a href="#sec-4-8"><span>4.8</span>具身智能、工业制造与其他行业：快速决策的能力边界</a>
-      <a class="sub" data-parent="sec-4-8" href="#sec-4-8-1">4.8.1 首先区分三种不同的决策频率</a>
-      <a class="sub" data-parent="sec-4-8" href="#sec-4-8-2">4.8.2 决策模型在具身智能中的位置</a>
-      <a class="sub" data-parent="sec-4-8" href="#sec-4-8-3">4.8.3 GEV 已经具备哪些公开验证？</a>
-      <a class="sub" data-parent="sec-4-8" href="#sec-4-8-4">4.8.4 工业制造中更值得优先研究的场景</a>
-      <a class="sub" data-parent="sec-4-8" href="#sec-4-8-5">4.8.5 金融、医疗与政务行业的应用边界</a>
-      <a href="#sec-4-9"><span>4.9</span>企业商业价值评估：如何证明引入决策模型值得投入？</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-1">4.9.1 从技术指标映射到业务指标</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-2">4.9.2 建立 Business Decision Unit（业务决策单元）</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-3">4.9.3 企业 ROI（投资回报率）模型</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-4">4.9.4 交互实验：企业 AI 决策系统 ROI 计算器</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-5">4.9.5 为什么要加入错误决策成本？</a>
-      <a class="sub" data-parent="sec-4-9" href="#sec-4-9-6">4.9.6 交互实验：为什么不同业务需要不同阈值？</a>
-      <a href="#sec-4-10"><span>4.10</span>产品化机会与个人开发者的业务选型</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-1">4.10.1 决策模型产业链的五个层级</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-2">4.10.2 四个最值得优先验证的产品方向</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-3">4.10.3 对四个方向进行综合评价</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-4">4.10.4 交互实验：根据目标重新进行产品选型</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-5">4.10.5 我更建议采用双层产品路线</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-6">4.10.6 从个人现金流目标出发，如何进行最小商业验证？</a>
-      <a class="sub" data-parent="sec-4-10" href="#sec-4-10-7">4.10.7 产品服务的收费假设与利润模型</a>
-      <a href="#sec-4-11"><span>4.11</span>研究债务与行业证据验收</a>
-      <a class="sub" data-parent="sec-4-11" href="#sec-4-11-1">4.11.1 第四章核实的行业证据清单</a>
-      <a class="sub" data-parent="sec-4-11" href="#sec-4-11-2">4.11.2 前三章研究债务的更新</a>
-      <a class="sub" data-parent="sec-4-11" href="#sec-4-11-3">4.11.3 第四章新增的研究债务</a>
-      <a href="#sec-4-12"><span>4.12</span>本章技术与商业全景总结</a>
-      <a href="#sec-4-13"><span>4.13</span>本章十二条核心结论</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录 A. 行业决策场景资产库</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录 B. 第四章新增工程资产设计</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-61">scenario-registry.yaml ：行业场景注册表</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-62">case-evidence.yaml ：行业证据注册表</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-63">decision-unit.schema.json ：业务决策单元模式</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录 C. 第四章核心技术与商业术语</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录 D. 第四章学习自测</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录 E. 本章核心参考资料</a>
-      <a href="#sec-next"><span>预告</span>从第四章进入第五章</a>
-      <a class="sub" data-parent="sec-next" href="#sub-64">第五章预告：开源生态与真实项目深度拆解</a>
-      <a href="#sec-21"><span>21</span>第四章最终交付说明</a>
-      <div class="navtitle">实战工具</div>
-      <div class="quick"><a href="#lab-1">语音延迟</a><a href="#lab-2">RAG 成本</a><a href="#lab-3">质量工作台</a><a href="#lab-5">ROI 测算</a><a href="#lab-7">机会选型</a><a href="#lab-8">经营验证</a><a href="#scene-library">30 场景库</a><a href="#quiz">自测 15 题</a></div>
-    </nav>
-  </aside>
-  <main>
-    <article>
-      <style>
+<aside>
+<nav>
+<div class="navtitle">章节目录</div>
+<a href="#sec-intro"><span>导读</span>本章导读</a>
+<a class="sub" data-parent="sec-intro" href="#sub-01">本章研究证据分级</a>
+<a href="#sec-4-1"><span>4.1</span>行业决策任务全景：企业到底有哪些决策需要 AI？</a>
+<a class="sub" data-parent="sec-4-1" href="#sec-4-1-1">4.1.1 企业软件的本质之一，就是组织决策与执行</a>
+<a class="sub" data-parent="sec-4-1" href="#sec-4-1-2">4.1.2 企业中最常见的八类语义决策</a>
+<a class="sub" data-parent="sec-4-1" href="#sec-4-1-3">4.1.3 决策模型最有价值的业务位置</a>
+<a class="sub" data-parent="sec-4-1" href="#sec-4-1-4">4.1.4 当前真实市场已经在使用决策模型做什么？</a>
+<a href="#sec-4-2"><span>4.2</span>AI Agent 与 Harness：哪些 LLM 调用值得被拆分？</a>
+<a class="sub" data-parent="sec-4-2" href="#sec-4-2-1">4.2.1 从 Agent 的运行生命周期寻找决策节点</a>
+<a class="sub" data-parent="sec-4-2" href="#sec-4-2-2">4.2.2 七类值得研究的 Agent 决策组件</a>
+<a class="sub" data-parent="sec-4-2" href="#sec-4-2-3">4.2.3 真实案例：AWS 提出的确定性快速路径</a>
+<a class="sub" data-parent="sec-4-2" href="#sec-4-2-4">4.2.4 真实案例：Perplexity 使用决策模型治理内部 Agent</a>
+<a href="#sec-4-3"><span>4.3</span>智能客服与 AI 外呼：从话术机器人走向实时业务决策</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-1">4.3.1 智能外呼系统的发展路径</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-2">4.3.2 一个真实的外呼系统，其实包含两类 AI 任务</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-3">4.3.3 AI 外呼的完整混合架构</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-4">4.3.4 为什么不能只研究模型响应速度？</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-5">4.3.5 业务指标：不应该只看外呼转化率</a>
+<a class="sub" data-parent="sec-4-3" href="#sec-4-3-6">4.3.6 实际行业证据：AI 客服是否已经证明了商业价值？</a>
+<a href="#sec-4-4"><span>4.4</span>电商、智能营销与人才匹配：规模化判断的商业价值</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-1">4.4.1 从单次模型调用转向批量业务判断</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-2">4.4.2 真实商业案例：Jack &amp; Jill 使用 Jev 进行人才匹配</a>
+<a class="sub" data-parent="sec-4-4" href="#sub-18">商业效果</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-3">4.4.3 这个商业案例真正证明了什么？</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-4">4.4.4 将这一思路迁移到电子商务</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-5">4.4.5 电商售后的决策与执行分离</a>
+<a class="sub" data-parent="sec-4-4" href="#sec-4-4-6">4.4.6 面向营销的潜在商业价值</a>
+<a href="#sec-4-5"><span>4.5</span>RAG 与企业知识治理：从生成答案走向决策式检索</a>
+<a class="sub" data-parent="sec-4-5" href="#sec-4-5-1">4.5.1 传统 RAG 与决策增强 RAG</a>
+<a class="sub" data-parent="sec-4-5" href="#sec-4-5-2">4.5.2 七个值得进行独立评测的 RAG 决策节点</a>
+<a class="sub" data-parent="sec-4-5" href="#sec-4-5-3">4.5.3 真实研究证据：Perplexity 的检索与重排序实验</a>
+<a class="sub" data-parent="sec-4-5" href="#sec-4-5-4">4.5.4 一个新的知识治理方向：证据级验证</a>
+<a class="sub" data-parent="sec-4-5" href="#sec-4-5-5">4.5.5 RAG 中最容易被忽略的成本问题</a>
+<a href="#sec-4-6"><span>4.6</span>GEO / SEO 工作台：从内容生成工具走向内容决策系统</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-1">4.6.1 传统 SEO 与 GEO 工作流程的任务拆解</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-2">4.6.2 决策模型在 GEO 工作台中的七个核心位置</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-3">4.6.3 重点研究：批量内容质检 Agent</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-4">4.6.4 交互实验：GEO 内容质量评分与发布策略</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-5">4.6.5 真正实现 GEO 自动化，必须解决哪些接口问题？</a>
+<a class="sub" data-parent="sec-4-6" href="#sec-4-6-6">4.6.6 GEO 商业化必须注意的边界</a>
+<a href="#sec-4-7"><span>4.7</span>AI Coding：决策模型如何参与编程智能体？</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-1">4.7.1 一个 Coding Agent 的核心计算任务</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-2">4.7.2 Skill Router：技能路由器</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-3">4.7.3 Context Selector：上下文治理</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-4">4.7.4 交互实验：上下文筛选是否真的划算？</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-5">4.7.5 决策模型能否成为 AI Coding 的安全守门员？</a>
+<a class="sub" data-parent="sec-4-7" href="#sec-4-7-6">4.7.6 我们未来的 DSH 工作台如何引入决策模型？</a>
+<a href="#sec-4-8"><span>4.8</span>具身智能、工业制造与其他行业：快速决策的能力边界</a>
+<a class="sub" data-parent="sec-4-8" href="#sec-4-8-1">4.8.1 首先区分三种不同的决策频率</a>
+<a class="sub" data-parent="sec-4-8" href="#sec-4-8-2">4.8.2 决策模型在具身智能中的位置</a>
+<a class="sub" data-parent="sec-4-8" href="#sec-4-8-3">4.8.3 GEV 已经具备哪些公开验证？</a>
+<a class="sub" data-parent="sec-4-8" href="#sec-4-8-4">4.8.4 工业制造中更值得优先研究的场景</a>
+<a class="sub" data-parent="sec-4-8" href="#sec-4-8-5">4.8.5 金融、医疗与政务行业的应用边界</a>
+<a href="#sec-4-9"><span>4.9</span>企业商业价值评估：如何证明引入决策模型值得投入？</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-1">4.9.1 从技术指标映射到业务指标</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-2">4.9.2 建立 Business Decision Unit（业务决策单元）</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-3">4.9.3 企业 ROI（投资回报率）模型</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-4">4.9.4 交互实验：企业 AI 决策系统 ROI 计算器</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-5">4.9.5 为什么要加入错误决策成本？</a>
+<a class="sub" data-parent="sec-4-9" href="#sec-4-9-6">4.9.6 交互实验：为什么不同业务需要不同阈值？</a>
+<a href="#sec-4-10"><span>4.10</span>产品化机会与个人开发者的业务选型</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-1">4.10.1 决策模型产业链的五个层级</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-2">4.10.2 四个最值得优先验证的产品方向</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-3">4.10.3 对四个方向进行综合评价</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-4">4.10.4 交互实验：根据目标重新进行产品选型</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-5">4.10.5 我更建议采用双层产品路线</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-6">4.10.6 从个人现金流目标出发，如何进行最小商业验证？</a>
+<a class="sub" data-parent="sec-4-10" href="#sec-4-10-7">4.10.7 产品服务的收费假设与利润模型</a>
+<a href="#sec-4-11"><span>4.11</span>研究债务与行业证据验收</a>
+<a class="sub" data-parent="sec-4-11" href="#sec-4-11-1">4.11.1 第四章核实的行业证据清单</a>
+<a class="sub" data-parent="sec-4-11" href="#sec-4-11-2">4.11.2 前三章研究债务的更新</a>
+<a class="sub" data-parent="sec-4-11" href="#sec-4-11-3">4.11.3 第四章新增的研究债务</a>
+<a href="#sec-4-12"><span>4.12</span>本章技术与商业全景总结</a>
+<a href="#sec-4-13"><span>4.13</span>本章十二条核心结论</a>
+<a href="#sec-appendix"><span>附录</span>本章附录 A. 行业决策场景资产库</a>
+<a href="#sec-appendix"><span>附录</span>本章附录 B. 第四章新增工程资产设计</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-61">scenario-registry.yaml ：行业场景注册表</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-62">case-evidence.yaml ：行业证据注册表</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-63">decision-unit.schema.json ：业务决策单元模式</a>
+<a href="#sec-appendix"><span>附录</span>本章附录 C. 第四章核心技术与商业术语</a>
+<a href="#sec-appendix"><span>附录</span>本章附录 D. 第四章学习自测</a>
+<a href="#sec-appendix"><span>附录</span>本章附录 E. 本章核心参考资料</a>
+<a href="#sec-next"><span>预告</span>从第四章进入第五章</a>
+<a class="sub" data-parent="sec-next" href="#sub-64">第五章预告：开源生态与真实项目深度拆解</a>
+
+<div class="navtitle">实战工具</div>
+<div class="quick"><a href="#lab-1">语音延迟</a><a href="#lab-2">RAG 成本</a><a href="#lab-3">质量工作台</a><a href="#lab-5">ROI 测算</a><a href="#lab-7">机会选型</a><a href="#lab-8">经营验证</a><a href="#scene-library">30 场景库</a><a href="#quiz">自测 15 题</a></div>
+</nav>
+</aside>
+<main>
+<article>
+<style>
 .panel-box{border:1px solid var(--line);background:var(--wash);padding:20px 22px;margin:24px 0 30px}
 .panel-box h4{margin:0 0 12px;font-size:19px}
 .lab-kicker{font:700 12.5px/1.4 Arial,"PingFang SC",sans-serif;letter-spacing:.1em;color:var(--o);margin-bottom:6px}
@@ -2420,34 +2421,29 @@ Face、模型服务、推理框架及应用生态调研。</p>
 <p>哪些代码可以直接复用？哪些模型具备实际运行条件？哪些协议可以成为统一接口？哪些功能值得开发成自己的
 Plugin（插件）或 Skill？</p>
 <p>这些问题将成为下一章的研究重点。</p>
-<h2 id="sec-21">第四章最终交付说明</h2>
-<section class="panel-box"><div class="metrics"><div><small>编号可视化图示</small><b>25</b></div><div><small>交互式实验</small><b>8</b></div><div><small>候选行业决策场景</small><b>30</b></div><div><small>核心参考资料</small><b>14</b></div><div><small>知识自测</small><b>15</b></div><div><small>累计研究债务</small><b>30</b></div></div></section>
-<p>本章完成了公开行业案例研究、业务决策节点拆解、行业应用架构、商业价值测算、产品机会评价以及前后章节的研究债务衔接。</p>
-<p>需要保留以下研究边界：本章没有运行真实外呼、GEO 或 DSH
-业务系统，没有独立审计供应商披露的商业数据，也没有完成国内客户成交及收费调查。八个实验属于交互式数学与业务策略模拟，不是真实模型推理实验。产品优先级、经营测算、系统架构和十二周计划是我结合现有研究主动补充的方案。</p>
-<p>本次仍为对话内完整正文交付，尚未生成 HTML、Markdown、SVG
-或压缩包。</p>
-<p>我建议后续合订时，重点保留本章的<strong>行业决策场景注册表、商业价值计算器、业务决策单元以及行业证据库</strong>。这四项资产可以直接成为第五章开源项目研究和第六章工程开发的需求输入。</p>
+
+
+
+
+
+
 <p><strong>第一章建立认知，第二章理解原理，第三章建立选型能力，第四章建立行业洞察。第五章研究已有工程成果，第六章最终完成属于我们自己的
 Decision Harness。</strong></p>
-
-    </article>
-    <footer>
-      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第四章（04 / 06）</span>
-      <a href="#top">返回顶部 ↑</a>
-    </footer>
-  </main>
+</article>
+<footer>
+<span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第四章（04 / 06）</span>
+<a href="#top">返回顶部 ↑</a>
+</footer>
+</main>
 </div>
-
-<dialog id="light" aria-label="图片放大查看">
-  <div class="bar">
-    <button id="fit" type="button">适应窗口</button>
-    <button id="actual" type="button">原始尺寸</button>
-    <button id="close" type="button">关闭 ×</button>
-  </div>
-  <div class="canvas"></div>
+<dialog aria-label="图片放大查看" id="light">
+<div class="bar">
+<button id="fit" type="button">适应窗口</button>
+<button id="actual" type="button">原始尺寸</button>
+<button id="close" type="button">关闭 ×</button>
+</div>
+<div class="canvas"></div>
 </dialog>
-
 <script>
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
 const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};

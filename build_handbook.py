@@ -12,7 +12,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
-SHELL_PATH = ROOT / ".agents" / "skills" / "fengliu-knowledge-viz" / "resources" / "article_shell.html"
+SHELL_PATH = ROOT / "templates" / "article_shell.html"
 PROFILE = json.loads((ROOT / "viz-profile.json").read_text(encoding="utf-8"))
 
 CHAPTERS = [

@@ -51,8 +51,8 @@ JEV_fengliu/
 ├── viz-profile.json               # 系列视觉与模块配置
 ├── index.html                     # 在线站点入口（自动构建产物）
 ├── JEV-Handbook.html              # 离线单文件合订本（与 index.html 同步）
-├── jev-chapter01/ ~ jev-chapter06/# 各章节文档、SVG/PNG 图表、源码与工程样例
-└── .agents/skills/                # Knowledge Visualization 模板与排版资源
+├── jev-chapter01/ ~ jev-chapter06/# 各章节文档、SVG 矢量图、源码与工程样例
+└── templates/                     # 排版模板与亮/暗双主题样式资源
 ```
 
 ---

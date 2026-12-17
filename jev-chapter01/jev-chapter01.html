@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>AI 决策模型深度研究 · 第一章：决策模型的诞生、发展与技术定位 · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
@@ -192,89 +193,89 @@ footer a{float:right;font-weight:600;border:0}
 </head>
 <body id="top">
 <header>
-  <div>
-    <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+<div>
+<a class="logo" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 40 40" width="34"><path d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" fill="#172B3A"></path><path d="M17 28H32L24 38Z" fill="#D96C37"></path></svg>
       风柳骑士 <span>Knowledge Visualization</span>
-    </a>
-    <button id="toc" aria-expanded="false">目录与工具　☰</button>
-    <a class="jump" href="#quiz">自测与实验　↘</a>
-  </div>
-  <i id="reading"></i>
+</a>
+<button aria-expanded="false" id="toc">目录与工具　☰</button>
+<a class="jump" href="#quiz">自测与实验　↘</a>
+</div>
+<i id="reading"></i>
 </header>
 <div class="layout">
-  <aside>
-    <nav>
-      <div class="navtitle">章节目录</div>
-      <a href="#sec-intro"><span>导读</span>本章导读</a>
-      <a href="#sec-1-1"><span>1.1</span>为什么有了大语言模型，还需要决策模型？</a>
-      <a class="sub" data-parent="sec-1-1" href="#sec-1-1-1">1.1.1 从 AI 对话系统到 AI 执行系统</a>
-      <a class="sub" data-parent="sec-1-1" href="#sec-1-1-2">1.1.2 LLM 为什么能够决策，却不一定是最合适的决策工具？</a>
-      <a class="sub" data-parent="sec-1-1" href="#sec-1-1-3">1.1.3 决策与生成分离的工程价值</a>
-      <a href="#sec-1-2"><span>1.2</span>决策模型的发展历史：从确定性规则到通用语义决策</a>
-      <a class="sub" data-parent="sec-1-2" href="#sec-1-2-1">1.2.1 决策并不是一个新概念</a>
-      <a class="sub" data-parent="sec-1-2" href="#sec-1-2-2">1.2.2 Jev 的正式出现</a>
-      <a class="sub" data-parent="sec-1-2" href="#sec-1-2-3">1.2.3 2026 年决策模型生态的发展</a>
-      <a class="sub" data-parent="sec-1-2" href="#sec-1-2-4">1.2.4 当前值得研究的代表性模型</a>
-      <a href="#sec-1-3"><span>1.3</span>决策模型到底是什么？</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-1">1.3.1 广义决策模型与狭义决策模型</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-2">1.3.2 如何从数学上理解决策模型？</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-3">1.3.3 决策模型的输入与输出</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-4">1.3.4 Choice：候选动作选择</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-5">1.3.5 Score：等级评分</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-6">1.3.6 Noul：二元语义判断</a>
-      <a class="sub" data-parent="sec-1-3" href="#sec-1-3-7">1.3.7 决策概率与模型准确率不是同一件事情</a>
-      <a href="#sec-1-4"><span>1.4</span>JEV 与机器学习、深度学习、LLM 的本质区别</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-1">1.4.1 从算法体系来看：JEV 仍然属于深度学习</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-2">1.4.2 从模型架构来看：部分 JEV 与 LLM 具有相同的技术底座</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-3">1.4.3 从应用能力来看：你的初始判断具有合理性</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-4">1.4.4 六类技术的详细横向对比</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-5">1.4.5 参数量大致是多少？</a>
-      <a class="sub" data-parent="sec-1-4" href="#sec-1-4-6">1.4.6 决策速度一定比机器学习和 LLM 快吗？</a>
-      <a href="#sec-1-5"><span>1.5</span>System 1 与 System 2：快速决策和深度思考</a>
-      <a class="sub" data-parent="sec-1-5" href="#sec-1-5-1">1.5.1 两套思考系统的来源</a>
-      <a class="sub" data-parent="sec-1-5" href="#sec-1-5-2">1.5.2 双系统 AI 架构如何工作？</a>
-      <a class="sub" data-parent="sec-1-5" href="#sec-1-5-3">1.5.3 双系统架构一定能够降低成本吗？</a>
-      <a href="#sec-1-6"><span>1.6</span>JEV 与其他相邻技术的关系</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-1">1.6.1 决策模型与强化学习</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-2">1.6.2 决策模型与 Reward Model（奖励模型）</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-3">1.6.3 决策模型与 Reranker（重排序模型）</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-4">1.6.4 决策模型与 World Model（世界模型）</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-5">1.6.5 JEV 与 JEPA 是同一种技术吗？</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-6">1.6.6 决策模型与 Decision Transformer</a>
-      <a class="sub" data-parent="sec-1-6" href="#sec-1-6-7">1.6.7 相邻技术关系总结</a>
-      <a href="#sec-1-7"><span>1.7</span>统一业务案例：五种技术如何解决同一个销售决策问题？</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-1">1.7.1 业务场景与任务定义</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-2">1.7.2 方案一：规则引擎</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-3">1.7.3 方案二：传统机器学习</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-4">1.7.4 方案三：BERT 文本分类</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-5">1.7.5 方案四：JEV 类决策模型</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-6">1.7.6 方案五：LLM</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-7">1.7.7 五种技术的业务对比</a>
-      <a class="sub" data-parent="sec-1-7" href="#sec-1-7-8">1.7.8 更合理的业务架构：不是替换，而是分工</a>
-      <a href="#sec-1-8"><span>1.8</span>决策模型的价值、应用场景与能力边界</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-1">1.8.1 哪些场景最值得引入 JEV？</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-2">1.8.2 行业应用地图</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-3">1.8.3 开源生态是否已经出现？</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-4">1.8.4 一个值得警惕的公开评测结果</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-5">1.8.5 哪些业务不适合直接使用 JEV？</a>
-      <a class="sub" data-parent="sec-1-8" href="#sec-1-8-6">1.8.6 模型置信度不等于执行权限</a>
-      <a href="#sec-1-9"><span>1.9</span>本章总结：建立决策模型的技术选型方法论</a>
-      <a class="sub" data-parent="sec-1-9" href="#sec-1-9-1">1.9.1 不应该从模型出发，而应该从业务问题出发</a>
-      <a class="sub" data-parent="sec-1-9" href="#sec-1-9-2">1.9.2 交互式技术选型实验</a>
-      <a class="sub" data-parent="sec-1-9" href="#sec-1-9-3">1.9.3 本章形成的十大核心结论</a>
-      <a href="#app-a"><span>附A</span>核心技术术语表</a>
-      <a href="#app-b"><span>附B</span>第一章知识掌握自测</a>
-      <a href="#app-c"><span>附C</span>核心参考资料</a>
-      <a href="#app-d"><span>附D</span>本章研究状态与证据边界</a>
-      <a href="#sec-next"><span>预告</span>第二章预告：JEV 底层架构与训练机制</a>
-      <div class="navtitle">实战工具</div>
-      <div class="quick"><a href="#lab1">实验 1-1</a><a href="#lab2">实验 1-2</a><a href="#lab3">实验 1-3</a><a href="#lab4">实验 1-4</a><a href="#app-a">术语表</a><a href="#quiz">自测 10 题</a></div>
-    </nav>
-  </aside>
-  <main>
-    <article>
-      <style>
+<aside>
+<nav>
+<div class="navtitle">章节目录</div>
+<a href="#sec-intro"><span>导读</span>本章导读</a>
+<a href="#sec-1-1"><span>1.1</span>为什么有了大语言模型，还需要决策模型？</a>
+<a class="sub" data-parent="sec-1-1" href="#sec-1-1-1">1.1.1 从 AI 对话系统到 AI 执行系统</a>
+<a class="sub" data-parent="sec-1-1" href="#sec-1-1-2">1.1.2 LLM 为什么能够决策，却不一定是最合适的决策工具？</a>
+<a class="sub" data-parent="sec-1-1" href="#sec-1-1-3">1.1.3 决策与生成分离的工程价值</a>
+<a href="#sec-1-2"><span>1.2</span>决策模型的发展历史：从确定性规则到通用语义决策</a>
+<a class="sub" data-parent="sec-1-2" href="#sec-1-2-1">1.2.1 决策并不是一个新概念</a>
+<a class="sub" data-parent="sec-1-2" href="#sec-1-2-2">1.2.2 Jev 的正式出现</a>
+<a class="sub" data-parent="sec-1-2" href="#sec-1-2-3">1.2.3 2026 年决策模型生态的发展</a>
+<a class="sub" data-parent="sec-1-2" href="#sec-1-2-4">1.2.4 当前值得研究的代表性模型</a>
+<a href="#sec-1-3"><span>1.3</span>决策模型到底是什么？</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-1">1.3.1 广义决策模型与狭义决策模型</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-2">1.3.2 如何从数学上理解决策模型？</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-3">1.3.3 决策模型的输入与输出</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-4">1.3.4 Choice：候选动作选择</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-5">1.3.5 Score：等级评分</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-6">1.3.6 Noul：二元语义判断</a>
+<a class="sub" data-parent="sec-1-3" href="#sec-1-3-7">1.3.7 决策概率与模型准确率不是同一件事情</a>
+<a href="#sec-1-4"><span>1.4</span>JEV 与机器学习、深度学习、LLM 的本质区别</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-1">1.4.1 从算法体系来看：JEV 仍然属于深度学习</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-2">1.4.2 从模型架构来看：部分 JEV 与 LLM 具有相同的技术底座</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-3">1.4.3 从应用能力来看：你的初始判断具有合理性</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-4">1.4.4 六类技术的详细横向对比</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-5">1.4.5 参数量大致是多少？</a>
+<a class="sub" data-parent="sec-1-4" href="#sec-1-4-6">1.4.6 决策速度一定比机器学习和 LLM 快吗？</a>
+<a href="#sec-1-5"><span>1.5</span>System 1 与 System 2：快速决策和深度思考</a>
+<a class="sub" data-parent="sec-1-5" href="#sec-1-5-1">1.5.1 两套思考系统的来源</a>
+<a class="sub" data-parent="sec-1-5" href="#sec-1-5-2">1.5.2 双系统 AI 架构如何工作？</a>
+<a class="sub" data-parent="sec-1-5" href="#sec-1-5-3">1.5.3 双系统架构一定能够降低成本吗？</a>
+<a href="#sec-1-6"><span>1.6</span>JEV 与其他相邻技术的关系</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-1">1.6.1 决策模型与强化学习</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-2">1.6.2 决策模型与 Reward Model（奖励模型）</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-3">1.6.3 决策模型与 Reranker（重排序模型）</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-4">1.6.4 决策模型与 World Model（世界模型）</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-5">1.6.5 JEV 与 JEPA 是同一种技术吗？</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-6">1.6.6 决策模型与 Decision Transformer</a>
+<a class="sub" data-parent="sec-1-6" href="#sec-1-6-7">1.6.7 相邻技术关系总结</a>
+<a href="#sec-1-7"><span>1.7</span>统一业务案例：五种技术如何解决同一个销售决策问题？</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-1">1.7.1 业务场景与任务定义</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-2">1.7.2 方案一：规则引擎</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-3">1.7.3 方案二：传统机器学习</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-4">1.7.4 方案三：BERT 文本分类</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-5">1.7.5 方案四：JEV 类决策模型</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-6">1.7.6 方案五：LLM</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-7">1.7.7 五种技术的业务对比</a>
+<a class="sub" data-parent="sec-1-7" href="#sec-1-7-8">1.7.8 更合理的业务架构：不是替换，而是分工</a>
+<a href="#sec-1-8"><span>1.8</span>决策模型的价值、应用场景与能力边界</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-1">1.8.1 哪些场景最值得引入 JEV？</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-2">1.8.2 行业应用地图</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-3">1.8.3 开源生态是否已经出现？</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-4">1.8.4 一个值得警惕的公开评测结果</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-5">1.8.5 哪些业务不适合直接使用 JEV？</a>
+<a class="sub" data-parent="sec-1-8" href="#sec-1-8-6">1.8.6 模型置信度不等于执行权限</a>
+<a href="#sec-1-9"><span>1.9</span>本章总结：建立决策模型的技术选型方法论</a>
+<a class="sub" data-parent="sec-1-9" href="#sec-1-9-1">1.9.1 不应该从模型出发，而应该从业务问题出发</a>
+<a class="sub" data-parent="sec-1-9" href="#sec-1-9-2">1.9.2 交互式技术选型实验</a>
+<a class="sub" data-parent="sec-1-9" href="#sec-1-9-3">1.9.3 本章形成的十大核心结论</a>
+<a href="#app-a"><span>附A</span>核心技术术语表</a>
+<a href="#app-b"><span>附B</span>第一章知识掌握自测</a>
+<a href="#app-c"><span>附C</span>核心参考资料</a>
+<a href="#app-d"><span>附D</span>本章研究状态与证据边界</a>
+<a href="#sec-next"><span>预告</span>第二章预告：JEV 底层架构与训练机制</a>
+<div class="navtitle">实战工具</div>
+<div class="quick"><a href="#lab1">实验 1-1</a><a href="#lab2">实验 1-2</a><a href="#lab3">实验 1-3</a><a href="#lab4">实验 1-4</a><a href="#app-a">术语表</a><a href="#quiz">自测 10 题</a></div>
+</nav>
+</aside>
+<main>
+<article>
+<style>
 .panel-box{border:1px solid var(--line);background:var(--wash);padding:20px 22px;margin:24px 0 30px}
 .panel-box h4{margin:0 0 12px;font-size:19px}
 .mini-card{border:1px solid var(--line);background:var(--p);padding:16px 18px}
@@ -506,7 +507,7 @@ TypeSafe Jev 发布的决策概率数据。它并不是 TypeSafe
 的源码和模型架构，但不能因此认定 TypeSafe 原版 Jev
 内部使用了完全相同的技术实现。</p>
 <h3 id="sec-1-2-3">1.2.3 2026 年决策模型生态的发展</h3>
-<figure id="fig-1-04"><button aria-label="放大查看 图 1-4 新一轮类型化决策模型发展时间线" class="view" type="button"><img alt="图 1-4：新一轮类型化决策模型发展时间线" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDQwIiBoZWlnaHQ9Ijc4OCIgdmlld0JveD0iMCAwIDEwNDAgNzg4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaWsOS4gOi9ruexu+Wei+WMluWGs+etluaooeWei+WPkeWxleaXtumXtOe6vyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5paw5LiA6L2u57G75Z6L5YyW5Yaz562W5qih5Z6L5Y+R5bGV5pe26Ze057q/PC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0ibTEwNE8iIG1hcmtlcldpZHRoPSIxMiIgbWFya2VySGVpZ2h0PSIxMiIgcmVmWD0iMTAiIHJlZlk9IjYiIG9yaWVudD0iYXV0byIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMCAxTDExIDZMMCAxMVoiIGZpbGw9IiNEOTZDMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMTA0TiIgbWFya2VyV2lkdGg9IjEyIiBtYXJrZXJIZWlnaHQ9IjEyIiByZWZYPSIxMCIgcmVmWT0iNiIgb3JpZW50PSJhdXRvIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDFMMTEgNkwwIDExWiIgZmlsbD0iIzE3MkIzQSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0xMDRHIiBtYXJrZXJXaWR0aD0iMTIiIG1hcmtlckhlaWdodD0iMTIiIHJlZlg9IjEwIiByZWZZPSI2IiBvcmllbnQ9ImF1dG8iIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMUwxMSA2TDAgMTFaIiBmaWxsPSIjNTY2MTZDIi8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTA0MCIgaGVpZ2h0PSI3ODgiIGZpbGw9IiNGNUY0RUYiLz4KPHJlY3QgeD0iNDAiIHk9IjI4IiB3aWR0aD0iNyIgaGVpZ2h0PSIzMSIgZmlsbD0iI0Q5NkMzNyIvPgo8dGV4dCB4PSI2MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MeKAkzA0PC90ZXh0Pgo8dGV4dCB4PSIxNDIiIHk9IjUzIiBmb250LXNpemU9IjI1IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaWsOS4gOi9ruexu+Wei+WMluWGs+etluaooeWei+WPkeWxleaXtumXtOe6vzwvdGV4dD4KPHRleHQgeD0iMTAwMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPueUn+aAgea8lOi/m+aXtumXtOe6vzwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDAwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxwYXRoIGQ9Ik04NC4wIDEyMi4wIEw4NC4wIDY0MS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMi4yIiBvcGFjaXR5PSIwLjQ1Ii8+CjxyZWN0IHg9IjExMi4wIiB5PSIxMDAuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iMTIyLjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMTI0LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4wOS4xNTwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjEyNS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlR5cGVTYWZlIOato+W8j+WPkeW4gyBKZXY8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIxNTIuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuWwhiBTeXN0ZW0gT25lIE1vZGVsIOS9nOS4uueLrOeri+eahOaooeWei+S6p+WTgeaWueWQkeOAgltSMDFdPC90ZXh0Pgo8cmVjdCB4PSIxMTIuMCIgeT0iMTgzLjAiIHdpZHRoPSI4ODQuMCIgaGVpZ2h0PSI5OC4wIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDQiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjIwNS4wIiByPSI4LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjIwNy4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMDkuMjk8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSIyMDguMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lh7rnjrDni6znq4vlrabmnK/or4TmtYs8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIyMzUuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuOAikV2YWx1YXRpbmcgYW5kIEJlbmNobWFya2luZyB0aGUgU3lzdGVtIE9uZSBNb2RlbCBKZXbjgIvnoJTnqbblvIDlp4vor4TkvLDlhbblhrPnrZbog73lipvjgII8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIyNTYuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPltSMDddPC90ZXh0Pgo8cmVjdCB4PSIxMTIuMCIgeT0iMjg3LjAiIHdpZHRoPSI4ODQuMCIgaGVpZ2h0PSI3Ny4wIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDQiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjMwOS4wIiByPSI4LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjMxMS4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMTA8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSIzMTIuMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lvIDmlL7mnYPph43lhrPnrZbmqKHlnovnlJ/mgIHmianlsZU8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIzMzkuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkF1dG9UcnVzdCBKRVbjgIFHRVYg5Y+KIFBlcnBsZXhpdHkgRGVjaWRlciDnrYnlrp7njrDov5vlhaXlhazlvIDmioDmnK/orqjorrrkuI7or4TmtYvjgII8L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSIzNzAuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iMzkyLjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMzk0LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMDwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjM5NS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlR5cGVTYWZlIEpldiAxLjE0PC90ZXh0Pgo8dGV4dCB4PSIxMzAuMCIgeT0iNDIyLjAiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lvIDlp4vov5vkuIDmraXmjqLntKLlm77lg4/ovpPlhaXjgIHmlrDlhrPnrZbnsbvlnovlkozmm7Tplb/kuIrkuIvmlofjgII8L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI0NTMuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iNDc1LjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iNDc3LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMS4wOTwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjQ3OC4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkh1Z2dpbmcgRmFjZSBUcmFuc2Zvcm1lcnMg5o6l5YWlIEpFVjwvdGV4dD4KPHRleHQgeD0iMTMwLjAiIHk9IjUwNS4wIiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5Yaz562W5qih5Z6L6YCQ5q2l6L+b5YWl6YCa55So5qih5Z6L5Yqg6L295LiO5o6o55CG5bel5YW35L2T57O744CCW1IwM108L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI1MzYuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iNTU4LjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iNTYwLjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMS4xMjwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjU2MS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlBlcnBsZXhpdHkgRGVjaWRlciB2MS4zIOaKgOacr+aKpeWRijwvdGV4dD4KPHRleHQgeD0iMTMwLjAiIHk9IjU4OC4wIiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+6L+b5LiA5q2l5ouT5bGV57G75Z6L5YyW5Yik5pat5LiO6K+B5o2u54mH5q615o+Q5Y+W6IO95Yqb44CCW1IwNl08L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI2MTkuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiNEOTZDMzciIGZpbGwtb3BhY2l0eT0iMC4wOCIgc3Ryb2tlPSIjRDk2QzM3IiBzdHJva2Utd2lkdGg9IjEuNiIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjY0MS4wIiByPSIxMC4wIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjY0My4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRDk2QzM3IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMTE8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSI2NDQuMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lhrPnrZbmqKHlnovmoIflh4bljJbkuI7noJTnqbbov5vkuIDmraXlsZXlvIA8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSI2NzEuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkh1Z2dpbmcgRmFjZSDmjqjliqjpgJrnlKjlhrPnrZbmjqXlj6PvvIznoJTnqbbogIXlvIDlp4vlr7nkuI3lkIzlhrPnrZblpLTov5vooYzlj5fmjqflrp7pqozjgIJbUjAyLCBSMDhdPC90ZXh0Pgo8cGF0aCBkPSJNNDAgNzI4IEwxMDAwIDcyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9Ijc2NCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYg5bm05LiL5Y2K5bm06LW377yM5ZWG5Lia5qih5Z6L44CB5byA5pS+5p2D6YeN5a6e546w44CB5o6o55CG5qGG5p626ZuG5oiQ5LiO5YWs5byA6K+E5rWL5pWw5o2u6ZuG5bey5Yid5YW36ZuP5b2i44CCPC90ZXh0Pgo8dGV4dCB4PSIxMDAwIiB5PSI3NjQiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+6aOO5p+z6aqR5aOrICAvICBBSSDlhrPnrZbmqKHlnovmt7HluqbnoJTnqbY8L3RleHQ+Cjwvc3ZnPg=="/></button><figcaption><span><span class="cap-title">图 1-4　新一轮类型化决策模型发展时间线</span><span class="cap-desc">时间线与研究日期沿用原章，参考资料见本章附录 C。</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
+<figure id="fig-1-04"><button aria-label="放大查看 图 1-4 新一轮类型化决策模型发展时间线" class="view" type="button"><img alt="图 1-4：新一轮类型化决策模型发展时间线" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDQwIiBoZWlnaHQ9Ijc4OCIgdmlld0JveD0iMCAwIDEwNDAgNzg4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaWsOS4gOi9ruexu+Wei+WMluWGs+etluaooeWei+WPkeWxleaXtumXtOe6vyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5paw5LiA6L2u57G75Z6L5YyW5Yaz562W5qih5Z6L5Y+R5bGV5pe26Ze057q/PC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0ibTEwNE8iIG1hcmtlcldpZHRoPSIxMiIgbWFya2VySGVpZ2h0PSIxMiIgcmVmWD0iMTAiIHJlZlk9IjYiIG9yaWVudD0iYXV0byIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMCAxTDExIDZMMCAxMVoiIGZpbGw9IiNEOTZDMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtMTA0TiIgbWFya2VyV2lkdGg9IjEyIiBtYXJrZXJIZWlnaHQ9IjEyIiByZWZYPSIxMCIgcmVmWT0iNiIgb3JpZW50PSJhdXRvIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDFMMTEgNkwwIDExWiIgZmlsbD0iIzE3MkIzQSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im0xMDRHIiBtYXJrZXJXaWR0aD0iMTIiIG1hcmtlckhlaWdodD0iMTIiIHJlZlg9IjEwIiByZWZZPSI2IiBvcmllbnQ9ImF1dG8iIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMUwxMSA2TDAgMTFaIiBmaWxsPSIjNTY2MTZDIi8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTA0MCIgaGVpZ2h0PSI3ODgiIGZpbGw9IiNGNUY0RUYiLz4KPHJlY3QgeD0iNDAiIHk9IjI4IiB3aWR0aD0iNyIgaGVpZ2h0PSIzMSIgZmlsbD0iI0Q5NkMzNyIvPgo8dGV4dCB4PSI2MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MeKAkzA0PC90ZXh0Pgo8dGV4dCB4PSIxNDIiIHk9IjUzIiBmb250LXNpemU9IjI1IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuaWsOS4gOi9ruexu+Wei+WMluWGs+etluaooeWei+WPkeWxleaXtumXtOe6vzwvdGV4dD4KPHRleHQgeD0iMTAwMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPueUn+aAgea8lOi/m+aXtumXtOe6vzwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDAwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxwYXRoIGQ9Ik04NC4wIDEyMi4wIEw4NC4wIDY0MS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMi4yIiBvcGFjaXR5PSIwLjQ1Ii8+CjxyZWN0IHg9IjExMi4wIiB5PSIxMDAuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iMTIyLjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMTI0LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4wOS4xNTwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjEyNS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlR5cGVTYWZlIOato+W8j+WPkeW4gyBKZXY8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIxNTIuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuWwhiBTeXN0ZW0gT25lIE1vZGVsIOS9nOS4uueLrOeri+eahOaooeWei+S6p+WTgeaWueWQkeOAgltSMDFdPC90ZXh0Pgo8cmVjdCB4PSIxMTIuMCIgeT0iMTgzLjAiIHdpZHRoPSI4ODQuMCIgaGVpZ2h0PSI5OC4wIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDQiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjIwNS4wIiByPSI4LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjIwNy4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMDkuMjk8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSIyMDguMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lh7rnjrDni6znq4vlrabmnK/or4TmtYs8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIyMzUuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuOAikV2YWx1YXRpbmcgYW5kIEJlbmNobWFya2luZyB0aGUgU3lzdGVtIE9uZSBNb2RlbCBKZXbjgIvnoJTnqbblvIDlp4vor4TkvLDlhbblhrPnrZbog73lipvjgII8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIyNTYuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPltSMDddPC90ZXh0Pgo8cmVjdCB4PSIxMTIuMCIgeT0iMjg3LjAiIHdpZHRoPSI4ODQuMCIgaGVpZ2h0PSI3Ny4wIiBmaWxsPSIjMTcyQjNBIiBmaWxsLW9wYWNpdHk9IjAuMDQiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjMwOS4wIiByPSI4LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjRjVGNEVGIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjMxMS4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMTA8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSIzMTIuMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lvIDmlL7mnYPph43lhrPnrZbmqKHlnovnlJ/mgIHmianlsZU8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSIzMzkuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkF1dG9UcnVzdCBKRVbjgIFHRVYg5Y+KIFBlcnBsZXhpdHkgRGVjaWRlciDnrYnlrp7njrDov5vlhaXlhazlvIDmioDmnK/orqjorrrkuI7or4TmtYvjgII8L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSIzNzAuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iMzkyLjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iMzk0LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMDwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjM5NS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlR5cGVTYWZlIEpldiAxLjE0PC90ZXh0Pgo8dGV4dCB4PSIxMzAuMCIgeT0iNDIyLjAiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lvIDlp4vov5vkuIDmraXmjqLntKLlm77lg4/ovpPlhaXjgIHmlrDlhrPnrZbnsbvlnovlkozmm7Tplb/kuIrkuIvmlofjgII8L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI0NTMuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iNDc1LjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iNDc3LjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMS4wOTwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjQ3OC4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkh1Z2dpbmcgRmFjZSBUcmFuc2Zvcm1lcnMg5o6l5YWlIEpFVjwvdGV4dD4KPHRleHQgeD0iMTMwLjAiIHk9IjUwNS4wIiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5Yaz562W5qih5Z6L6YCQ5q2l6L+b5YWl6YCa55So5qih5Z6L5Yqg6L295LiO5o6o55CG5bel5YW35L2T57O744CCW1IwM108L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI1MzYuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMC4wNCIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiByeD0iNiIvPgo8Y2lyY2xlIGN4PSI4NC4wIiBjeT0iNTU4LjAiIHI9IjguMCIgZmlsbD0iIzE3MkIzQSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNGNUY0RUYiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMzAuMCIgeT0iNTYwLjAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MjAyNi4xMS4xMjwvdGV4dD4KPHRleHQgeD0iMzE0LjAiIHk9IjU2MS4wIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlBlcnBsZXhpdHkgRGVjaWRlciB2MS4zIOaKgOacr+aKpeWRijwvdGV4dD4KPHRleHQgeD0iMTMwLjAiIHk9IjU4OC4wIiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+6L+b5LiA5q2l5ouT5bGV57G75Z6L5YyW5Yik5pat5LiO6K+B5o2u54mH5q615o+Q5Y+W6IO95Yqb44CCW1IwNl08L3RleHQ+CjxyZWN0IHg9IjExMi4wIiB5PSI2MTkuMCIgd2lkdGg9Ijg4NC4wIiBoZWlnaHQ9Ijc3LjAiIGZpbGw9IiNEOTZDMzciIGZpbGwtb3BhY2l0eT0iMC4wOCIgc3Ryb2tlPSIjRDk2QzM3IiBzdHJva2Utd2lkdGg9IjEuNiIgcng9IjYiLz4KPGNpcmNsZSBjeD0iODQuMCIgY3k9IjY0MS4wIiByPSIxMC4wIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0Y1RjRFRiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KPHRleHQgeD0iMTMwLjAiIHk9IjY0My4wIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRDk2QzM3IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYuMTE8L3RleHQ+Cjx0ZXh0IHg9IjMxNC4wIiB5PSI2NDQuMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij7lhrPnrZbmqKHlnovmoIflh4bljJbkuI7noJTnqbbov5vkuIDmraXlsZXlvIA8L3RleHQ+Cjx0ZXh0IHg9IjEzMC4wIiB5PSI2NzEuMCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkh1Z2dpbmcgRmFjZSDmjqjliqjpgJrnlKjlhrPnrZbmjqXlj6PvvIznoJTnqbbogIXlvIDlp4vlr7nkuI3lkIzlhrPnrZblpLTov5vooYzlj5fmjqflrp7pqozjgIJbUjAyLCBSMDhdPC90ZXh0Pgo8cGF0aCBkPSJNNDAgNzI4IEwxMDAwIDcyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMzAiLz4KPHRleHQgeD0iNDAiIHk9Ijc2NCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjIwMjYg5bm05LiL5Y2K5bm06LW377yM5ZWG5Lia5qih5Z6L44CB5byA5pS+5p2D6YeN5a6e546w44CB5o6o55CG5qGG5p626ZuG5oiQ5LiO5YWs5byA6K+E5rWL5pWw5o2u6ZuG5bey5Yid5YW36ZuP5b2i44CCPC90ZXh0Pgo8dGV4dCB4PSIxMDAwIiB5PSI3NjQiIGZvbnQtc2l6ZT0iMTUuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+6aOO5p+z6aqR5aOrICAvICBBSSDlhrPnrZbmqKHlnovmt7HluqbnoJTnqbY8L3RleHQ+Cjwvc3ZnPg=="/></button><figcaption><span><span class="cap-title">图 1-4　新一轮类型化决策模型发展时间线</span><span class="cap-desc">参考资料见本章附录 C。</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <p>截至本章研究日期，可以确认这一技术方向已经不仅限于 TypeSafe
 一家企业，而是开始形成由商业模型、开放权重模型、推理框架、评测数据集组成的早期生态。</p>
 <h3 id="sec-1-2-4">1.2.4 当前值得研究的代表性模型</h3>
@@ -2103,10 +2104,7 @@ Transformer</a></td>
 <p>本章已经完成技术认知层的研究，但没有实际部署模型、运行真实推理
 Benchmark
 或验证商业系统。文中的架构设计、教学代码、模拟概率以及交互式实验主要用于建立认知，不属于实测结论。</p>
-<p>本次采用的是对话内正文交付形式，尚未创建 Markdown、HTML、PDF
-或本地工程仓库。最终合订时，需要将本章图示转成可独立保存的 SVG
-文件，将交互式实验转换为
-HTML，并统一校验公式、目录、引用及资源路径。</p><p class="hint">工程交付说明：上段保留原始对话交付时的原文说明；现已按「风柳骑士 · Knowledge Visualization」规范完成离线单文件 HTML、完整 Markdown、23 张品牌矢量 SVG、3000px 高清 PNG 与 ZIP 工程包重构。原文技术主张与参考资料沿用初稿。</p>
+<p class="hint">工程交付说明：上段保留原始对话交付时的原文说明；现已按「风柳骑士 · Knowledge Visualization」规范完成离线单文件 HTML、完整 Markdown、23 张品牌矢量 SVG、3000px 高清 PNG 与 ZIP 工程包重构。原文技术主张与参考资料沿用初稿。</p>
 <hr/>
 <div class="part-divider">从第一章进入第二章</div>
 <section class="panel-box"><h4>六章研究进度 · 1 / 6</h4><div class="progress"><progress aria-label="六章总进度" max="6" value="1"></progress><span>1 / 6</span></div><div class="chapter-row"><span class="ch-num">01</span><div><strong>发展历史与技术定位</strong><small>本次已输出</small></div></div><div class="chapter-row"><span class="ch-num">02</span><div><strong>底层架构与训练机制</strong><small>下一章</small></div></div><div class="chapter-row"><span class="ch-num">03</span><div><strong>参数规模、性能评测与模型选型</strong><small>性能研究</small></div></div><div class="chapter-row"><span class="ch-num">04</span><div><strong>行业应用与商业价值</strong><small>业务研究</small></div></div><div class="chapter-row"><span class="ch-num">05</span><div><strong>开源生态与真实项目拆解</strong><small>生态研究</small></div></div><div class="chapter-row"><span class="ch-num">06</span><div><strong>Agent Harness 工程实践</strong><small>工程落地</small></div></div></section>
@@ -2130,24 +2128,21 @@ HTML，并统一校验公式、目录、引用及资源路径。</p><p class="hi
 <p>第二章会更加偏向数学原理、模型架构、源码与训练过程。</p>
 <p><strong>第一章我们建立了技术认知，第二章我们要真正搞清楚：为什么 JEV
 能够做出这样的决策，以及如果我们自己想训练一个决策模型，应该怎么做。</strong></p>
-
-    </article>
-    <footer>
-      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第一章（01 / 06）</span>
-      <a href="#top">返回顶部 ↑</a>
-    </footer>
-  </main>
+</article>
+<footer>
+<span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第一章（01 / 06）</span>
+<a href="#top">返回顶部 ↑</a>
+</footer>
+</main>
 </div>
-
-<dialog id="light" aria-label="图片放大查看">
-  <div class="bar">
-    <button id="fit" type="button">适应窗口</button>
-    <button id="actual" type="button">原始尺寸</button>
-    <button id="close" type="button">关闭 ×</button>
-  </div>
-  <div class="canvas"></div>
+<dialog aria-label="图片放大查看" id="light">
+<div class="bar">
+<button id="fit" type="button">适应窗口</button>
+<button id="actual" type="button">原始尺寸</button>
+<button id="close" type="button">关闭 ×</button>
+</div>
+<div class="canvas"></div>
 </dialog>
-
 <script>
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
 const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};

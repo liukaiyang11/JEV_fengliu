@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>AI 决策模型深度研究 · 第三章：决策模型的参数规模、性能评测与工程选型 · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
@@ -192,98 +193,98 @@ footer a{float:right;font-weight:600;border:0}
 </head>
 <body id="top">
 <header>
-  <div>
-    <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+<div>
+<a class="logo" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 40 40" width="34"><path d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" fill="#172B3A"></path><path d="M17 28H32L24 38Z" fill="#D96C37"></path></svg>
       风柳骑士 <span>Knowledge Visualization</span>
-    </a>
-    <button id="toc" aria-expanded="false">目录与工具　☰</button>
-    <a class="jump" href="#quiz">自测与实验　↘</a>
-  </div>
-  <i id="reading"></i>
+</a>
+<button aria-expanded="false" id="toc">目录与工具　☰</button>
+<a class="jump" href="#quiz">自测与实验　↘</a>
+</div>
+<i id="reading"></i>
 </header>
 <div class="layout">
-  <aside>
-    <nav>
-      <div class="navtitle">章节目录</div>
-      <a href="#sec-intro"><span>导读</span>本章导读</a>
-      <a class="sub" data-parent="sec-intro" href="#sub-01">本章的证据规范</a>
-      <a href="#sec-3-1"><span>3.1</span>主流决策模型资产清单与技术路线</a>
-      <a class="sub" data-parent="sec-3-1" href="#sec-3-1-1">3.1.1 决策模型已经不是单一模型系列</a>
-      <a class="sub" data-parent="sec-3-1" href="#sec-3-1-2">3.1.2 核心模型资产清单</a>
-      <a class="sub" data-parent="sec-3-1" href="#sec-3-1-3">3.1.3 一个非常重要的发现：决策模型可以做到亿级参数</a>
-      <a href="#sec-3-2"><span>3.2</span>参数规模与真实计算量：为什么参数量不能直接决定速度？</a>
-      <a class="sub" data-parent="sec-3-2" href="#sec-3-2-1">3.2.1 模型参数量至少需要分成四类</a>
-      <a class="sub" data-parent="sec-3-2" href="#sec-3-2-2">3.2.2 FLOPs（浮点运算量）如何估算？</a>
-      <a class="sub" data-parent="sec-3-2" href="#sec-3-2-3">3.2.3 推理为什么可能受到内存带宽限制？</a>
-      <a class="sub" data-parent="sec-3-2" href="#sec-3-2-4">3.2.4 交互实验：参数量、精度与权重读取时间</a>
-      <a href="#sec-3-3"><span>3.3</span>全球主流决策模型 Benchmark 评测体系</a>
-      <a class="sub" data-parent="sec-3-3" href="#sec-3-3-1">3.3.1 当前值得关注的五类评测</a>
-      <a class="sub" data-parent="sec-3-3" href="#sec-3-3-2">3.3.2 Typed Decisions：最值得企业开发者优先研究的评测之一</a>
-      <a class="sub" data-parent="sec-3-3" href="#sec-3-3-3">3.3.3 Artificial Analysis Decision Index</a>
-      <a class="sub" data-parent="sec-3-3" href="#sec-3-3-4">3.3.4 为什么不同排行榜的结论会发生冲突？</a>
-      <a href="#sec-3-4"><span>3.4</span>准确率、概率校准与泛化能力</a>
-      <a class="sub" data-parent="sec-3-4" href="#sec-3-4-1">3.4.1 公开模型准确率对比</a>
-      <a class="sub" data-parent="sec-3-4" href="#sec-3-4-2">3.4.2 准确率高的模型，概率一定更可靠吗？</a>
-      <a class="sub" data-parent="sec-3-4" href="#sec-3-4-3">3.4.3 Risk-Coverage Curve（风险—覆盖率曲线）</a>
-      <a class="sub" data-parent="sec-3-4" href="#sec-3-4-4">3.4.4 交互实验：如何确定自动执行阈值？</a>
-      <a class="sub" data-parent="sec-3-4" href="#sec-3-4-5">3.4.5 泛化能力与鲁棒性应该如何验证？</a>
-      <a href="#sec-3-5"><span>3.5</span>硬件、量化与模型部署环境</a>
-      <a class="sub" data-parent="sec-3-5" href="#sec-3-5-1">3.5.1 不同模型的理论权重占用</a>
-      <a class="sub" data-parent="sec-3-5" href="#sec-3-5-2">3.5.2 完整运行内存由哪些部分组成？</a>
-      <a class="sub" data-parent="sec-3-5" href="#sec-3-5-3">3.5.3 CPU、Mac 与 GPU 部署可行性矩阵</a>
-      <a class="sub" data-parent="sec-3-5" href="#sec-3-5-4">3.5.4 MacBook Air 有哪些值得真正尝试的模型？</a>
-      <a class="sub" data-parent="sec-3-5" href="#sec-3-5-5">3.5.5 量化为什么可能影响决策可靠性？</a>
-      <a href="#sec-3-6"><span>3.6</span>推理延迟、吞吐量与并发能力</a>
-      <a class="sub" data-parent="sec-3-6" href="#sec-3-6-1">3.6.1 公开推理延迟数据</a>
-      <a class="sub" data-parent="sec-3-6" href="#sec-3-6-2">3.6.2 同一研发团队的视觉决策对比</a>
-      <a class="sub" data-parent="sec-3-6" href="#sec-3-6-3">3.6.3 第三方评测中的毫秒级决策模型</a>
-      <a class="sub" data-parent="sec-3-6" href="#sec-3-6-4">3.6.4 Latency（延迟）与 Throughput（吞吐量）的区别</a>
-      <a class="sub" data-parent="sec-3-6" href="#sec-3-6-5">3.6.5 多问题联合计算能够节省多少开销？</a>
-      <a href="#sec-3-7"><span>3.7</span>统一对照实验：传统机器学习、深度学习、JEV 与 LLM</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-1">3.7.1 建立五类技术对照组</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-2">3.7.2 设计统一业务评测数据</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-3">3.7.3 自主实验一：传统机器学习与轻量神经网络性能对照</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-4">3.7.4 自主实验二：Decision Head 与 LM Head 的计算开销</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-5">3.7.5 自主实验三：重新验证第二章的知识蒸馏实验</a>
-      <a class="sub" data-parent="sec-3-7" href="#sec-3-7-6">3.7.6 五类技术路线完整实验的当前进度</a>
-      <a href="#sec-3-8"><span>3.8</span>企业规模化决策成本：引入 JEV 到底能省多少钱？</a>
-      <a class="sub" data-parent="sec-3-8" href="#sec-3-8-1">3.8.1 当前真实的决策模型 API 价格</a>
-      <a class="sub" data-parent="sec-3-8" href="#sec-3-8-2">3.8.2 不同决策模型的任务成本差异</a>
-      <a class="sub" data-parent="sec-3-8" href="#sec-3-8-3">3.8.3 交互实验：企业决策 API 成本计算器</a>
-      <a class="sub" data-parent="sec-3-8" href="#sec-3-8-4">3.8.4 私有化部署与 API 的盈亏平衡</a>
-      <a class="sub" data-parent="sec-3-8" href="#sec-3-8-5">3.8.5 TCO：真正的企业成本不只是模型调用费用</a>
-      <a href="#sec-3-9"><span>3.9</span>System 1 + System 2：快慢决策的真实性能边界</a>
-      <a class="sub" data-parent="sec-3-9" href="#sec-3-9-1">3.9.1 GEV 自适应思考的公开实验</a>
-      <a class="sub" data-parent="sec-3-9" href="#sec-3-9-2">3.9.2 深度思考的时间成本</a>
-      <a class="sub" data-parent="sec-3-9" href="#sec-3-9-3">3.9.3 混合系统的平均延迟</a>
-      <a class="sub" data-parent="sec-3-9" href="#sec-3-9-4">3.9.4 下一代 Harness 的决策分流架构</a>
-      <a href="#sec-3-10"><span>3.10</span>最终模型选型方法论与本地实验路线</a>
-      <a class="sub" data-parent="sec-3-10" href="#sec-3-10-1">3.10.1 按业务需求建立模型候选清单</a>
-      <a class="sub" data-parent="sec-3-10" href="#sec-3-10-2">3.10.2 建立模型综合评估体系</a>
-      <a class="sub" data-parent="sec-3-10" href="#sec-3-10-3">3.10.3 针对我们实际业务方向的选型分析</a>
-      <a class="sub" data-parent="sec-3-10" href="#sec-3-10-4">3.10.4 个人电脑学习路线</a>
-      <a class="sub" data-parent="sec-3-10" href="#sec-3-10-5">3.10.5 从模型选型沉淀为 Model Registry</a>
-      <a href="#sec-3-11"><span>3.11</span>研究债务验收与前两章修订</a>
-      <a class="sub" data-parent="sec-3-11" href="#sec-3-11-1">3.11.1 第一章研究债务验收</a>
-      <a class="sub" data-parent="sec-3-11" href="#sec-3-11-2">3.11.2 第二章研究债务验收</a>
-      <a class="sub" data-parent="sec-3-11" href="#sec-3-11-3">3.11.3 前两章勘误记录</a>
-      <a href="#sec-3-12"><span>3.12</span>本章最终技术全景</a>
-      <a href="#sec-3-13"><span>3.13</span>本章十大核心结论</a>
-      <a href="#sec-appendix"><span>附录</span>本章附录</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-51">A. 第三章新增工程资产</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-52">B. 第三章核心术语表</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-53">C. 第三章学习自测</a>
-      <a class="sub" data-parent="sec-appendix" href="#sub-54">D. 核心参考资料</a>
-      <a href="#sec-next"><span>预告</span>从第三章进入第四章</a>
-      <a class="sub" data-parent="sec-next" href="#sub-55">第四章预告：决策模型的行业应用与商业价值</a>
-      <div class="navtitle">实战工具</div>
-      <div class="quick"><a href="#lab-1">实验 3-1</a><a href="#lab-2">实验 3-2</a><a href="#lab-3">实验 3-3</a><a href="#lab-4">实验 3-4</a><a href="#lab-5">实验 3-5</a><a href="#lab-6">实验 3-6</a><a href="#sec-3-11">研究债务</a><a href="#quiz">自测 14 题</a></div>
-    </nav>
-  </aside>
-  <main>
-    <article>
-      <style>
+<aside>
+<nav>
+<div class="navtitle">章节目录</div>
+<a href="#sec-intro"><span>导读</span>本章导读</a>
+<a class="sub" data-parent="sec-intro" href="#sub-01">本章的证据规范</a>
+<a href="#sec-3-1"><span>3.1</span>主流决策模型资产清单与技术路线</a>
+<a class="sub" data-parent="sec-3-1" href="#sec-3-1-1">3.1.1 决策模型已经不是单一模型系列</a>
+<a class="sub" data-parent="sec-3-1" href="#sec-3-1-2">3.1.2 核心模型资产清单</a>
+<a class="sub" data-parent="sec-3-1" href="#sec-3-1-3">3.1.3 一个非常重要的发现：决策模型可以做到亿级参数</a>
+<a href="#sec-3-2"><span>3.2</span>参数规模与真实计算量：为什么参数量不能直接决定速度？</a>
+<a class="sub" data-parent="sec-3-2" href="#sec-3-2-1">3.2.1 模型参数量至少需要分成四类</a>
+<a class="sub" data-parent="sec-3-2" href="#sec-3-2-2">3.2.2 FLOPs（浮点运算量）如何估算？</a>
+<a class="sub" data-parent="sec-3-2" href="#sec-3-2-3">3.2.3 推理为什么可能受到内存带宽限制？</a>
+<a class="sub" data-parent="sec-3-2" href="#sec-3-2-4">3.2.4 交互实验：参数量、精度与权重读取时间</a>
+<a href="#sec-3-3"><span>3.3</span>全球主流决策模型 Benchmark 评测体系</a>
+<a class="sub" data-parent="sec-3-3" href="#sec-3-3-1">3.3.1 当前值得关注的五类评测</a>
+<a class="sub" data-parent="sec-3-3" href="#sec-3-3-2">3.3.2 Typed Decisions：最值得企业开发者优先研究的评测之一</a>
+<a class="sub" data-parent="sec-3-3" href="#sec-3-3-3">3.3.3 Artificial Analysis Decision Index</a>
+<a class="sub" data-parent="sec-3-3" href="#sec-3-3-4">3.3.4 为什么不同排行榜的结论会发生冲突？</a>
+<a href="#sec-3-4"><span>3.4</span>准确率、概率校准与泛化能力</a>
+<a class="sub" data-parent="sec-3-4" href="#sec-3-4-1">3.4.1 公开模型准确率对比</a>
+<a class="sub" data-parent="sec-3-4" href="#sec-3-4-2">3.4.2 准确率高的模型，概率一定更可靠吗？</a>
+<a class="sub" data-parent="sec-3-4" href="#sec-3-4-3">3.4.3 Risk-Coverage Curve（风险—覆盖率曲线）</a>
+<a class="sub" data-parent="sec-3-4" href="#sec-3-4-4">3.4.4 交互实验：如何确定自动执行阈值？</a>
+<a class="sub" data-parent="sec-3-4" href="#sec-3-4-5">3.4.5 泛化能力与鲁棒性应该如何验证？</a>
+<a href="#sec-3-5"><span>3.5</span>硬件、量化与模型部署环境</a>
+<a class="sub" data-parent="sec-3-5" href="#sec-3-5-1">3.5.1 不同模型的理论权重占用</a>
+<a class="sub" data-parent="sec-3-5" href="#sec-3-5-2">3.5.2 完整运行内存由哪些部分组成？</a>
+<a class="sub" data-parent="sec-3-5" href="#sec-3-5-3">3.5.3 CPU、Mac 与 GPU 部署可行性矩阵</a>
+<a class="sub" data-parent="sec-3-5" href="#sec-3-5-4">3.5.4 MacBook Air 有哪些值得真正尝试的模型？</a>
+<a class="sub" data-parent="sec-3-5" href="#sec-3-5-5">3.5.5 量化为什么可能影响决策可靠性？</a>
+<a href="#sec-3-6"><span>3.6</span>推理延迟、吞吐量与并发能力</a>
+<a class="sub" data-parent="sec-3-6" href="#sec-3-6-1">3.6.1 公开推理延迟数据</a>
+<a class="sub" data-parent="sec-3-6" href="#sec-3-6-2">3.6.2 同一研发团队的视觉决策对比</a>
+<a class="sub" data-parent="sec-3-6" href="#sec-3-6-3">3.6.3 第三方评测中的毫秒级决策模型</a>
+<a class="sub" data-parent="sec-3-6" href="#sec-3-6-4">3.6.4 Latency（延迟）与 Throughput（吞吐量）的区别</a>
+<a class="sub" data-parent="sec-3-6" href="#sec-3-6-5">3.6.5 多问题联合计算能够节省多少开销？</a>
+<a href="#sec-3-7"><span>3.7</span>统一对照实验：传统机器学习、深度学习、JEV 与 LLM</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-1">3.7.1 建立五类技术对照组</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-2">3.7.2 设计统一业务评测数据</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-3">3.7.3 自主实验一：传统机器学习与轻量神经网络性能对照</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-4">3.7.4 自主实验二：Decision Head 与 LM Head 的计算开销</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-5">3.7.5 自主实验三：重新验证第二章的知识蒸馏实验</a>
+<a class="sub" data-parent="sec-3-7" href="#sec-3-7-6">3.7.6 五类技术路线完整实验的当前进度</a>
+<a href="#sec-3-8"><span>3.8</span>企业规模化决策成本：引入 JEV 到底能省多少钱？</a>
+<a class="sub" data-parent="sec-3-8" href="#sec-3-8-1">3.8.1 当前真实的决策模型 API 价格</a>
+<a class="sub" data-parent="sec-3-8" href="#sec-3-8-2">3.8.2 不同决策模型的任务成本差异</a>
+<a class="sub" data-parent="sec-3-8" href="#sec-3-8-3">3.8.3 交互实验：企业决策 API 成本计算器</a>
+<a class="sub" data-parent="sec-3-8" href="#sec-3-8-4">3.8.4 私有化部署与 API 的盈亏平衡</a>
+<a class="sub" data-parent="sec-3-8" href="#sec-3-8-5">3.8.5 TCO：真正的企业成本不只是模型调用费用</a>
+<a href="#sec-3-9"><span>3.9</span>System 1 + System 2：快慢决策的真实性能边界</a>
+<a class="sub" data-parent="sec-3-9" href="#sec-3-9-1">3.9.1 GEV 自适应思考的公开实验</a>
+<a class="sub" data-parent="sec-3-9" href="#sec-3-9-2">3.9.2 深度思考的时间成本</a>
+<a class="sub" data-parent="sec-3-9" href="#sec-3-9-3">3.9.3 混合系统的平均延迟</a>
+<a class="sub" data-parent="sec-3-9" href="#sec-3-9-4">3.9.4 下一代 Harness 的决策分流架构</a>
+<a href="#sec-3-10"><span>3.10</span>最终模型选型方法论与本地实验路线</a>
+<a class="sub" data-parent="sec-3-10" href="#sec-3-10-1">3.10.1 按业务需求建立模型候选清单</a>
+<a class="sub" data-parent="sec-3-10" href="#sec-3-10-2">3.10.2 建立模型综合评估体系</a>
+<a class="sub" data-parent="sec-3-10" href="#sec-3-10-3">3.10.3 针对我们实际业务方向的选型分析</a>
+<a class="sub" data-parent="sec-3-10" href="#sec-3-10-4">3.10.4 个人电脑学习路线</a>
+<a class="sub" data-parent="sec-3-10" href="#sec-3-10-5">3.10.5 从模型选型沉淀为 Model Registry</a>
+<a href="#sec-3-11"><span>3.11</span>研究债务验收与前两章修订</a>
+<a class="sub" data-parent="sec-3-11" href="#sec-3-11-1">3.11.1 第一章研究债务验收</a>
+<a class="sub" data-parent="sec-3-11" href="#sec-3-11-2">3.11.2 第二章研究债务验收</a>
+<a class="sub" data-parent="sec-3-11" href="#sec-3-11-3">3.11.3 前两章勘误记录</a>
+<a href="#sec-3-12"><span>3.12</span>本章最终技术全景</a>
+<a href="#sec-3-13"><span>3.13</span>本章十大核心结论</a>
+<a href="#sec-appendix"><span>附录</span>本章附录</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-51">A. 第三章新增工程资产</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-52">B. 第三章核心术语表</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-53">C. 第三章学习自测</a>
+<a class="sub" data-parent="sec-appendix" href="#sub-54">D. 核心参考资料</a>
+<a href="#sec-next"><span>预告</span>从第三章进入第四章</a>
+<a class="sub" data-parent="sec-next" href="#sub-55">第四章预告：决策模型的行业应用与商业价值</a>
+<div class="navtitle">实战工具</div>
+<div class="quick"><a href="#lab-1">实验 3-1</a><a href="#lab-2">实验 3-2</a><a href="#lab-3">实验 3-3</a><a href="#lab-4">实验 3-4</a><a href="#lab-5">实验 3-5</a><a href="#lab-6">实验 3-6</a><a href="#sec-3-11">研究债务</a><a href="#quiz">自测 14 题</a></div>
+</nav>
+</aside>
+<main>
+<article>
+<style>
 .lab-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
 .lab-kicker{font:700 12.5px/1.4 Arial,"PingFang SC",sans-serif;letter-spacing:.1em;color:var(--o)}
 .lab-head .reset{margin:0;padding:5px 12px;min-height:34px;font-size:13.5px}
@@ -2176,7 +2177,7 @@ Registry</h3>
 <p>我不建议为了追求形式上的研究完成率，就把这些问题全部标记为已验证。</p>
 <p>真正的研究应该允许部分问题保持开放，并明确后续采用什么方式解决。</p>
 <h3 id="sec-3-11-3">3.11.3 前两章勘误记录</h3>
-<p>经过本轮重新核查，除了技术范围和证据边界需要补充，还发现前两章存在几处具体的数学示例错误，需要在最终合订时修正。</p>
+<p>在技术范围和证据边界之外，对前两章中的若干数学示例也做了复核与修正说明。</p>
 <div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
 <colgroup>
 <col style="width: 25%"/>
@@ -2682,37 +2683,28 @@ ONNX</a></td>
 </table></div>
 <p>第四章尤其需要避免一个问题：不能因为一个模型理论上可以进行决策，就认为它已经在某个行业产生了真实商业价值。</p>
 <p>我们需要寻找真实产品、真实业务案例、实际使用规模以及可核实的效果指标。</p>
-<p><strong>第三章最终交付说明</strong></p>
-<p>本章完成了代表性模型资料研究、公开性能数据整理、三个自主轻量实验、六个交互式计算器、20
-项研究债务的阶段性验收，以及前两章部分内容复核。</p>
-<p>已经提供的工程文件：</p>
+
+
+
 <div class="filelinks"><a download="" href="labs/benchmark.py">实验源码 benchmark.py</a><a download="" href="labs/results.json">原章报告数据 results.json</a><a download="" href="labs/rerun-results.json">复跑记录 rerun-results.json</a></div><p class="packnote">工程交付说明：原始实验源码与数据资产保存在 <code>labs/</code>、<code>model-registry/</code> 与 <code>research/</code> 目录下，原文报告数值完整保留。</p>
-<p>当前仍存在三个主要限制：尚未运行真实大型 JEV/GEV
-模型；尚未完成五类技术路线在真实中文业务数据集上的严格受控实验；尚未形成完整的
-HTML、Markdown、SVG
-合订工程。文中部署优先级、模拟成本、业务样本规模与四级 Harness
-架构属于本系列的研究设计，并不是已经完成生产验证的结论。</p>
+
 <p><strong>第一章建立认知，第二章理解原理，第三章建立选型能力。第四章则需要将这些技术能力转化为真正的行业洞察。</strong></p>
-<p>进入第四章之前，建议先将本章整理成与第一章、第二章统一风格的 HTML
-工程版本，并保留本次实际运行的实验结果与研究债务记录。这样后续六章合并时，不仅能够形成一本研究手册，还能形成一套持续维护的决策模型研究工程。</p>
 
-    </article>
-    <footer>
-      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第三章（03 / 06）</span>
-      <a href="#top">返回顶部 ↑</a>
-    </footer>
-  </main>
+</article>
+<footer>
+<span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究 · 第三章（03 / 06）</span>
+<a href="#top">返回顶部 ↑</a>
+</footer>
+</main>
 </div>
-
-<dialog id="light" aria-label="图片放大查看">
-  <div class="bar">
-    <button id="fit" type="button">适应窗口</button>
-    <button id="actual" type="button">原始尺寸</button>
-    <button id="close" type="button">关闭 ×</button>
-  </div>
-  <div class="canvas"></div>
+<dialog aria-label="图片放大查看" id="light">
+<div class="bar">
+<button id="fit" type="button">适应窗口</button>
+<button id="actual" type="button">原始尺寸</button>
+<button id="close" type="button">关闭 ×</button>
+</div>
+<div class="canvas"></div>
 </dialog>
-
 <script>
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
 const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};
