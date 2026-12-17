@@ -1126,6 +1126,10 @@ def enhance_standalone_chapters(today: str, base_css: str):
     # Extract dark theme rules from base_css
     dark_css_lines = [line for line in base_css.splitlines() if line.startswith('html[data-theme="dark"]') or line.startswith('body,header,aside')]
     dark_css = "\n".join(dark_css_lines) + """
+math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Apple Symbols",math,serif}
+math annotation{display:none!important}
+math[display="block"]{display:block math!important;font-size:1.15em}
+math[display="inline"]{display:inline math!important}
 .ch-util-bar{display:inline-flex;align-items:center;gap:8px}
 .ch-home-link,.ch-theme-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13px;font-weight:600;color:var(--n);min-height:34px;white-space:nowrap}
 .ch-home-link:hover,.ch-theme-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
