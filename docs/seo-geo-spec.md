@@ -48,10 +48,13 @@
    - 自动为 6 个独立章节页（`jev-chapter01..06/index.html` 与 `jev-chapter0*.html`）注入统一的品牌亮/暗双主题样式与切换按钮（共享 `localStorage['jev-theme']`）；
    - 在独立章节页顶栏提供「← 返回全书合订本」导航，避免用户从搜索引擎或 AI 引用落地单章后迷失。
 
-### 模块 4：站外收录与权重反哺
+### 模块 4：站外收录、流量统计与权重反哺
 
 1. **GitHub 仓库元数据优化**：配置仓库 `homepage` 为 `https://liukaiyang11.github.io/JEV_fengliu/`，并设置精准 Topics 标签（`jev`、`gev`、`decision-models`、`agent-harness`、`ai-agents`、`llm`、`knowledge-visualization`、`geo`）。
-2. **搜索引擎主动提交**（上线后操作）：
+2. **双层轻量访问统计（零 Cookie、零后端）**：
+   - **前台展示**：接入 Vercount（`https://events.vercount.one/js`），在页脚实时展示全站访客数（UV）与阅读量（PV），离线打开自动静默隐藏；
+   - **后台看板**：接入开源无 Cookie 统计 **GoatCounter**（配置于 `viz-profile.json` → `analytics.goatcounter_code: "fengliu-jev"`，后台看板地址：`https://fengliu-jev.goatcounter.com/`），覆盖首页与全部 6 个独立章节页，用于追踪每日趋势、热门章节及知乎/GitHub/搜索引擎引流来源。
+3. **搜索引擎主动提交**（上线后操作）：
    - Google Search Console 提交 `https://liukaiyang11.github.io/JEV_fengliu/sitemap.xml`
    - Bing Webmaster Tools 提交同上 Sitemap（Bing 索引同步服务于 ChatGPT Search / Copilot）
 
