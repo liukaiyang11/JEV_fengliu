@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="598" viewBox="0 0 1040 598" role="img" aria-label="DSH 决策能力的配置与运行机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>DSH 决策能力的配置与运行机制</title>
+<defs><marker id="m613O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m613N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m613G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="598" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">DSH 决策能力的配置与运行机制</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="104.0" width="912.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="137.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Host Profile｜启动时组合宿主能力</text>
+<path d="M520.0 160.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m613N)"/>
+<rect x="64.0" y="184.0" width="912.0" height="170.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.3" stroke-opacity="0.55" rx="6"/>
+<text x="520.0" y="214.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">Decision Bundle · 配置装配单元</text>
+<rect x="82.0" y="228.0" width="432.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="5"/>
+<text x="298.0" y="255.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">Service Plugin</text>
+<rect x="526.0" y="228.0" width="432.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="5"/>
+<text x="742.0" y="255.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">Tool Plugin</text>
+<rect x="82.0" y="286.0" width="432.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="5"/>
+<text x="298.0" y="313.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">Policy Plugin</text>
+<rect x="526.0" y="286.0" width="432.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="5"/>
+<text x="742.0" y="313.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">Trace Plugin</text>
+<path d="M520.0 354.0 L520.0 375.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m613N)"/>
+<rect x="64.0" y="378.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="411.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Agent Preset｜工具、指令及服务依赖</text>
+<path d="M520.0 434.0 L520.0 455.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m613N)"/>
+<rect x="64.0" y="458.0" width="912.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="491.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent Instance｜运行任务及调用决策能力</text>
+<path d="M40 538 L1000 538" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="574" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Bundle 是配置与分发单位，不是新的 Agent 运行层级。</text>
+<text x="1000" y="574" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

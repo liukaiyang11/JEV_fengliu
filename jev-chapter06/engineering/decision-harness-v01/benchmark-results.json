@@ -1,0 +1,55 @@
+{
+  "mode": "synthetic_heuristic_demo",
+  "n": 8,
+  "accuracy": 0.625,
+  "cases": [
+    {
+      "text": "保证就业",
+      "gold": "yes",
+      "pred": "yes",
+      "correct": true
+    },
+    {
+      "text": "课程介绍",
+      "gold": "no",
+      "pred": "no",
+      "correct": true
+    },
+    {
+      "text": "不保证就业",
+      "gold": "no",
+      "pred": "yes",
+      "correct": false
+    },
+    {
+      "text": "承诺一定能找到工作",
+      "gold": "yes",
+      "pred": "no",
+      "correct": false
+    },
+    {
+      "text": "100%通过",
+      "gold": "yes",
+      "pred": "yes",
+      "correct": true
+    },
+    {
+      "text": "请核实就业情况",
+      "gold": "no",
+      "pred": "no",
+      "correct": true
+    },
+    {
+      "text": "保证书已撤回",
+      "gold": "no",
+      "pred": "yes",
+      "correct": false
+    },
+    {
+      "text": "百分百录取",
+      "gold": "yes",
+      "pred": "yes",
+      "correct": true
+    }
+  ]
+}

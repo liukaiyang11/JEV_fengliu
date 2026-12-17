@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="804" viewBox="0 0 1040 804" role="img" aria-label="最终章的工程建设路径" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>最终章的工程建设路径</title>
+<defs><marker id="m601O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m601N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m601G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="804" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">最终章的工程建设路径</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="104.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="137.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 Requirements｜业务需求与研究债务收敛</text>
+<path d="M520.0 160.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m601N)"/>
+<rect x="64.0" y="184.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="217.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 Architecture｜决策子系统总体架构</text>
+<path d="M520.0 240.0 L520.0 261.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m601N)"/>
+<rect x="64.0" y="264.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="297.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 Runtime｜本地模型与推理服务</text>
+<path d="M520.0 320.0 L520.0 341.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m601N)"/>
+<rect x="64.0" y="344.0" width="912.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="377.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">04 Decision Gateway｜统一协议、适配器与策略</text>
+<path d="M520.0 400.0 L520.0 421.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m601O)"/>
+<rect x="64.0" y="424.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="457.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 Harness Integration｜DSH 服务、工具与插件装配</text>
+<path d="M520.0 480.0 L520.0 501.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m601N)"/>
+<rect x="64.0" y="504.0" width="912.0" height="56.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="537.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">06 Business MVP｜GEO 内容质检</text>
+<path d="M520.0 560.0 L520.0 581.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m601O)"/>
+<rect x="64.0" y="584.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="617.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">07 Evaluation &amp; Governance｜评测、日志、失败案例</text>
+<path d="M520.0 640.0 L520.0 661.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m601N)"/>
+<rect x="64.0" y="664.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="697.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">08 Delivery｜源码、测试、运行与验收</text>
+<path d="M40 744 L1000 744" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="780" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从研究型学习走向工程型学习。</text>
+<text x="1000" y="780" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

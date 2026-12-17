@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-label="关键词判断实际实验结果" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>关键词判断实际实验结果</title>
+<defs><marker id="m617O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m617N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m617G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="430" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">关键词判断实际实验结果</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">实验分布图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="270" cy="232" r="98" fill="none" stroke="#56616C" stroke-opacity="0.22" stroke-width="34"/>
+<circle cx="270" cy="232" r="98" fill="none" stroke="#D96C37" stroke-width="34" stroke-dasharray="384.85 230.91" transform="rotate(-90 270 232)"/>
+<text x="270.0" y="236.0" font-size="34" fill="#D96C37" font-weight="700" text-anchor="middle">62.5%</text>
+<text x="270.0" y="264.0" font-size="15" fill="#56616C" font-weight="600" text-anchor="middle">样本准确率</text>
+<text x="470.0" y="164.0" font-size="22" fill="#172B3A" font-weight="700" text-anchor="start">正确判断：5 / 8</text>
+<text x="470.0" y="208.0" font-size="22" fill="#D96C37" font-weight="700" text-anchor="start">错误判断：3 / 8</text>
+<text x="470.0" y="260.0" font-size="17" fill="#56616C" font-weight="600" text-anchor="start">假阳性（FP · 误拦截）：2</text>
+<text x="470.0" y="294.0" font-size="17" fill="#56616C" font-weight="600" text-anchor="start">假阴性（FN · 漏检）：1</text>
+<path d="M40 370 L1000 370" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="406" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">八条合成样本的实际复跑结果；不是模型实测或行业准确率。</text>
+<text x="1000" y="406" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

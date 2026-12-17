@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="652" viewBox="0 0 1040 652" role="img" aria-label="个人电脑上的三个独立运行服务" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>个人电脑上的三个独立运行服务</title>
+<defs><marker id="m603O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m603N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m603G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="652" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">个人电脑上的三个独立运行服务</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">工程架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="104.0" width="912.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="137.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">MacBook Air · 本地环境</text>
+<path d="M520.0 160.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m603N)"/>
+<rect x="64.0" y="184.0" width="912.0" height="112.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="214.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">DeepSeek Harness</text>
+<rect x="82.0" y="228.0" width="876.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1" rx="5"/>
+<text x="520.0" y="255.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">127.0.0.1:3080 · Agent 运行层</text>
+<path d="M520.0 296.0 L520.0 317.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m603N)"/>
+<rect x="64.0" y="320.0" width="912.0" height="112.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="350.0" font-size="17" fill="#F5F4EF" font-weight="700" text-anchor="middle">Decision Gateway</text>
+<rect x="82.0" y="364.0" width="876.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="none" stroke-width="1" rx="5"/>
+<text x="520.0" y="391.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">127.0.0.1:8088 · 决策治理层</text>
+<path d="M520.0 432.0 L520.0 453.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m603O)"/>
+<rect x="64.0" y="456.0" width="912.0" height="112.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1.3" stroke-opacity="0.55" rx="6"/>
+<text x="520.0" y="486.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">Strands Decision Server</text>
+<rect x="82.0" y="500.0" width="876.0" height="48.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1" stroke-opacity="0.4" rx="5"/>
+<text x="520.0" y="527.0" font-size="13.5" fill="#172B3A" font-weight="600" text-anchor="middle">127.0.0.1:8099 · 模型计算层</text>
+<path d="M40 592 L1000 592" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="628" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">建议端口，三个进程独立部署。真实模型与 DSH 接入待验收。</text>
+<text x="1000" y="628" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

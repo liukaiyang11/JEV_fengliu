@@ -1,0 +1,192 @@
+[
+  {
+    "id": "D01",
+    "question": "决策模型生态清单",
+    "status": "已建立代表性清单"
+  },
+  {
+    "id": "D02",
+    "question": "参数量与激活参数",
+    "status": "部分公开数据已研究"
+  },
+  {
+    "id": "D03",
+    "question": "JEV 与 LLM 速度对照",
+    "status": "完整受控实验待执行"
+  },
+  {
+    "id": "D04",
+    "question": "与传统机器学习比较",
+    "status": "轻量基线已建立，完整语义实验待执行"
+  },
+  {
+    "id": "D05",
+    "question": "概率可靠性",
+    "status": "评价方法已建立，业务校准待执行"
+  },
+  {
+    "id": "D06",
+    "question": "快慢系统收益",
+    "status": "理论模型已建立"
+  },
+  {
+    "id": "D07",
+    "question": "五类技术销售场景对照",
+    "status": "待真实模型评测"
+  },
+  {
+    "id": "D08",
+    "question": "小模型与大模型比较",
+    "status": "特定公开评测证据"
+  },
+  {
+    "id": "D09",
+    "question": "技术选型方法论",
+    "status": "设计完成"
+  },
+  {
+    "id": "D10",
+    "question": "决策头计算开销",
+    "status": "孤立组件实验"
+  },
+  {
+    "id": "D11",
+    "question": "动态候选项泛化",
+    "status": "待真实模型测试"
+  },
+  {
+    "id": "D12",
+    "question": "单 Token LLM 公平对照",
+    "status": "待真实模型测试"
+  },
+  {
+    "id": "D13",
+    "question": "多问题联合计算",
+    "status": "公开实现及理论依据"
+  },
+  {
+    "id": "D14",
+    "question": "多问题干扰",
+    "status": "待专项测试"
+  },
+  {
+    "id": "D15",
+    "question": "Head-only 与 LoRA",
+    "status": "待受控训练实验"
+  },
+  {
+    "id": "D16",
+    "question": "蒸馏与概率校准",
+    "status": "原理与轻量实验阶段"
+  },
+  {
+    "id": "D17",
+    "question": "MoE 速度收益",
+    "status": "特定公开实验支持"
+  },
+  {
+    "id": "D18",
+    "question": "自动思考阈值",
+    "status": "理论和策略框架已建立"
+  },
+  {
+    "id": "D19",
+    "question": "Mac 本地部署",
+    "status": "安装路径明确，待设备实测"
+  },
+  {
+    "id": "D20",
+    "question": "JEV / GEV 真实调用",
+    "status": "待运行"
+  },
+  {
+    "id": "D21",
+    "question": "中文外呼语义能力",
+    "status": "待真实模型验证"
+  },
+  {
+    "id": "D22",
+    "question": "外呼质检标签体系",
+    "status": "初步业务设计完成"
+  },
+  {
+    "id": "D23",
+    "question": "GEO 批量质检一致性",
+    "status": "模拟工作台完成，待实测"
+  },
+  {
+    "id": "D24",
+    "question": "与人工审核一致率",
+    "status": "待真实业务数据"
+  },
+  {
+    "id": "D25",
+    "question": "合法业务读写接口",
+    "status": "代表性接口已研究，未全部核实"
+  },
+  {
+    "id": "D26",
+    "question": "DSH 插件扩展机制",
+    "status": "官方文档验证，实际集成待执行"
+  },
+  {
+    "id": "D27",
+    "question": "Coding Agent 上下文成本",
+    "status": "待系统级对照实验"
+  },
+  {
+    "id": "D28",
+    "question": "统一决策网关",
+    "status": "最小原型已实现"
+  },
+  {
+    "id": "D29",
+    "question": "国内客户付费意愿",
+    "status": "待商业试点"
+  },
+  {
+    "id": "D30",
+    "question": "个人现金流目标",
+    "status": "待商业试点"
+  },
+  {
+    "id": "D31",
+    "question": "多模型协议兼容性",
+    "status": "内部协议已实现，真实适配待执行"
+  },
+  {
+    "id": "D32",
+    "question": "Locate 字符区间兼容",
+    "status": "原理已研究，完整测试待执行"
+  },
+  {
+    "id": "D33",
+    "question": "版本与依赖管理",
+    "status": "标准库原型可运行，正式锁定机制待建设"
+  },
+  {
+    "id": "D34",
+    "question": "DSH Bundle 安装",
+    "status": "待真实环境编译及装配"
+  },
+  {
+    "id": "D35",
+    "question": "异常降级",
+    "status": "部分非法输入及异常治理已实现"
+  },
+  {
+    "id": "D36",
+    "question": "概率与业务权限分离",
+    "status": "原型测试通过"
+  },
+  {
+    "id": "D37",
+    "question": "许可证及供应链检查",
+    "status": "初步资料研究，完整审计待执行"
+  },
+  {
+    "id": "D38",
+    "question": "决策系统运行追踪",
+    "status": "基础日志已实现"
+  }
+]

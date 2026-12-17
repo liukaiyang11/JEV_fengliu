@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="538" viewBox="0 0 1040 538" role="img" aria-label="Decision Tool、Service 与 Hook" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Decision Tool、Service 与 Hook</title>
+<defs><marker id="m610O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m610N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m610G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="538" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Decision Tool、Service 与 Hook</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">三级对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="197.3" y="142.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">LEVEL 1 · Tool</text>
+<path d="M197.3 170.0 L197.3 191.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="46.0" y="194.0" width="302.7" height="66.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="197.3" y="232.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM 主动选择</text>
+<path d="M197.3 260.0 L197.3 281.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="46.0" y="284.0" width="302.7" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="197.3" y="322.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Tool</text>
+<path d="M197.3 350.0 L197.3 371.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="46.0" y="374.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="197.3" y="412.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">实现最简单；不必然减少 LLM 调用</text>
+<rect x="368.7" y="104.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="142.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">LEVEL 2 · Service</text>
+<path d="M520.0 170.0 L520.0 191.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="368.7" y="194.0" width="302.7" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="232.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">GEO / RAG / Agent Router</text>
+<path d="M520.0 260.0 L520.0 281.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="368.7" y="284.0" width="302.7" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="322.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Service</text>
+<path d="M520.0 350.0 L520.0 371.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="368.7" y="374.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="412.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">共享服务，复用模型调用</text>
+<rect x="691.3" y="104.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="842.7" y="142.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">LEVEL 3 · Hook</text>
+<path d="M842.7 170.0 L842.7 191.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="691.3" y="194.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="842.7" y="232.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Agent Runtime Event</text>
+<path d="M842.7 260.0 L842.7 281.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="691.3" y="284.0" width="302.7" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="842.7" y="322.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Hook</text>
+<path d="M842.7 350.0 L842.7 371.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m610N)"/>
+<rect x="691.3" y="374.0" width="302.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="842.7" y="412.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">继续 / 升级 / 复核</text>
+<path d="M40 478 L1000 478" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="514" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">逐级增加集成深度；真实 DSH 插件待验收。</text>
+<text x="1000" y="514" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

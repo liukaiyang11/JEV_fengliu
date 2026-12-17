@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-label="Decision Harness 持续优化飞轮" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Decision Harness 持续优化飞轮</title>
+<defs><marker id="m619O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m619N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m619G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="620" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">6–19</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Decision Harness 持续优化飞轮</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">闭环飞轮图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M593.5 152.9 A188 188 0 0 1 633.1 175.9" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m619N)"/>
+<path d="M706.6 303.1 A188 188 0 0 1 706.6 348.9" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m619N)"/>
+<path d="M633.1 476.1 A188 188 0 0 1 593.5 499.1" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m619O)"/>
+<path d="M446.5 499.1 A188 188 0 0 1 406.9 476.1" fill="none" stroke="#D96C37" stroke-width="2.6" opacity="1" marker-end="url(#m619O)"/>
+<path d="M333.4 348.9 A188 188 0 0 1 333.4 303.1" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m619N)"/>
+<path d="M406.9 175.9 A188 188 0 0 1 446.5 152.9" fill="none" stroke="#172B3A" stroke-width="2.6" opacity="1" marker-end="url(#m619N)"/>
+<rect x="426.0" y="104.0" width="188.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="129.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务运行</text>
+<text x="520.0" y="157.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 01</text>
+<rect x="588.8" y="198.0" width="188.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="682.8" y="223.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">日志追踪</text>
+<text x="682.8" y="251.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 02</text>
+<rect x="588.8" y="386.0" width="188.0" height="68.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="682.8" y="411.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Bad Case</text>
+<text x="682.8" y="439.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 03</text>
+<rect x="426.0" y="480.0" width="188.0" height="68.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="505.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">评测集更新</text>
+<text x="520.0" y="533.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 04</text>
+<rect x="263.2" y="386.0" width="188.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="357.2" y="411.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">策略优化</text>
+<text x="357.2" y="439.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 05</text>
+<rect x="263.2" y="198.0" width="188.0" height="68.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="357.2" y="223.9" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">版本发布</text>
+<text x="357.2" y="251.0" font-size="12" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">STEP 06</text>
+<circle cx="520.0" cy="326.0" r="88.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="2"/>
+<text x="520.0" y="322.0" font-size="22" fill="#172B3A" font-weight="700" text-anchor="middle">Decision</text>
+<text x="520.0" y="350.0" font-size="22" fill="#D96C37" font-weight="700" text-anchor="middle">Harness</text>
+<path d="M40 560 L1000 560" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="596" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">更新需独立评测和审批；不能从单个失败案例直接改生产规则。</text>
+<text x="1000" y="596" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
