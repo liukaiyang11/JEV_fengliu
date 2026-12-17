@@ -18,6 +18,7 @@ SHELL_PATH = ROOT / "templates" / "article_shell.html"
 PROFILE = json.loads((ROOT / "viz-profile.json").read_text(encoding="utf-8"))
 SITE_URL = "https://liukaiyang11.github.io/JEV_fengliu"
 REPO_URL = "https://github.com/liukaiyang11/JEV_fengliu"
+ZHIHU_URL = "https://www.zhihu.com/people/pi-pi-kai-9-84"
 FAVICON_DATA_URI = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E"
     "%3Crect width='40' height='40' rx='8' fill='%23172B3A'/%3E"
@@ -152,9 +153,93 @@ def extract_chapter(ch):
         search_items.append({
             "ch": num,
             "chLabel": f"{num} {ch['label']}",
+            "type": "heading",
             "title": txt,
+            "text": "",
             "href": a["href"],
             "isSub": "sub" in (a.get("class") or []),
+        })
+
+    # Index Labs / Interactive Tools
+    for idx_l, el in enumerate(article.select(".lab, .tool, .experiment")):
+        if not el.get("id"):
+            el["id"] = f"{prefix}lab-idx-{idx_l}"
+        h = el.find(["h3", "h4", "h5"])
+        title = re.sub(r"\s+", " ", h.get_text(" ", strip=True)) if h else f"第 {num} 章交互实验 {idx_l + 1}"
+        desc = re.sub(r"\s+", " ", el.get_text(" ", strip=True))
+        if desc.startswith(title):
+            desc = desc[len(title):].strip()
+        search_items.append({
+            "ch": num,
+            "chLabel": f"{num} {ch['label']}",
+            "type": "lab",
+            "title": title,
+            "text": desc[:200],
+            "href": "#" + el["id"],
+        })
+
+    # Index Figures (158 SVGs)
+    for idx_f, fig in enumerate(article.find_all("figure")):
+        fc = fig.find("figcaption")
+        if not fc:
+            continue
+        if not fig.get("id"):
+            fig["id"] = f"{prefix}fig-idx-{idx_f}"
+        raw_fc = re.sub(r"\s+", " ", fc.get_text(" ", strip=True)).replace("放大查看 ↗", "").strip()
+        if not raw_fc:
+            continue
+        search_items.append({
+            "ch": num,
+            "chLabel": f"{num} {ch['label']}",
+            "type": "figure",
+            "title": raw_fc[:90],
+            "text": raw_fc[90:240] if len(raw_fc) > 90 else "",
+            "href": "#" + fig["id"],
+        })
+
+    # Index Quiz Items
+    for idx_q, row in enumerate(article.select(".quiz-row")):
+        lbl = row.find("label")
+        ans = row.select_one("details p")
+        if not lbl:
+            continue
+        if not row.get("id"):
+            row["id"] = f"{prefix}quiz-idx-{idx_q}"
+        q_txt = re.sub(r"\s+", " ", lbl.get_text(" ", strip=True))
+        a_txt = re.sub(r"\s+", " ", ans.get_text(" ", strip=True)) if ans else ""
+        search_items.append({
+            "ch": num,
+            "chLabel": f"{num} {ch['label']}",
+            "type": "quiz",
+            "title": q_txt,
+            "text": a_txt[:220],
+            "href": "#" + row["id"],
+        })
+
+    # Index Body Paragraphs & Blockquotes (for full-text search)
+    cur_sec_title = ch["title"]
+    body_idx = 0
+    for el in article.find_all(["h2", "h3", "p", "blockquote"]):
+        if el.name in ("h2", "h3"):
+            cur_sec_title = re.sub(r"\s+", " ", el.get_text(" ", strip=True))
+            continue
+        if el.find_parent(class_=["quiz-row", "lab", "tool", "experiment"]):
+            continue
+        if el.name == "p" and el.find_parent("blockquote"):
+            continue
+        txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True))
+        if len(txt) < 26:
+            continue
+        if not el.get("id"):
+            el["id"] = f"{prefix}b{body_idx}"
+            body_idx += 1
+        search_items.append({
+            "ch": num,
+            "chLabel": f"{num} {ch['label']}",
+            "type": "body",
+            "title": cur_sec_title,
+            "text": txt[:240],
+            "href": "#" + el["id"],
         })
 
     quick_div = nav.find("div", class_="quick")
@@ -260,20 +345,35 @@ def extract_chapter(ch):
 def build():
     extracted = [extract_chapter(ch) for ch in CHAPTERS]
 
-    # Build top chapter tabs bar (all 6 chapters active!)
+    # Build top centered 6-chapter pill tabs
     tab_btns = []
     for i, ch in enumerate(CHAPTERS):
         active = " active" if i == 0 else ""
         tab_btns.append(
-            f'<button type="button" class="ch-tab{active}" data-switch="{ch["num"]}" aria-selected="{"true" if i == 0 else "false"}">'
-            f'<b>{ch["num"]}</b><span>{E(ch["short"])}</span></button>'
+            f'<button type="button" class="ch-pill{active}" data-switch="{ch["num"]}" '
+            f'aria-selected="{"true" if i == 0 else "false"}" title="{ch["num"]} {E(ch["short"])}">'
+            f'<b>{ch["num"]}</b><span>{E(ch["label"])}</span></button>'
         )
 
-    # Build chapter panes with prev/next footer navigation
+    # Build chapter panes with end-of-chapter open-source CTA & prev/next navigation
     panes_html = []
     nav_groups_html = []
     quick_groups_html = []
     all_search = []
+
+    oss_cta_html = (
+        '<div class="oss-cta">'
+        '<div class="oss-cta-text">'
+        '<h3>觉得这本完全开放的手册有帮助？</h3>'
+        '<p>本项目 6 章正文、158 张矢量图、33 个实验与工程代码全部开放。欢迎去 GitHub 点个 Star，或到知乎交流讨论。</p>'
+        '</div>'
+        '<div class="oss-cta-btns">'
+        f'<a class="cta-btn primary" href="{REPO_URL}" target="_blank" rel="noopener">⭐ 去 GitHub 点赞</a>'
+        f'<a class="cta-btn" href="{REPO_URL}/issues" target="_blank" rel="noopener">💬 提 Issue / 勘误</a>'
+        f'<a class="cta-btn" href="{ZHIHU_URL}" target="_blank" rel="noopener">知乎主页 ↗</a>'
+        '</div>'
+        '</div>'
+    )
 
     for i, (ch, data) in enumerate(zip(CHAPTERS, extracted)):
         num = ch["num"]
@@ -289,6 +389,7 @@ def build():
         panes_html.append(
             f'<section class="ch-pane{active}" id="pane-{num}" data-ch="{num}">'
             f'{data["article_html"]}'
+            f'{oss_cta_html}'
             f'<div class="chapter-pager">{prev_btn}{next_btn}</div>'
             f'</section>'
         )
@@ -302,80 +403,123 @@ def build():
     base_css = base_css_m.group(1)
 
     handbook_css = """
-/* === All-in-One Handbook Extensions === */
-header{position:sticky;top:0;z-index:10;background:var(--p);border-bottom:1px solid var(--line)}
-.header-top{width:min(1240px,94%);margin:auto;height:62px;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.header-actions{display:flex;align-items:center;gap:10px}
-.search-trigger{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;color:var(--g);min-height:36px}
-.search-trigger:hover{border-color:var(--o);color:var(--n)}
-.search-trigger kbd{font:600 11.5px Arial;padding:1px 5px;border:1px solid var(--line);border-radius:2px;background:var(--p);color:var(--n)}
-.theme-toggle{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;font-weight:600;color:var(--n);min-height:36px;white-space:nowrap}
-.theme-toggle:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
-.theme-toggle .t-ico{font-size:15px;line-height:1}
-html[data-theme="dark"] .ch-tabs-wrap{background:#141B24}
-html[data-theme="dark"] .ch-tab.active{background:var(--p);color:var(--n)}
-html[data-theme="dark"] .search-trigger,html[data-theme="dark"] .theme-toggle{background:#161E28;border-color:rgba(232,230,223,.18)}
-html[data-theme="dark"] .search-trigger kbd{background:#0F141B;border-color:rgba(232,230,223,.22)}
-html[data-theme="dark"] .global-prog{background:#141B24}
-html[data-theme="dark"] .pager-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
-html[data-theme="dark"] .pager-btn:hover{border-color:var(--o);color:var(--o)}
-html[data-theme="dark"] .pager-btn.primary{background:#223042;color:#F2F0E9;border-color:rgba(232,230,223,.22)}
-html[data-theme="dark"] .pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:#0F141B}
-html[data-theme="dark"] dialog#search-dlg{border-color:rgba(232,230,223,.24);box-shadow:0 20px 56px rgba(0,0,0,.68)}
-html[data-theme="dark"] .search-head{background:#1A2330}
-html[data-theme="dark"] .search-head button{background:#223042;color:#F2F0E9}
-html[data-theme="dark"] .search-head button:hover{background:var(--o);color:#0F141B}
-.ch-tabs-wrap{background:var(--wash);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.ch-tabs-wrap::-webkit-scrollbar{display:none}
-.ch-tabs{width:min(1240px,94%);margin:auto;display:flex;align-items:stretch;gap:2px;min-width:max-content}
-.ch-tab{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;font-size:13.5px;font-weight:600;color:var(--g);border-bottom:3px solid transparent;white-space:nowrap;transition:color .15s,border-color .15s}
-.ch-tab b{font:700 12px Arial}
-.ch-tab:hover{color:var(--n)}
-.ch-tab.active{color:var(--n);background:var(--p);border-bottom-color:var(--o);font-weight:700}
-.ch-tab.active b{color:var(--o)}
-.ch-tab.disabled{opacity:.42;cursor:default}
-.ch-global-stat{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--g);padding:0 6px;white-space:nowrap}
-.ch-global-stat b{color:var(--o);font-family:Arial,sans-serif}
+/* === All-in-One Handbook Extensions (Single-Row Centered Header + Full Search + Editorial Footer) === */
+:root{--surface:#FFFFFF;--pill-bg:#EAE8E0;scroll-padding-top:78px}
+html[data-theme="dark"]{--surface:#161E28;--pill-bg:#161E28}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--p) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header>div{height:auto;width:auto}
+.header-inner{width:min(1260px,95%);margin:auto;height:58px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px}
+.logo{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:18px;white-space:nowrap}
+.logo .badge{font:700 11px/1 Arial,"PingFang SC",sans-serif;letter-spacing:.6px;padding:4px 7px;border-radius:4px;background:var(--o-wash);color:var(--o);border:1px solid color-mix(in srgb,var(--o) 30%,transparent)}
+.ch-center{display:flex;justify-content:center;min-width:0;overflow-x:auto;scrollbar-width:none}
+.ch-center::-webkit-scrollbar{display:none}
+.ch-pills{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--pill-bg);border:1px solid var(--line);border-radius:8px}
+.ch-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;font-size:13px;font-weight:600;color:var(--g);white-space:nowrap;transition:all .16s ease}
+.ch-pill b{font:700 11.5px Arial,sans-serif;opacity:.85}
+.ch-pill:hover{color:var(--n);background:var(--wash)}
+.ch-pill.active{background:var(--surface);color:var(--n);box-shadow:0 1px 3px rgba(23,43,58,.12);font-weight:700}
+html[data-theme="dark"] .ch-pill.active{background:#222D3C;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.ch-pill.active b{color:var(--o);opacity:1}
+.header-actions{display:inline-flex;align-items:center;gap:8px}
+.h-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--line);background:var(--wash);border-radius:6px;font-size:13px;font-weight:600;color:var(--n);white-space:nowrap;transition:all .16s ease}
+.h-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
+.h-btn kbd{font:600 11px Arial;padding:1px 5px;border:1px solid var(--line);border-radius:3px;background:var(--p);color:var(--g)}
+.h-btn.icon-only{width:34px;padding:0;justify-content:center;font-size:15px}
+.h-btn.gh-star{background:var(--n);color:var(--p);border-color:var(--n);padding:0 11px}
+.h-btn.gh-star:hover{background:var(--o);border-color:var(--o);color:#fff}
+.star-cnt{font:700 11.5px Arial;padding:1px 6px;border-radius:99px;background:rgba(255,255,255,.16)}
+html[data-theme="dark"] .h-btn{background:#161E28;border-color:rgba(232,230,223,.18)}
+html[data-theme="dark"] .h-btn kbd{background:#0F141B;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .h-btn.gh-star{background:#223042;color:#F2F0E9;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .h-btn.gh-star:hover{background:var(--o);border-color:var(--o);color:#0F141B}
 .layout{width:min(1240px,94%);grid-template-columns:256px minmax(0,860px);gap:4.5%}
-nav{top:116px;max-height:calc(100dvh - 134px)}
+nav{top:78px;max-height:calc(100dvh - 96px)}
 nav a span{width:36px}
 .nav-group,.quick-group,.ch-pane{display:none}
 .nav-group.active{display:block}
 .quick-group.active{display:grid}
 .ch-pane.active{display:block}
-.global-prog{margin-top:18px;padding:12px 13px;background:var(--wash);border:1px solid var(--line);font-size:12.5px;color:var(--g)}
+.global-prog{margin-top:18px;padding:12px 13px;background:var(--wash);border:1px solid var(--line);border-radius:6px;font-size:12.5px;color:var(--g)}
 .global-prog strong{color:var(--n);display:flex;justify-content:space-between;font-size:13px}
-.global-prog .g-bar{height:7px;background:var(--line);border-radius:2px;overflow:hidden;margin:7px 0 5px}
+.global-prog .g-bar{height:7px;background:var(--line);border-radius:99px;overflow:hidden;margin:7px 0 5px}
 .global-prog .g-bar i{display:block;height:100%;width:0;background:var(--o);transition:width .25s}
-.chapter-pager{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:46px 0 18px;padding-top:22px;border-top:2px solid var(--n);flex-wrap:wrap}
-.pager-btn{background:var(--wash);border:1px solid var(--line);color:var(--n);padding:10px 18px;font-size:15px;font-weight:650;border-radius:3px}
+html[data-theme="dark"] .global-prog{background:#141B24}
+.flash-hit{outline:2.5px solid var(--o);outline-offset:4px;border-radius:4px;animation:pulseHit 1.6s ease}
+@keyframes pulseHit{0%{background:var(--o-wash)}100%{background:transparent}}
+/* End-of-chapter Open-Source Star Banner */
+.oss-cta{margin:46px 0 22px;padding:20px 24px;border:1px solid var(--line);border-radius:8px;background:var(--wash);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.oss-cta-text h3{margin:0 0 4px;font-size:17px;color:var(--n)}
+.oss-cta-text p{margin:0;font-size:14px;color:var(--g);line-height:1.6}
+.oss-cta-btns{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cta-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:6px;font-size:13.5px;font-weight:650;border:1px solid var(--line);background:var(--surface);color:var(--n)!important;border-bottom:1px solid var(--line)!important;transition:all .16s ease}
+.cta-btn:hover{border-color:var(--o)!important;color:var(--o)!important}
+.cta-btn.primary{background:var(--o);border-color:var(--o)!important;color:#fff!important}
+.cta-btn.primary:hover{filter:brightness(1.08);color:#fff!important}
+html[data-theme="dark"] .oss-cta{background:#141B24}
+html[data-theme="dark"] .cta-btn{background:#1B2431;border-color:rgba(232,230,223,.18)!important}
+html[data-theme="dark"] .cta-btn.primary{background:var(--o);color:#0F141B!important}
+.chapter-pager{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:20px 0 18px;padding-top:20px;border-top:2px solid var(--n);flex-wrap:wrap}
+.pager-btn{background:var(--wash);border:1px solid var(--line);color:var(--n);padding:10px 18px;font-size:15px;font-weight:650;border-radius:6px}
 .pager-btn:hover{border-color:var(--o);color:var(--o)}
 .pager-btn.primary{background:var(--n);color:var(--p);border-color:var(--n)}
-.pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:var(--p)}
-/* Search Dialog */
-dialog#search-dlg{width:min(680px,94vw);max-height:80dvh;border:1px solid var(--n);box-shadow:0 16px 48px #172b3a44}
-.search-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--wash)}
+.pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:#fff}
+html[data-theme="dark"] .pager-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
+html[data-theme="dark"] .pager-btn.primary{background:#223042;color:#F2F0E9;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:#0F141B}
+/* 3-Column Editorial Footer */
+.site-footer{margin:54px 0 0;padding:0;border-top:2px solid var(--n);background:var(--wash)}
+.footer-grid{width:min(1240px,94%);margin:auto;padding:40px 0 28px;display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:36px}
+.f-brand-top{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--n);margin-bottom:10px}
+.f-desc{font-size:14px;color:var(--g);line-height:1.75;margin:0 0 16px;max-width:420px}
+.f-social{display:flex;gap:10px;flex-wrap:wrap}
+.f-social a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:5px;border:1px solid var(--line);background:var(--p);color:var(--n);float:none}
+.f-social a:hover{border-color:var(--o);color:var(--o)}
+.f-col h4{margin:0 0 12px;font-size:13.5px;letter-spacing:1.2px;color:var(--n)}
+.f-links{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px;color:var(--g)}
+.f-links a{float:none;font-weight:500;border:0}
+.f-links a:hover{color:var(--o)}
+.footer-bottom{border-top:1px solid var(--line);width:min(1240px,94%);margin:auto;padding:15px 0 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--g)}
+.footer-bottom a{float:none;font-weight:600;color:var(--n);border:0}
+.footer-bottom a:hover{color:var(--o)}
+html[data-theme="dark"] .site-footer{background:#121821}
+html[data-theme="dark"] .f-social a{background:#1A2330;border-color:rgba(232,230,223,.18)}
+/* Upgraded Full-Text Search Dialog */
+dialog#search-dlg{width:min(740px,94vw);max-height:82dvh;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--p);color:var(--n);box-shadow:0 24px 64px rgba(15,20,27,.32);overflow:hidden}
+.search-head{display:flex;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line);background:var(--surface)}
 .search-head input{flex:1;border:0;background:transparent;font-size:16px;outline:none;color:var(--n)}
-.search-head button{background:var(--n);color:var(--p);padding:5px 11px;border-radius:3px;font-size:13px}
-.search-list{max-height:58dvh;overflow:auto;padding:8px 0}
-.search-item{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;padding:9px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
-.search-item:hover{background:var(--o-wash)}
-.search-item b{font:700 12px Arial,"PingFang SC";color:var(--o);white-space:nowrap;min-width:52px}
-.search-item.sub{padding-left:28px;font-size:13.5px;color:var(--g)}
-.search-empty{padding:24px;text-align:center;color:var(--g);font-size:14.5px}
-:root{scroll-padding-top:124px}
-@media(max-width:1020px){
-  .header-top{width:92%}
-  .ch-tabs{width:92%}
-  .search-trigger span,.search-trigger kbd,.ch-global-stat,.theme-toggle .t-lbl{display:none}
-  aside{top:105px}
+.search-head .esc-btn{font-size:12px;padding:4px 9px;border-radius:4px;border:1px solid var(--line);background:var(--wash);color:var(--g)}
+.search-head .esc-btn:hover{border-color:var(--o);color:var(--o)}
+.search-filters{display:flex;align-items:center;gap:6px;padding:9px 16px;border-bottom:1px solid var(--line);background:var(--wash);overflow-x:auto}
+.sf-tab{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:99px;color:var(--g);border:1px solid transparent;white-space:nowrap}
+.sf-tab:hover{color:var(--n);background:var(--p)}
+.sf-tab.active{background:var(--n);color:var(--p)}
+html[data-theme="dark"] .sf-tab.active{background:var(--o);color:#0F141B}
+.sf-count{margin-left:auto;font-size:12px;color:var(--g);white-space:nowrap}
+.search-list{max-height:52dvh;overflow:auto;padding:4px 0}
+.search-item{display:block;width:100%;text-align:left;padding:11px 16px;border-bottom:1px solid var(--line);transition:background .12s}
+.search-item:hover,.search-item.kb-active{background:var(--o-wash)}
+.si-top{display:flex;align-items:center;gap:8px;margin-bottom:3px}
+.si-ch{font:700 11.5px Arial,"PingFang SC";color:var(--o)}
+.si-type{font-size:11px;font-weight:650;padding:1px 6px;border-radius:3px;background:var(--wash);border:1px solid var(--line);color:var(--g)}
+.si-title{font-size:14.5px;font-weight:650;color:var(--n);line-height:1.45}
+.si-snippet{font-size:13px;color:var(--g);line-height:1.55;margin-top:2px}
+.search-item mark{background:color-mix(in srgb,var(--o) 26%,transparent);color:var(--n);font-weight:700;padding:0 2px;border-radius:2px}
+.search-empty{padding:28px;text-align:center;color:var(--g);font-size:14px}
+.search-foot{display:flex;justify-content:space-between;align-items:center;padding:8px 16px;border-top:1px solid var(--line);background:var(--wash);font-size:12px;color:var(--g);flex-wrap:wrap;gap:6px}
+.search-foot kbd{font:600 11px Arial;padding:1px 5px;border:1px solid var(--line);border-radius:3px;background:var(--p);color:var(--n);margin:0 2px}
+html[data-theme="dark"] dialog#search-dlg{border-color:rgba(232,230,223,.24);box-shadow:0 24px 64px rgba(0,0,0,.72)}
+html[data-theme="dark"] .search-head{background:#18202C}
+@media(max-width:1080px){
+  .header-inner{gap:10px}
+  .h-btn .lbl,.h-btn kbd,.logo .badge{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  aside{top:60px}
 }
-@media(max-width:640px){
-  .header-top{height:54px}
-  .ch-tab{padding:8px 11px;font-size:12.5px}
-  .ch-tab span{display:none}
-  .ch-tab.active span{display:inline}
-  aside{top:96px}
+@media(max-width:720px){
+  .header-inner{height:auto;padding:8px 0;grid-template-columns:1fr auto;row-gap:8px}
+  .ch-center{grid-column:1/-1;justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  aside{top:98px}
 }
 """
 
@@ -405,18 +549,22 @@ function switchChapter(ch, targetId=null, pushHash=true){
   all('.ch-pane').forEach(p => p.classList.toggle('active', p.dataset.ch === ch));
   all('.nav-group').forEach(n => n.classList.toggle('active', n.dataset.nav === ch));
   all('.quick-group').forEach(q => q.classList.toggle('active', q.dataset.quick === ch));
-  all('.ch-tab[data-switch]').forEach(b => {
+  all('.ch-pill[data-switch]').forEach(b => {
     const on = b.dataset.switch === ch;
     b.classList.toggle('active', on);
     b.setAttribute('aria-selected', String(on));
   });
-  const activeTab = document.querySelector(`.ch-tab[data-switch="${ch}"]`);
-  if(activeTab) put('nav-ch-label', `章节目录（${ch}）`);
+  put('nav-ch-label', `章节目录（${ch}）`);
   menu(false);
   if(pushHash) history.replaceState(null, '', targetId ? ('#' + targetId) : ('#ch' + ch));
   if(targetId){
     const el = document.getElementById(targetId);
-    if(el) el.scrollIntoView({behavior:'auto', block:'start'});
+    if(el){
+      el.scrollIntoView({behavior:'auto', block:'center'});
+      el.classList.remove('flash-hit');
+      void el.offsetWidth;
+      el.classList.add('flash-hit');
+    }
   } else {
     window.scrollTo(0, 0);
   }
@@ -468,7 +616,7 @@ function menu(open){
   put('toc',open?'关闭　×':'目录　☰');
 }
 $('toc').onclick=()=>menu($('toc').getAttribute('aria-expanded')==='false');
-all('nav a, .header-top a').forEach(a=>a.onclick=()=>menu(false));
+all('nav a, .header-inner a').forEach(a=>a.onclick=()=>menu(false));
 
 // Active Chapter Scroll & 2-Level Collapsible TOC Tracking
 function track(){
@@ -494,30 +642,97 @@ function track(){
 addEventListener('scroll',track,{passive:true});
 addEventListener('resize',track);
 
-// Global Cross-Chapter Search Modal (Cmd+K / Ctrl+K)
+// Global Full-Text + Categorized Search Modal (Cmd+K / Ctrl+K)
 const searchData = JSON.parse($('handbook-search-data').textContent);
 const searchDlg = $('search-dlg'), searchInp = $('search-input'), searchList = $('search-list');
-function renderSearch(q){
-  const kw = q.trim().toLowerCase();
-  const hits = kw ? searchData.filter(x => (x.chLabel + ' ' + x.title).toLowerCase().includes(kw)).slice(0, 40) : searchData.filter(x => !x.isSub).slice(0, 30);
-  if(!hits.length){ searchList.innerHTML='<div class="search-empty">未找到匹配章节或小节</div>'; return; }
-  searchList.innerHTML = hits.map(x => `<button type="button" class="search-item${x.isSub?' sub':''}" data-go-ch="${x.ch}" data-go-id="${x.href.slice(1)}"><b>${x.chLabel}</b><span>${x.title}</span></button>`).join('');
+const TYPE_LABELS = {heading:'标题', body:'正文', lab:'实验', figure:'图表', quiz:'自测'};
+let activeSearchType = 'all', kbIdx = 0, curHits = [];
+
+function escHtml(s){ return String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function hiText(text, kw){
+  const safe = escHtml(text);
+  if(!kw) return safe;
+  const rx = new RegExp('(' + kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+  return safe.replace(rx, '<mark>$1</mark>');
 }
-function openSearch(){ renderSearch(searchInp.value); searchDlg.showModal(); searchInp.focus(); }
+function makeSnippet(text, kw){
+  if(!text) return '';
+  if(!kw) return text.slice(0, 120) + (text.length > 120 ? '…' : '');
+  const pos = text.toLowerCase().indexOf(kw.toLowerCase());
+  if(pos === -1) return text.slice(0, 120) + (text.length > 120 ? '…' : '');
+  const start = Math.max(0, pos - 36);
+  const end = Math.min(text.length, pos + kw.length + 72);
+  return (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+}
+function renderSearch(){
+  const rawKw = searchInp.value.trim();
+  const kw = rawKw.toLowerCase();
+  const matched = searchData.filter(x => {
+    if(activeSearchType !== 'all' && x.type !== activeSearchType) return false;
+    if(!kw) return x.type === 'heading' ? !x.isSub : true;
+    return (x.chLabel + ' ' + x.title + ' ' + (x.text || '')).toLowerCase().includes(kw);
+  });
+  // Prioritize headings, labs, figures, quiz, then body when searching
+  if(kw){
+    const rank = {heading:0, lab:1, figure:2, quiz:3, body:4};
+    matched.sort((a, b) => (rank[a.type] ?? 9) - (rank[b.type] ?? 9));
+  }
+  curHits = matched.slice(0, 50);
+  kbIdx = 0;
+  put('sf-count', `命中 ${matched.length} 条${matched.length > 50 ? '（显示前 50）' : ''}`);
+  if(!curHits.length){
+    searchList.innerHTML = '<div class="search-empty">未找到匹配内容，试试搜索 vLLM / ECE / GEO / Strands / LoRA</div>';
+    return;
+  }
+  searchList.innerHTML = curHits.map((x, i) => {
+    const snip = makeSnippet(x.text, rawKw);
+    return `<button type="button" class="search-item${i===0?' kb-active':''}" data-idx="${i}">
+      <div class="si-top"><span class="si-ch">${escHtml(x.chLabel)}</span><span class="si-type">${TYPE_LABELS[x.type]||x.type}</span></div>
+      <div class="si-title">${hiText(x.title, rawKw)}</div>
+      ${snip ? `<div class="si-snippet">${hiText(snip, rawKw)}</div>` : ''}
+    </button>`;
+  }).join('');
+}
+function goSearchHit(i){
+  const hit = curHits[i];
+  if(!hit) return;
+  searchDlg.close();
+  switchChapter(hit.ch, hit.href.slice(1));
+}
+function updateKbHighlight(){
+  all('#search-list .search-item').forEach((el, i) => {
+    el.classList.toggle('kb-active', i === kbIdx);
+    if(i === kbIdx) el.scrollIntoView({block:'nearest'});
+  });
+}
+function openSearch(){ renderSearch(); searchDlg.showModal(); searchInp.focus(); }
 $('open-search').onclick = openSearch;
 $('close-search').onclick = () => searchDlg.close();
 searchDlg.addEventListener('click', e => { if(e.target === searchDlg) searchDlg.close(); });
-searchInp.addEventListener('input', () => renderSearch(searchInp.value));
+searchInp.addEventListener('input', renderSearch);
+all('#sf-tabs .sf-tab').forEach(b => b.addEventListener('click', () => {
+  activeSearchType = b.dataset.type;
+  all('#sf-tabs .sf-tab').forEach(x => x.classList.toggle('active', x === b));
+  renderSearch();
+}));
 searchList.addEventListener('click', e => {
   const btn = e.target.closest('.search-item');
-  if(!btn) return;
-  searchDlg.close();
-  switchChapter(btn.dataset.goCh, btn.dataset.goId);
+  if(btn) goSearchHit(+btn.dataset.idx);
 });
 document.addEventListener('keydown', e => {
-  if((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){ e.preventDefault(); openSearch(); }
+  if((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){ e.preventDefault(); openSearch(); return; }
   if(e.key === 'Escape'){ menu(false); }
+  if(!searchDlg.open) return;
+  if(e.key === 'ArrowDown'){ e.preventDefault(); if(curHits.length){ kbIdx = Math.min(curHits.length - 1, kbIdx + 1); updateKbHighlight(); } }
+  else if(e.key === 'ArrowUp'){ e.preventDefault(); if(curHits.length){ kbIdx = Math.max(0, kbIdx - 1); updateKbHighlight(); } }
+  else if(e.key === 'Enter'){ e.preventDefault(); goSearchHit(kbIdx); }
 });
+
+// Live GitHub Star Count (graceful fallback)
+fetch('https://api.github.com/repos/liukaiyang11/JEV_fengliu')
+  .then(r => r.ok ? r.json() : null)
+  .then(d => { if(d && typeof d.stargazers_count === 'number') put('gh-star-cnt', '★ ' + d.stargazers_count); })
+  .catch(() => {});
 
 // Theme Switcher (Light / Dark with localStorage persistence)
 const themeBtn = $('theme-toggle');
@@ -527,9 +742,7 @@ function applyTheme(mode, save=true){
   if(themeBtn){
     themeBtn.setAttribute('aria-pressed', String(isDark));
     themeBtn.setAttribute('title', isDark ? '切换为亮色阅读风格' : '切换为暗色护眼风格');
-    themeBtn.innerHTML = isDark
-      ? '<span class="t-ico" aria-hidden="true">☀️</span><span class="t-lbl">亮色</span>'
-      : '<span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span>';
+    themeBtn.textContent = isDark ? '☀️' : '🌙';
   }
   if(save){ try{ localStorage.setItem('jev-theme', isDark ? 'dark' : 'light'); }catch{} }
 }
@@ -600,8 +813,8 @@ function initFromHash(){
     }
     book_ld_json = json.dumps(book_ld, ensure_ascii=False).replace("</", "<\\/")
 
-    footer_ch_links = " · ".join(
-        f'<a href="{ch["dir"]}/">第{ch["num"]}章 {E(ch["label"])}</a>' for ch in CHAPTERS
+    footer_ch_lis = "\n".join(
+        f'        <li><a href="{ch["dir"]}/">{ch["num"]} {E(ch["short"])}</a></li>' for ch in CHAPTERS
     )
 
     full_html = f"""<!doctype html>
@@ -641,21 +854,26 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
 </head>
 <body id="top">
 <header>
-  <div class="header-top">
-    <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
-      风柳骑士 <span>AI 决策模型深度研究 · 全书合订本</span>
+  <div class="header-inner">
+    <a href="#top" class="logo" title="AI 决策模型深度研究 · 全书合订本">
+      <svg viewBox="0 0 40 40" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
+      <span>风柳骑士</span>
+      <span class="badge">JEV 手册</span>
     </a>
-    <div class="header-actions">
-      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换亮色或暗色风格" aria-pressed="false"><span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span></button>
-      <button type="button" id="open-search" class="search-trigger" aria-label="全书检索">🔍 <span>全书六章检索</span> <kbd>⌘K</kbd></button>
-      <button id="toc" aria-expanded="false">目录　☰</button>
+    <div class="ch-center">
+      <div class="ch-pills" role="tablist" aria-label="六章切换">
+        {"".join(tab_btns)}
+      </div>
     </div>
-  </div>
-  <div class="ch-tabs-wrap">
-    <div class="ch-tabs" role="tablist" aria-label="章节切换">
-      {"".join(tab_btns)}
-      <div class="ch-global-stat">全书自测 <b id="global-quiz-top">0 / 83</b></div>
+    <div class="header-actions">
+      <button type="button" id="open-search" class="h-btn" aria-label="全书全文检索"><span aria-hidden="true">🔍</span><span class="lbl">全书检索</span><kbd>⌘K</kbd></button>
+      <button type="button" id="theme-toggle" class="h-btn icon-only" aria-label="切换亮色或暗色风格" aria-pressed="false" title="切换暗色护眼风格">🌙</button>
+      <a class="h-btn gh-star" href="{REPO_URL}" target="_blank" rel="noopener" title="在 GitHub 上给本项目点个 Star">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span class="lbl">Star</span>
+        <span class="star-cnt" id="gh-star-cnt">★</span>
+      </a>
+      <button id="toc" class="h-btn" aria-expanded="false">目录 ☰</button>
     </div>
   </div>
   <i id="reading"></i>
@@ -679,17 +897,47 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
     <article>
       {"".join(panes_html)}
     </article>
-    <footer>
-      <div style="margin-bottom:8px">
-        <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究（第 01–06 章完整单文件合订本）</span>
-        <a href="#top">返回顶部 ↑</a>
-      </div>
-      <div style="font-size:13px;color:var(--g);line-height:1.8">
-        独立章节直达：{footer_ch_links} · <a href="llms.txt">llms.txt（AI 索引）</a> · <a href="llms-full.txt">纯文本全集</a> · <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub 开源仓库</a>
-      </div>
-    </footer>
   </main>
 </div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="f-brand-top">
+        <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
+        风柳骑士 · Knowledge Visualization
+      </div>
+      <p class="f-desc">
+        <strong>AI 决策模型深度研究（JEV / GEV Handbook）</strong>是一个完全开放的交互式技术手册项目，欢迎自由阅读、下载离线版、Fork 复用与 PR 共建。
+      </p>
+      <div class="f-social">
+        <a href="{REPO_URL}" target="_blank" rel="noopener">⭐ GitHub 开源仓库</a>
+        <a href="{ZHIHU_URL}" target="_blank" rel="noopener">📘 知乎主页（风柳骑士）</a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>全书独立章节</h4>
+      <ul class="f-links">
+{footer_ch_lis}
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>开源社区与 AI 索引</h4>
+      <ul class="f-links">
+        <li><a href="{REPO_URL}" target="_blank" rel="noopener">⭐ 给项目点个 Star</a></li>
+        <li><a href="{REPO_URL}/issues" target="_blank" rel="noopener">🐛 提交勘误与建议（Issues）</a></li>
+        <li><a href="JEV-Handbook.html">📥 离线单文件合订本 HTML</a></li>
+        <li><a href="llms.txt">🤖 llms.txt（AI 站点索引）</a></li>
+        <li><a href="llms-full.txt">📄 llms-full.txt（全书纯文本）</a></li>
+        <li><a href="sitemap.xml">🗺️ Sitemap 站点地图</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 风柳骑士 · Knowledge Visualization · 完全开放知识可视化项目</span>
+    <span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
+  </div>
+</footer>
 
 <dialog id="light" aria-label="图片放大查看">
   <div class="bar">
@@ -700,13 +948,26 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
   <div class="canvas"></div>
 </dialog>
 
-<dialog id="search-dlg" aria-label="全书目录检索">
+<dialog id="search-dlg" aria-label="全书全文检索">
   <div class="search-head">
-    <span>🔍</span>
-    <input id="search-input" type="search" placeholder="输入关键词检索六章目录（如 Calibration / LoRA / TCO / GEO / Strands / Harness）…">
-    <button type="button" id="close-search">关闭</button>
+    <span aria-hidden="true">🔍</span>
+    <input id="search-input" type="search" placeholder="搜索全书标题、正文、实验、图表或自测（如 vLLM / ECE / GEO / Strands / LoRA）…">
+    <button type="button" class="esc-btn" id="close-search">ESC</button>
+  </div>
+  <div class="search-filters" id="sf-tabs">
+    <button type="button" class="sf-tab active" data-type="all">全部</button>
+    <button type="button" class="sf-tab" data-type="heading">标题</button>
+    <button type="button" class="sf-tab" data-type="body">正文</button>
+    <button type="button" class="sf-tab" data-type="lab">实验</button>
+    <button type="button" class="sf-tab" data-type="figure">图表</button>
+    <button type="button" class="sf-tab" data-type="quiz">自测</button>
+    <span class="sf-count" id="sf-count"></span>
   </div>
   <div class="search-list" id="search-list"></div>
+  <div class="search-foot">
+    <span><kbd>↑</kbd><kbd>↓</kbd> 选择 · <kbd>Enter</kbd> 跳转 · <kbd>Esc</kbd> 关闭</span>
+    <span>全书全文索引：标题 + 正文 + 158 图 + 33 实验 + 83 自测</span>
+  </div>
 </dialog>
 
 <script id="handbook-search-data" type="application/json">{search_json}</script>
