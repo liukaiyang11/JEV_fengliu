@@ -6,7 +6,33 @@
 <title>{{PAGE_TITLE}} · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
-:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;color-scheme:light;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
+html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dark"] aside{background:var(--p);color:var(--n)}
+html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
+html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
+html[data-theme="dark"] p code,html[data-theme="dark"] li code,html[data-theme="dark"] td code{background:rgba(232,230,223,.09);color:#F3C6A5}
+html[data-theme="dark"] .code-dark{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
+html[data-theme="dark"] .code-dark .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
+html[data-theme="dark"] .code-dark .copy-btn{background:rgba(232,230,223,.09);color:#E8E6DF}
+html[data-theme="dark"] .code-dark .copy-btn:hover{background:var(--o);color:#0F141B}
+html[data-theme="dark"] .code-dark pre{color:#E2E8F0}
+html[data-theme="dark"] .prompt-head{background:#1B2533;color:#F2F0E9;border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .prompt-head span{color:#0F141B}
+html[data-theme="dark"] .decision{background:#16202C;color:#E8E6DF;border:1px solid var(--line);border-left:6px solid var(--o)}
+html[data-theme="dark"] .tool,html[data-theme="dark"] .lab,html[data-theme="dark"] .quiz{background:#141B24;border-color:var(--line)}
+html[data-theme="dark"] .trio div,html[data-theme="dark"] .metrics div{background:#141B24}
+html[data-theme="dark"] .tool input[type=number],html[data-theme="dark"] .lab input[type=number],html[data-theme="dark"] .tool select,html[data-theme="dark"] .lab select,html[data-theme="dark"] textarea{background:#0D1218;border-color:rgba(232,230,223,.2);color:var(--n)}
+html[data-theme="dark"] .tool button,html[data-theme="dark"] .lab button,html[data-theme="dark"] .quiz button,html[data-theme="dark"] .bar button{background:#223042;color:#F2F0E9;border:1px solid rgba(232,230,223,.18)}
+html[data-theme="dark"] .tool button:hover,html[data-theme="dark"] .lab button:hover,html[data-theme="dark"] .quiz button:hover,html[data-theme="dark"] .bar button:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .quiz-row details p{background:#0D1218;color:var(--n)}
+html[data-theme="dark"] .quick a{background:#161E28;color:var(--n);border:1px solid var(--line)}
+html[data-theme="dark"] .quick a:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .view{background:#141B24;border-color:rgba(232,230,223,.18);border-radius:4px;overflow:hidden}
+html[data-theme="dark"] figure .view img,html[data-theme="dark"] .canvas img{filter:invert(.91) hue-rotate(180deg) saturate(1.12) contrast(.97)}
+html[data-theme="dark"] dialog{background:#141B24;color:var(--n);border:1px solid rgba(232,230,223,.2)}
+html[data-theme="dark"] dialog::backdrop{background:rgba(4,7,11,.82);backdrop-filter:blur(4px)}
+body,header,aside,.tool,.lab,.quiz,.decision,.ch-tabs-wrap,.ch-tab,.pager-btn,.search-trigger,.theme-toggle{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
 body{margin:0}
 a,button,summary{cursor:pointer;color:inherit;text-decoration:none}
 a.ext,main a{color:var(--n);border-bottom:1px solid var(--o);padding-bottom:1px}

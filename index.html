@@ -1,13 +1,42 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 决策模型深度研究（第 01–06 章完整合订本） · 风柳骑士</title>
+<script>
+try{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch{}
+</script>
 <style>
 
 *{box-sizing:border-box}
-:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;color-scheme:light;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
+html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dark"] aside{background:var(--p);color:var(--n)}
+html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
+html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
+html[data-theme="dark"] p code,html[data-theme="dark"] li code,html[data-theme="dark"] td code{background:rgba(232,230,223,.09);color:#F3C6A5}
+html[data-theme="dark"] .code-dark{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
+html[data-theme="dark"] .code-dark .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
+html[data-theme="dark"] .code-dark .copy-btn{background:rgba(232,230,223,.09);color:#E8E6DF}
+html[data-theme="dark"] .code-dark .copy-btn:hover{background:var(--o);color:#0F141B}
+html[data-theme="dark"] .code-dark pre{color:#E2E8F0}
+html[data-theme="dark"] .prompt-head{background:#1B2533;color:#F2F0E9;border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .prompt-head span{color:#0F141B}
+html[data-theme="dark"] .decision{background:#16202C;color:#E8E6DF;border:1px solid var(--line);border-left:6px solid var(--o)}
+html[data-theme="dark"] .tool,html[data-theme="dark"] .lab,html[data-theme="dark"] .quiz{background:#141B24;border-color:var(--line)}
+html[data-theme="dark"] .trio div,html[data-theme="dark"] .metrics div{background:#141B24}
+html[data-theme="dark"] .tool input[type=number],html[data-theme="dark"] .lab input[type=number],html[data-theme="dark"] .tool select,html[data-theme="dark"] .lab select,html[data-theme="dark"] textarea{background:#0D1218;border-color:rgba(232,230,223,.2);color:var(--n)}
+html[data-theme="dark"] .tool button,html[data-theme="dark"] .lab button,html[data-theme="dark"] .quiz button,html[data-theme="dark"] .bar button{background:#223042;color:#F2F0E9;border:1px solid rgba(232,230,223,.18)}
+html[data-theme="dark"] .tool button:hover,html[data-theme="dark"] .lab button:hover,html[data-theme="dark"] .quiz button:hover,html[data-theme="dark"] .bar button:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .quiz-row details p{background:#0D1218;color:var(--n)}
+html[data-theme="dark"] .quick a{background:#161E28;color:var(--n);border:1px solid var(--line)}
+html[data-theme="dark"] .quick a:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .view{background:#141B24;border-color:rgba(232,230,223,.18);border-radius:4px;overflow:hidden}
+html[data-theme="dark"] figure .view img,html[data-theme="dark"] .canvas img{filter:invert(.91) hue-rotate(180deg) saturate(1.12) contrast(.97)}
+html[data-theme="dark"] dialog{background:#141B24;color:var(--n);border:1px solid rgba(232,230,223,.2)}
+html[data-theme="dark"] dialog::backdrop{background:rgba(4,7,11,.82);backdrop-filter:blur(4px)}
+body,header,aside,.tool,.lab,.quiz,.decision,.ch-tabs-wrap,.ch-tab,.pager-btn,.search-trigger,.theme-toggle{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
 body{margin:0}
 a,button,summary{cursor:pointer;color:inherit;text-decoration:none}
 a.ext,main a{color:var(--n);border-bottom:1px solid var(--o);padding-bottom:1px}
@@ -198,6 +227,22 @@ header{position:sticky;top:0;z-index:10;background:var(--p);border-bottom:1px so
 .search-trigger{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;color:var(--g);min-height:36px}
 .search-trigger:hover{border-color:var(--o);color:var(--n)}
 .search-trigger kbd{font:600 11.5px Arial;padding:1px 5px;border:1px solid var(--line);border-radius:2px;background:var(--p);color:var(--n)}
+.theme-toggle{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;font-weight:600;color:var(--n);min-height:36px;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
+.theme-toggle .t-ico{font-size:15px;line-height:1}
+html[data-theme="dark"] .ch-tabs-wrap{background:#141B24}
+html[data-theme="dark"] .ch-tab.active{background:var(--p);color:var(--n)}
+html[data-theme="dark"] .search-trigger,html[data-theme="dark"] .theme-toggle{background:#161E28;border-color:rgba(232,230,223,.18)}
+html[data-theme="dark"] .search-trigger kbd{background:#0F141B;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .global-prog{background:#141B24}
+html[data-theme="dark"] .pager-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
+html[data-theme="dark"] .pager-btn:hover{border-color:var(--o);color:var(--o)}
+html[data-theme="dark"] .pager-btn.primary{background:#223042;color:#F2F0E9;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:#0F141B}
+html[data-theme="dark"] dialog#search-dlg{border-color:rgba(232,230,223,.24);box-shadow:0 20px 56px rgba(0,0,0,.68)}
+html[data-theme="dark"] .search-head{background:#1A2330}
+html[data-theme="dark"] .search-head button{background:#223042;color:#F2F0E9}
+html[data-theme="dark"] .search-head button:hover{background:var(--o);color:#0F141B}
 .ch-tabs-wrap{background:var(--wash);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .ch-tabs-wrap::-webkit-scrollbar{display:none}
 .ch-tabs{width:min(1240px,94%);margin:auto;display:flex;align-items:stretch;gap:2px;min-width:max-content}
@@ -240,7 +285,7 @@ dialog#search-dlg{width:min(680px,94vw);max-height:80dvh;border:1px solid var(--
 @media(max-width:1020px){
   .header-top{width:92%}
   .ch-tabs{width:92%}
-  .search-trigger span,.search-trigger kbd,.ch-global-stat{display:none}
+  .search-trigger span,.search-trigger kbd,.ch-global-stat,.theme-toggle .t-lbl{display:none}
   aside{top:105px}
 }
 @media(max-width:640px){
@@ -428,10 +473,11 @@ dialog#search-dlg{width:min(680px,94vw);max-height:80dvh;border:1px solid var(--
 <header>
   <div class="header-top">
     <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
       风柳骑士 <span>AI 决策模型深度研究 · 全书合订本</span>
     </a>
     <div class="header-actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换亮色或暗色风格" aria-pressed="false"><span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span></button>
       <button type="button" id="open-search" class="search-trigger" aria-label="全书检索">🔍 <span>全书六章检索</span> <kbd>⌘K</kbd></button>
       <button id="toc" aria-expanded="false">目录　☰</button>
     </div>
@@ -11542,6 +11588,29 @@ document.addEventListener('keydown', e => {
   if((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){ e.preventDefault(); openSearch(); }
   if(e.key === 'Escape'){ menu(false); }
 });
+
+// Theme Switcher (Light / Dark with localStorage persistence)
+const themeBtn = $('theme-toggle');
+function applyTheme(mode, save=true){
+  const isDark = mode === 'dark';
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  if(themeBtn){
+    themeBtn.setAttribute('aria-pressed', String(isDark));
+    themeBtn.setAttribute('title', isDark ? '切换为亮色阅读风格' : '切换为暗色护眼风格');
+    themeBtn.innerHTML = isDark
+      ? '<span class="t-ico" aria-hidden="true">☀️</span><span class="t-lbl">亮色</span>'
+      : '<span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span>';
+  }
+  if(save){ try{ localStorage.setItem('jev-theme', isDark ? 'dark' : 'light'); }catch{} }
+}
+if(themeBtn){
+  const initTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(initTheme, false);
+  themeBtn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    applyTheme(cur === 'dark' ? 'light' : 'dark', true);
+  });
+}
 
 // Restore initial chapter from URL hash (#ch02 or #c03-lab-4)
 function initFromHash(){

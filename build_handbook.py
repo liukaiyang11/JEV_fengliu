@@ -225,6 +225,22 @@ header{position:sticky;top:0;z-index:10;background:var(--p);border-bottom:1px so
 .search-trigger{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;color:var(--g);min-height:36px}
 .search-trigger:hover{border-color:var(--o);color:var(--n)}
 .search-trigger kbd{font:600 11.5px Arial;padding:1px 5px;border:1px solid var(--line);border-radius:2px;background:var(--p);color:var(--n)}
+.theme-toggle{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13.5px;font-weight:600;color:var(--n);min-height:36px;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
+.theme-toggle .t-ico{font-size:15px;line-height:1}
+html[data-theme="dark"] .ch-tabs-wrap{background:#141B24}
+html[data-theme="dark"] .ch-tab.active{background:var(--p);color:var(--n)}
+html[data-theme="dark"] .search-trigger,html[data-theme="dark"] .theme-toggle{background:#161E28;border-color:rgba(232,230,223,.18)}
+html[data-theme="dark"] .search-trigger kbd{background:#0F141B;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .global-prog{background:#141B24}
+html[data-theme="dark"] .pager-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
+html[data-theme="dark"] .pager-btn:hover{border-color:var(--o);color:var(--o)}
+html[data-theme="dark"] .pager-btn.primary{background:#223042;color:#F2F0E9;border-color:rgba(232,230,223,.22)}
+html[data-theme="dark"] .pager-btn.primary:hover{background:var(--o);border-color:var(--o);color:#0F141B}
+html[data-theme="dark"] dialog#search-dlg{border-color:rgba(232,230,223,.24);box-shadow:0 20px 56px rgba(0,0,0,.68)}
+html[data-theme="dark"] .search-head{background:#1A2330}
+html[data-theme="dark"] .search-head button{background:#223042;color:#F2F0E9}
+html[data-theme="dark"] .search-head button:hover{background:var(--o);color:#0F141B}
 .ch-tabs-wrap{background:var(--wash);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .ch-tabs-wrap::-webkit-scrollbar{display:none}
 .ch-tabs{width:min(1240px,94%);margin:auto;display:flex;align-items:stretch;gap:2px;min-width:max-content}
@@ -267,7 +283,7 @@ dialog#search-dlg{width:min(680px,94vw);max-height:80dvh;border:1px solid var(--
 @media(max-width:1020px){
   .header-top{width:92%}
   .ch-tabs{width:92%}
-  .search-trigger span,.search-trigger kbd,.ch-global-stat{display:none}
+  .search-trigger span,.search-trigger kbd,.ch-global-stat,.theme-toggle .t-lbl{display:none}
   aside{top:105px}
 }
 @media(max-width:640px){
@@ -419,6 +435,29 @@ document.addEventListener('keydown', e => {
   if(e.key === 'Escape'){ menu(false); }
 });
 
+// Theme Switcher (Light / Dark with localStorage persistence)
+const themeBtn = $('theme-toggle');
+function applyTheme(mode, save=true){
+  const isDark = mode === 'dark';
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  if(themeBtn){
+    themeBtn.setAttribute('aria-pressed', String(isDark));
+    themeBtn.setAttribute('title', isDark ? '切换为亮色阅读风格' : '切换为暗色护眼风格');
+    themeBtn.innerHTML = isDark
+      ? '<span class="t-ico" aria-hidden="true">☀️</span><span class="t-lbl">亮色</span>'
+      : '<span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span>';
+  }
+  if(save){ try{ localStorage.setItem('jev-theme', isDark ? 'dark' : 'light'); }catch{} }
+}
+if(themeBtn){
+  const initTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(initTheme, false);
+  themeBtn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    applyTheme(cur === 'dark' ? 'light' : 'dark', true);
+  });
+}
+
 // Restore initial chapter from URL hash (#ch02 or #c03-lab-4)
 function initFromHash(){
   const h = decodeURIComponent(location.hash.slice(1));
@@ -429,11 +468,14 @@ function initFromHash(){
 """
 
     full_html = f"""<!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 决策模型深度研究（第 01–06 章完整合订本） · 风柳骑士</title>
+<script>
+try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch{{}}
+</script>
 <style>
 {base_css}
 {handbook_css}
@@ -444,10 +486,11 @@ function initFromHash(){
 <header>
   <div class="header-top">
     <a href="#top" class="logo">
-      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
       风柳骑士 <span>AI 决策模型深度研究 · 全书合订本</span>
     </a>
     <div class="header-actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换亮色或暗色风格" aria-pressed="false"><span class="t-ico" aria-hidden="true">🌙</span><span class="t-lbl">暗色</span></button>
       <button type="button" id="open-search" class="search-trigger" aria-label="全书检索">🔍 <span>全书六章检索</span> <kbd>⌘K</kbd></button>
       <button id="toc" aria-expanded="false">目录　☰</button>
     </div>
