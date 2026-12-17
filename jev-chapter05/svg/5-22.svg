@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="490" viewBox="0 0 1040 490" role="img" aria-label="Hook 与确定性 Guard" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Hook 与确定性 Guard</title>
+<defs><marker id="m522O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m522N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m522G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Hook 与确定性 Guard</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双层防护机制</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="110.0" y="102.0" width="820.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Agent</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">提议工具操作</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m522N)"/>
+<rect x="110.0" y="184.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Hook</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">语义风险初判</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m522N)"/>
+<rect x="110.0" y="266.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Deterministic Guard</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">权限、路径、沙箱、白名单</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m522N)"/>
+<rect x="110.0" y="348.0" width="820.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">处理结果</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">允许下一步或拒绝、审核</text>
+<path d="M40 430 L1000 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">Decision Hook 负责语义风险初判，Deterministic Guard 强制保障权限、路径与沙箱安全。</text>
+<text x="1000" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

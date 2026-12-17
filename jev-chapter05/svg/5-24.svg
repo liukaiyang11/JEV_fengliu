@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="736" viewBox="0 0 1040 736" role="img" aria-label="Decision Harness 目标工程架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Decision Harness 目标工程架构</title>
+<defs><marker id="m524O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m524N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m524G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="736" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">5–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Decision Harness 目标工程架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">目标工程全景</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="110.0" y="102.0" width="820.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务工作台</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">GEO / 外呼 / RAG / Agent 路由</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m524N)"/>
+<rect x="110.0" y="184.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">DeepSeek Harness</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Runtime、Tool、Skill、Memory</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m524N)"/>
+<rect x="110.0" y="266.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Bundle</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Tool、Service、Hook、Guard</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m524N)"/>
+<rect x="110.0" y="348.0" width="820.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Gateway</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Protocol、Registry、Router、Policy、Calibration、Fallback</text>
+<path d="M520.0 408.0 L520.0 427.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m524O)"/>
+<rect x="110.0" y="430.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Adapter</text>
+<text x="520.0" y="476.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Julia、Strands、AnyJev、Perplexity、GEV、LLM</text>
+<path d="M520.0 490.0 L520.0 509.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m524N)"/>
+<rect x="110.0" y="512.0" width="820.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="532.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Runtime</text>
+<text x="520.0" y="558.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">CPU / MLX / Transformers / vLLM / API</text>
+<path d="M520.0 572.0 L520.0 591.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m524N)"/>
+<rect x="110.0" y="594.0" width="820.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="614.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">评测治理</text>
+<text x="520.0" y="640.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Benchmark、Trace、Bad Case、Risk-Coverage、Human Review</text>
+<path d="M40 676 L1000 676" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="712" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">以 Decision Gateway 与 DSH Bundle 为自主核心，向上支撑垂直业务、向下解耦多模型运行时。</text>
+<text x="1000" y="712" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
