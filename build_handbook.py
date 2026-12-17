@@ -21,6 +21,7 @@ CHAPTERS = [
     {"num": "03", "short": "性能 · 评测选型", "label": "性能", "dir": "jev-chapter03", "file": "jev-chapter03.html", "quiz_total": 14},
     {"num": "04", "short": "业务 · 商业价值", "label": "业务", "dir": "jev-chapter04", "file": "jev-chapter04.html", "quiz_total": 15},
     {"num": "05", "short": "生态 · 开源拆解", "label": "生态", "dir": "jev-chapter05", "file": "jev-chapter05.html", "quiz_total": 17},
+    {"num": "06", "short": "工程 · 工程实践", "label": "工程", "dir": "jev-chapter06", "file": "jev-chapter06.html", "quiz_total": 15},
 ]
 
 
@@ -175,7 +176,7 @@ def extract_chapter(ch):
 def build():
     extracted = [extract_chapter(ch) for ch in CHAPTERS]
 
-    # Build top chapter tabs bar
+    # Build top chapter tabs bar (all 6 chapters active!)
     tab_btns = []
     for i, ch in enumerate(CHAPTERS):
         active = " active" if i == 0 else ""
@@ -183,7 +184,6 @@ def build():
             f'<button type="button" class="ch-tab{active}" data-switch="{ch["num"]}" aria-selected="{"true" if i == 0 else "false"}">'
             f'<b>{ch["num"]}</b><span>{E(ch["short"])}</span></button>'
         )
-    tab_btns.append('<span class="ch-tab disabled" title="第六章待编写"><b>06</b><span>工程 · 待续</span></span>')
 
     # Build chapter panes with prev/next footer navigation
     panes_html = []
@@ -200,7 +200,7 @@ def build():
         )
         next_btn = (
             f'<button type="button" class="pager-btn primary" data-switch="{CHAPTERS[i+1]["num"]}">下一章：{CHAPTERS[i+1]["num"]} {E(CHAPTERS[i+1]["label"])} →</button>'
-            if i < len(CHAPTERS) - 1 else '<span class="hint">第六章（Agent Harness 工程实践）敬请期待</span>'
+            if i < len(CHAPTERS) - 1 else '<span class="hint">🎉 全书六章（01–06）已全部完结</span>'
         )
         panes_html.append(
             f'<section class="ch-pane{active}" id="pane-{num}" data-ch="{num}">'
@@ -288,9 +288,9 @@ const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)
 const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};
 let currentCh='01';
 
-// Global Quiz Progress Aggregator (68 total questions across Ch01-05)
+// Global Quiz Progress Aggregator (83 total questions across Ch01-06)
 window.__updateGlobalQuiz = function(){
-  const total = 68;
+  const total = 83;
   const checked = all('.ch-pane .quiz-check:checked, .ch-pane [data-q]:checked').length;
   put('global-quiz-top', checked + ' / ' + total);
   put('global-quiz-side', checked + ' / ' + total);
@@ -330,7 +330,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]');
   if(!a) return;
   const id = decodeURIComponent(a.getAttribute('href').slice(1));
-  const m = id.match(/^c(0[1-5])-/);
+  const m = id.match(/^c(0[1-6])-/);
   if(m && m[1] !== currentCh){
     e.preventDefault();
     switchChapter(m[1], id);
@@ -422,8 +422,8 @@ document.addEventListener('keydown', e => {
 // Restore initial chapter from URL hash (#ch02 or #c03-lab-4)
 function initFromHash(){
   const h = decodeURIComponent(location.hash.slice(1));
-  if(/^ch0[1-5]$/.test(h)){ switchChapter(h.slice(2), null, false); }
-  else if(/^c(0[1-5])-/.test(h)){ switchChapter(h.slice(1,3), h, false); }
+  if(/^ch0[1-6]$/.test(h)){ switchChapter(h.slice(2), null, false); }
+  else if(/^c(0[1-6])-/.test(h)){ switchChapter(h.slice(1,3), h, false); }
   else { track(); }
 }
 """
@@ -433,7 +433,7 @@ function initFromHash(){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 决策模型深度研究（第 01–05 章合订本） · 风柳骑士</title>
+<title>AI 决策模型深度研究（第 01–06 章完整合订本） · 风柳骑士</title>
 <style>
 {base_css}
 {handbook_css}
@@ -448,14 +448,14 @@ function initFromHash(){
       风柳骑士 <span>AI 决策模型深度研究 · 全书合订本</span>
     </a>
     <div class="header-actions">
-      <button type="button" id="open-search" class="search-trigger" aria-label="全书检索">🔍 <span>全书五章检索</span> <kbd>⌘K</kbd></button>
+      <button type="button" id="open-search" class="search-trigger" aria-label="全书检索">🔍 <span>全书六章检索</span> <kbd>⌘K</kbd></button>
       <button id="toc" aria-expanded="false">目录　☰</button>
     </div>
   </div>
   <div class="ch-tabs-wrap">
     <div class="ch-tabs" role="tablist" aria-label="章节切换">
       {"".join(tab_btns)}
-      <div class="ch-global-stat">全书自测 <b id="global-quiz-top">0 / 68</b></div>
+      <div class="ch-global-stat">全书自测 <b id="global-quiz-top">0 / 83</b></div>
     </div>
   </div>
   <i id="reading"></i>
@@ -469,9 +469,9 @@ function initFromHash(){
       <div class="navtitle">本章实验与工具</div>
       {"".join(quick_groups_html)}
       <div class="global-prog">
-        <strong><span>全书学习总进度</span><span id="global-quiz-side">0 / 68</span></strong>
+        <strong><span>全书学习总进度</span><span id="global-quiz-side">0 / 83</span></strong>
         <div class="g-bar"><i id="global-quiz-bar"></i></div>
-        <div>5 章 · 137 图 · 30 实验 · 68 题自测</div>
+        <div>6 章 · 158 图 · 33 实验 · 83 题自测</div>
       </div>
     </nav>
   </aside>
@@ -480,7 +480,7 @@ function initFromHash(){
       {"".join(panes_html)}
     </article>
     <footer>
-      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究（第 01–05 章单文件合订本）</span>
+      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究（第 01–06 章完整单文件合订本）</span>
       <a href="#top">返回顶部 ↑</a>
     </footer>
   </main>
@@ -498,7 +498,7 @@ function initFromHash(){
 <dialog id="search-dlg" aria-label="全书目录检索">
   <div class="search-head">
     <span>🔍</span>
-    <input id="search-input" type="search" placeholder="输入关键词检索五章目录（如 Calibration / LoRA / TCO / GEO / Strands）…">
+    <input id="search-input" type="search" placeholder="输入关键词检索六章目录（如 Calibration / LoRA / TCO / GEO / Strands / Harness）…">
     <button type="button" id="close-search">关闭</button>
   </div>
   <div class="search-list" id="search-list"></div>
