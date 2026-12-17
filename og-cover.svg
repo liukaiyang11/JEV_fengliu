@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F5F4EF"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#D96C37"/>
+  <rect x="44" y="44" width="1112" height="542" fill="none" stroke="#172B3A" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(84,86)">
+    <path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/>
+    <path fill="#D96C37" d="M17 28H32L24 38Z"/>
+    <text x="52" y="29" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#172B3A">风柳骑士</text>
+    <text x="166" y="29" font-family="Arial,sans-serif" font-size="18" fill="#56616C">|  Knowledge Visualization · Open Handbook</text>
+  </g>
+  <rect x="84" y="160" width="54" height="5" fill="#D96C37"/>
+  <text x="84" y="232" font-family="Songti SC,STSong,PingFang SC,serif" font-size="56" font-weight="900" fill="#172B3A">AI 决策模型深度研究</text>
+  <text x="84" y="290" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="600" fill="#D96C37">JEV / GEV 原理、性能评测、商业价值与 Decision Harness 工程实践</text>
+  <text x="84" y="352" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#56616C">全书 6 章  ·  158 张原创矢量图  ·  33 个交互式实验  ·  83 道自测题  ·  完全开放</text>
+  <line x1="84" y1="406" x2="1116" y2="406" stroke="#172B3A" stroke-opacity="0.18" stroke-width="1"/>
+  <rect x="84" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="100" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">01</text><text x="130" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">认知 · 技术定位</text><rect x="258" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="274" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">02</text><text x="304" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">原理 · 架构训练</text><rect x="432" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="448" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">03</text><text x="478" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">性能 · 评测选型</text><rect x="606" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="622" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">04</text><text x="652" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">业务 · 商业价值</text><rect x="780" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="796" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">05</text><text x="826" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">生态 · 开源拆解</text><rect x="954" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/><text x="970" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">06</text><text x="1000" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">工程 · 工程实践</text>
+  <text x="84" y="548" font-family="Arial,sans-serif" font-size="18" fill="#56616C">https://liukaiyang11.github.io/JEV_fengliu/</text>
+  <text x="1116" y="548" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#56616C">Updated 2026-12-17</text>
+</svg>

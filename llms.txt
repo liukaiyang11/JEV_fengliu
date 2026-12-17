@@ -1,0 +1,26 @@
+# AI 决策模型深度研究（JEV / GEV Handbook）
+
+> 完全开放的 AI 决策模型（JEV / GEV）深度研究交互式技术手册：覆盖技术定位、底层架构训练、性能评测选型、行业商业价值、开源生态拆解与 Decision Harness 工程实践，全书 6 章 · 158 张矢量图 · 33 个交互实验 · 83 道自测题。
+
+- Website: https://liukaiyang11.github.io/JEV_fengliu/
+- Repository: https://github.com/liukaiyang11/JEV_fengliu
+- Author / Brand: 风柳骑士 · Knowledge Visualization
+- License / Access: Completely open-access technical handbook & engineering code
+- Updated: 2026-12-17
+
+## Core Topics
+- Typed Decision Models (JEV / GEV / TypeSafe Jev / AutoTrust JEV & GEV / Perplexity Decider / AWS Strands Decider / Cloudflare Clef)
+- Decision Protocols (Choice, Score, Noul), Decision Template, Decision Head, Calibration (ECE), KL & RPS Loss, Knowledge Distillation
+- System 1 (fast typed decision) vs. System 2 (LLM reasoning) routing, Benchmark evaluation, TCO & ROI analysis
+- Agent Harness & Decision Harness engineering (Unified Decision Schema, Decision Gateway, Model Registry, Policy Governance, GEO MVP)
+
+## Chapters (Clean Markdown & Interactive HTML)
+- [第一章：决策模型的诞生、发展与技术定位](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/jev-chapter01.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/)): 系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。
+- [第二章：JEV 底层架构与训练机制](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter02/jev-chapter02.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter02/)): 深入拆解 JEV 决策模型的 Transformer 共享底座、Decision Template 输入序列化、Decision Head 决策头、KL 与 RPS 损失函数、概率校准、知识蒸馏与从零实现代码。
+- [第三章：决策模型的参数规模、性能评测与工程选型](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter03/jev-chapter03.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter03/)): 全面对比主流决策模型参数规模、激活计算量、Benchmark 准确率与 ECE 校准、量化部署显存、P95 延迟吞吐、企业 TCO 成本测算与 XGBoost/BERT/JEV/LLM 对照选型。
+- [第四章：决策模型的行业应用与商业价值](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter04/jev-chapter04.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter04/)): 拆解 30 个企业高频决策节点与 Agent Harness 价值边界，覆盖智能客服、金融风控、内容审核、GEO 质检等行业落地架构、ROI 商业测算与产品化机会。
+- [第五章：开源生态与真实项目深度拆解](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter05/jev-chapter05.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter05/)): 全景梳理全球决策模型开源生态，拆解 TypeSafe Jev、AutoTrust JEV/GEV、Perplexity Decider、AWS Strands Decider、Cloudflare Clef、Julia 1 与 DeepSeek Harness 扩展机制。
+- [第六章：从零构建 Decision Harness](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter06/jev-chapter06.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter06/)): 以工程优先方式从零构建可运行的 Decision Harness：Unified Decision Schema、Decision Gateway、Model Adapter/Registry、Policy 策略治理、DSH 插件装配、GEO 质检 MVP 与 Trace 评测闭环。
+
+## Full Corpus
+- [全书六章完整纯文本合集（llms-full.txt）](https://liukaiyang11.github.io/JEV_fengliu/llms-full.txt): Complete clean Markdown of all 6 chapters (~300 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.

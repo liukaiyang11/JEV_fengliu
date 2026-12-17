@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 
-<html lang="zh-CN">
+<html data-theme="light" lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>AI 决策模型深度研究 · 第一章：决策模型的诞生、发展与技术定位 · 风柳骑士</title>
+<title>第一章：决策模型的诞生、发展与技术定位 · AI 决策模型深度研究 · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
 :root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
@@ -190,15 +190,46 @@ footer a{float:right;font-weight:600;border:0}
   .quiz-row details:not([open]) p{display:block}
 }
 </style>
-</head>
+<meta content="系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。" data-seo-geo="1" name="description"/><meta content="JEV, GEV, TypeSafe Jev, 决策模型, Choice Score Noul, System 1 System 2, AI Agent" data-seo-geo="1" name="keywords"/><meta content="风柳骑士" data-seo-geo="1" name="author"/><meta content="index, follow, max-snippet:-1, max-image-preview:large" data-seo-geo="1" name="robots"/><link data-seo-geo="1" href="https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/" rel="canonical"/><link data-seo-geo="1" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23172B3A'/%3E%3Cpath fill='%23F5F4EF' d='M5 7H35L30 14H11ZM11 17H28L23 24H17Z'/%3E%3Cpath fill='%23D96C37' d='M17 27H30L23 35Z'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/><link data-seo-geo="1" href="https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/jev-chapter01.md" rel="alternate" title="第一章：决策模型的诞生、发展与技术定位 (Markdown)" type="text/markdown"/><meta content="article" data-seo-geo="1" property="og:type"/><meta content="zh_CN" data-seo-geo="1" property="og:locale"/><meta content="风柳骑士 · Knowledge Visualization" data-seo-geo="1" property="og:site_name"/><meta content="第一章：决策模型的诞生、发展与技术定位 · AI 决策模型深度研究 · 风柳骑士" data-seo-geo="1" property="og:title"/><meta content="系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。" data-seo-geo="1" property="og:description"/><meta content="https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/" data-seo-geo="1" property="og:url"/><meta content="https://liukaiyang11.github.io/JEV_fengliu/og-cover.svg" data-seo-geo="1" property="og:image"/><meta content="summary_large_image" data-seo-geo="1" name="twitter:card"/><meta content="第一章：决策模型的诞生、发展与技术定位 · AI 决策模型深度研究 · 风柳骑士" data-seo-geo="1" name="twitter:title"/><meta content="系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。" data-seo-geo="1" name="twitter:description"/><meta content="https://liukaiyang11.github.io/JEV_fengliu/og-cover.svg" data-seo-geo="1" name="twitter:image"/><script data-seo-geo="1" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI 决策模型深度研究（合订本）", "item": "https://liukaiyang11.github.io/JEV_fengliu/"}, {"@type": "ListItem", "position": 2, "name": "第一章：决策模型的诞生、发展与技术定位", "item": "https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/"}]}, {"@type": "TechArticle", "headline": "第一章：决策模型的诞生、发展与技术定位", "description": "系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。", "keywords": "JEV, GEV, TypeSafe Jev, 决策模型, Choice Score Noul, System 1 System 2, AI Agent", "url": "https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/", "inLanguage": "zh-CN", "isAccessibleForFree": true, "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "风柳骑士"}, "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization"}, "image": "https://liukaiyang11.github.io/JEV_fengliu/og-cover.svg", "isPartOf": {"@type": "Book", "name": "AI 决策模型深度研究（JEV / GEV Handbook）", "url": "https://liukaiyang11.github.io/JEV_fengliu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "JEV 在算法体系中是否是独立于深度学习之外的新类别？", "acceptedAnswer": {"@type": "Answer", "text": "不是。公开的 JEV 类模型通常属于深度学习体系，部分直接基于预训练语言模型进行改造。"}}, {"@type": "Question", "name": "为什么决策模型可能比生成式 LLM 更快？", "acceptedAnswer": {"@type": "Answer", "text": "专用决策头可以减少逐 Token 自回归生成，但主干网络计算依然存在。"}}, {"@type": "Question", "name": "JEV 一定比 XGBoost 快吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。轻量的传统机器学习模型完全可能具有更低的推理延迟。"}}, {"@type": "Question", "name": "TypeSafe Jev 与 AutoTrust JEV 是同一模型吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。前者是 TypeSafe 的商业模型，后者是独立团队开发的开放权重实现。"}}, {"@type": "Question", "name": "Choice、Score、Noul 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "分别对应候选类别选择、等级评分和二元语义判断。"}}, {"@type": "Question", "name": "模型输出 95% 置信度就一定有 95% 的正确率吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定，需要通过真实业务评测进行概率校准验证。"}}, {"@type": "Question", "name": "System 1 与 System 2 应该如何协同？", "acceptedAnswer": {"@type": "Answer", "text": "将适合快速判断的任务分配给低开销路径，复杂任务升级到深度推理，高风险任务由独立策略治理。"}}, {"@type": "Question", "name": "决策模型与世界模型有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "世界模型关注状态及未来变化预测，决策模型关注指定目标下的候选判断。"}}, {"@type": "Question", "name": "决策模型适合替换所有 LLM 调用吗？", "acceptedAnswer": {"@type": "Answer", "text": "不适合。开放式生成、复杂推理、规划等任务仍可能更适合 LLM。"}}, {"@type": "Question", "name": "为什么决策模型需要 Harness？", "acceptedAnswer": {"@type": "Answer", "text": "模型负责判断，Harness 及软件策略负责状态、工具、权限、执行、审计和反馈闭环。"}}]}]}</script><script data-seo-geo="1">try{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch{}</script><style data-seo-geo="1">html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
+html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dark"] aside{background:var(--p);color:var(--n)}
+html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
+html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
+html[data-theme="dark"] p code,html[data-theme="dark"] li code,html[data-theme="dark"] td code{background:rgba(232,230,223,.09);color:#F3C6A5}
+html[data-theme="dark"] .code-dark{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
+html[data-theme="dark"] .code-dark .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
+html[data-theme="dark"] .code-dark .copy-btn{background:rgba(232,230,223,.09);color:#E8E6DF}
+html[data-theme="dark"] .code-dark .copy-btn:hover{background:var(--o);color:#0F141B}
+html[data-theme="dark"] .code-dark pre{color:#E2E8F0}
+html[data-theme="dark"] .prompt-head{background:#1B2533;color:#F2F0E9;border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .prompt-head span{color:#0F141B}
+html[data-theme="dark"] .decision{background:#16202C;color:#E8E6DF;border:1px solid var(--line);border-left:6px solid var(--o)}
+html[data-theme="dark"] .tool,html[data-theme="dark"] .lab,html[data-theme="dark"] .quiz{background:#141B24;border-color:var(--line)}
+html[data-theme="dark"] .trio div,html[data-theme="dark"] .metrics div{background:#141B24}
+html[data-theme="dark"] .tool input[type=number],html[data-theme="dark"] .lab input[type=number],html[data-theme="dark"] .tool select,html[data-theme="dark"] .lab select,html[data-theme="dark"] textarea{background:#0D1218;border-color:rgba(232,230,223,.2);color:var(--n)}
+html[data-theme="dark"] .tool button,html[data-theme="dark"] .lab button,html[data-theme="dark"] .quiz button,html[data-theme="dark"] .bar button{background:#223042;color:#F2F0E9;border:1px solid rgba(232,230,223,.18)}
+html[data-theme="dark"] .tool button:hover,html[data-theme="dark"] .lab button:hover,html[data-theme="dark"] .quiz button:hover,html[data-theme="dark"] .bar button:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .quiz-row details p{background:#0D1218;color:var(--n)}
+html[data-theme="dark"] .quick a{background:#161E28;color:var(--n);border:1px solid var(--line)}
+html[data-theme="dark"] .quick a:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
+html[data-theme="dark"] .view{background:#141B24;border-color:rgba(232,230,223,.18);border-radius:4px;overflow:hidden}
+html[data-theme="dark"] figure .view img,html[data-theme="dark"] .canvas img{filter:invert(.91) hue-rotate(180deg) saturate(1.12) contrast(.97)}
+html[data-theme="dark"] dialog{background:#141B24;color:var(--n);border:1px solid rgba(232,230,223,.2)}
+html[data-theme="dark"] dialog::backdrop{background:rgba(4,7,11,.82);backdrop-filter:blur(4px)}
+body,header,aside,.tool,.lab,.quiz,.decision,.ch-tabs-wrap,.ch-tab,.pager-btn,.search-trigger,.theme-toggle{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
+.ch-util-bar{display:inline-flex;align-items:center;gap:8px}
+.ch-home-link,.ch-theme-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13px;font-weight:600;color:var(--n);min-height:34px;white-space:nowrap}
+.ch-home-link:hover,.ch-theme-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
+html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
+@media(max-width:640px){.ch-home-link span,.ch-theme-btn .t-lbl{display:none}}
+</style></head>
 <body id="top">
 <header>
 <div>
 <a class="logo" href="#top">
-<svg aria-hidden="true" height="34" viewbox="0 0 40 40" width="34"><path d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" fill="#172B3A"></path><path d="M17 28H32L24 38Z" fill="#D96C37"></path></svg>
+<svg aria-hidden="true" height="34" viewbox="0 0 40 40" width="34"><path d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" fill="currentColor"></path><path d="M17 28H32L24 38Z" fill="var(--o)"></path></svg>
       风柳骑士 <span>Knowledge Visualization</span>
 </a>
-<button aria-expanded="false" id="toc">目录与工具　☰</button>
+<div class="ch-util-bar" data-seo-geo="1"><a class="ch-home-link" href="../#ch01" title="返回全书六章合订本">← <span>全书合订本</span></a><button aria-label="切换亮色或暗色风格" aria-pressed="false" class="ch-theme-btn" id="ch-theme-toggle" type="button"><span aria-hidden="true">🌙</span><span class="t-lbl">暗色</span></button></div><button aria-expanded="false" id="toc">目录与工具　☰</button>
 <a class="jump" href="#quiz">自测与实验　↘</a>
 </div>
 <i id="reading"></i>
@@ -2283,5 +2314,19 @@ track();
 })();
 
 </script>
-</body>
+<script data-seo-geo="1">
+(()=>{
+  const btn=document.getElementById('ch-theme-toggle');
+  if(!btn) return;
+  function apply(mode,save){
+    const d=mode==='dark';
+    document.documentElement.setAttribute('data-theme',d?'dark':'light');
+    btn.setAttribute('aria-pressed',String(d));
+    btn.innerHTML=d?'<span aria-hidden="true">☀️</span><span class="t-lbl">亮色</span>':'<span aria-hidden="true">🌙</span><span class="t-lbl">暗色</span>';
+    if(save){try{localStorage.setItem('jev-theme',d?'dark':'light')}catch{}}
+  }
+  apply(document.documentElement.getAttribute('data-theme')||'light',false);
+  btn.addEventListener('click',()=>apply(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark',true));
+})();
+</script></body>
 </html>

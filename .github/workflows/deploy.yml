@@ -36,11 +36,12 @@ jobs:
       - name: Assemble static site artifact
         run: |
           mkdir -p _site
-          cp index.html JEV-Handbook.html _site/
+          cp index.html JEV-Handbook.html robots.txt sitemap.xml llms.txt llms-full.txt og-cover.svg _site/
           for dir in jev-chapter*; do
             if [ -d "$dir" ]; then
               mkdir -p "_site/$dir"
               cp "$dir"/*.html "_site/$dir/" 2>/dev/null || true
+              cp "$dir"/jev-chapter*.md "_site/$dir/" 2>/dev/null || true
             fi
           done
           touch _site/.nojekyll

@@ -7,6 +7,8 @@ MathML formulas, 30 interactive labs, 30-scene library, 23-repo registry, and 68
 
 import json
 import re
+import shutil
+from datetime import date
 from html import escape as E
 from pathlib import Path
 from bs4 import BeautifulSoup
@@ -14,14 +16,93 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent
 SHELL_PATH = ROOT / "templates" / "article_shell.html"
 PROFILE = json.loads((ROOT / "viz-profile.json").read_text(encoding="utf-8"))
+SITE_URL = "https://liukaiyang11.github.io/JEV_fengliu"
+REPO_URL = "https://github.com/liukaiyang11/JEV_fengliu"
+FAVICON_DATA_URI = (
+    "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E"
+    "%3Crect width='40' height='40' rx='8' fill='%23172B3A'/%3E"
+    "%3Cpath fill='%23F5F4EF' d='M5 7H35L30 14H11ZM11 17H28L23 24H17Z'/%3E"
+    "%3Cpath fill='%23D96C37' d='M17 27H30L23 35Z'/%3E%3C/svg%3E"
+)
 
 CHAPTERS = [
-    {"num": "01", "short": "认知 · 技术定位", "label": "认知", "dir": "jev-chapter01", "file": "jev-chapter01.html", "quiz_total": 10},
-    {"num": "02", "short": "原理 · 架构训练", "label": "原理", "dir": "jev-chapter02", "file": "jev-chapter02.html", "quiz_total": 12},
-    {"num": "03", "short": "性能 · 评测选型", "label": "性能", "dir": "jev-chapter03", "file": "jev-chapter03.html", "quiz_total": 14},
-    {"num": "04", "short": "业务 · 商业价值", "label": "业务", "dir": "jev-chapter04", "file": "jev-chapter04.html", "quiz_total": 15},
-    {"num": "05", "short": "生态 · 开源拆解", "label": "生态", "dir": "jev-chapter05", "file": "jev-chapter05.html", "quiz_total": 17},
-    {"num": "06", "short": "工程 · 工程实践", "label": "工程", "dir": "jev-chapter06", "file": "jev-chapter06.html", "quiz_total": 15},
+    {
+        "num": "01",
+        "short": "认知 · 技术定位",
+        "label": "认知",
+        "title": "第一章：决策模型的诞生、发展与技术定位",
+        "desc": "系统解析 JEV / GEV 等类型化决策模型的诞生背景、发展脉络、Choice/Score/Noul 协议，以及与传统机器学习、深度学习和 LLM 的本质区别与 System 1/2 协同定位。",
+        "keywords": "JEV, GEV, TypeSafe Jev, 决策模型, Choice Score Noul, System 1 System 2, AI Agent",
+        "dir": "jev-chapter01",
+        "file": "jev-chapter01.html",
+        "md": "jev-chapter01.md",
+        "quiz_total": 10,
+    },
+    {
+        "num": "02",
+        "short": "原理 · 架构训练",
+        "label": "原理",
+        "title": "第二章：JEV 底层架构与训练机制",
+        "desc": "深入拆解 JEV 决策模型的 Transformer 共享底座、Decision Template 输入序列化、Decision Head 决策头、KL 与 RPS 损失函数、概率校准、知识蒸馏与从零实现代码。",
+        "keywords": "Decision Head, Decision Template, Transformer, LoRA, KL 散度, RPS 损失, 概率校准, 知识蒸馏",
+        "dir": "jev-chapter02",
+        "file": "jev-chapter02.html",
+        "md": "jev-chapter02.md",
+        "quiz_total": 12,
+    },
+    {
+        "num": "03",
+        "short": "性能 · 评测选型",
+        "label": "性能",
+        "title": "第三章：决策模型的参数规模、性能评测与工程选型",
+        "desc": "全面对比主流决策模型参数规模、激活计算量、Benchmark 准确率与 ECE 校准、量化部署显存、P95 延迟吞吐、企业 TCO 成本测算与 XGBoost/BERT/JEV/LLM 对照选型。",
+        "keywords": "决策模型评测, Benchmark, ECE 校准, 量化部署, P95 延迟, TCO 成本, 模型选型, GEV-26B",
+        "dir": "jev-chapter03",
+        "file": "jev-chapter03.html",
+        "md": "jev-chapter03.md",
+        "quiz_total": 14,
+    },
+    {
+        "num": "04",
+        "short": "业务 · 商业价值",
+        "label": "业务",
+        "title": "第四章：决策模型的行业应用与商业价值",
+        "desc": "拆解 30 个企业高频决策节点与 Agent Harness 价值边界，覆盖智能客服、金融风控、内容审核、GEO 质检等行业落地架构、ROI 商业测算与产品化机会。",
+        "keywords": "决策模型行业应用, AI 商业价值, ROI 测算, Agent Harness, 业务决策节点, GEO 质检",
+        "dir": "jev-chapter04",
+        "file": "jev-chapter04.html",
+        "md": "jev-chapter04.md",
+        "quiz_total": 15,
+    },
+    {
+        "num": "05",
+        "short": "生态 · 开源拆解",
+        "label": "生态",
+        "title": "第五章：开源生态与真实项目深度拆解",
+        "desc": "全景梳理全球决策模型开源生态，拆解 TypeSafe Jev、AutoTrust JEV/GEV、Perplexity Decider、AWS Strands Decider、Cloudflare Clef、Julia 1 与 DeepSeek Harness 扩展机制。",
+        "keywords": "开源决策模型, Strands Decider, AutoTrust JEV, Perplexity Decider, DeepSeek Harness, 开源生态",
+        "dir": "jev-chapter05",
+        "file": "jev-chapter05.html",
+        "md": "jev-chapter05.md",
+        "quiz_total": 17,
+        "fallback_faq": [
+            ("开源生态中哪些决策模型适合在个人 Mac 本地运行验证？", "轻量级模型如 Julia 1 与 AWS Strands Decider（含基于 Gemma 4 的 E2B 路线）适合在本地低显存或 Apple Silicon 环境下完成协议与接口验证。"),
+            ("开源权重模型和完整开源项目有什么区别？", "开放权重（Open-Weights）通常仅公开推理权重与部分推理代码，不等同于公开完整训练数据、训练脚本与宽松商用许可证；工程选型前需核验具体 License 与 revision。"),
+            ("DeepSeek Harness（DSH）如何集成外部决策子系统？", "可通过 Tool、Service（基于 Cordis 依赖注入）与 Hook 逐级接入，将决策网关封装为可复用的插件与 Skill，而不是硬编码修改核心框架。"),
+        ],
+    },
+    {
+        "num": "06",
+        "short": "工程 · 工程实践",
+        "label": "工程",
+        "title": "第六章：从零构建 Decision Harness",
+        "desc": "以工程优先方式从零构建可运行的 Decision Harness：Unified Decision Schema、Decision Gateway、Model Adapter/Registry、Policy 策略治理、DSH 插件装配、GEO 质检 MVP 与 Trace 评测闭环。",
+        "keywords": "Decision Harness, Unified Decision Schema, Decision Gateway, Model Registry, GEO MVP, 决策工程",
+        "dir": "jev-chapter06",
+        "file": "jev-chapter06.html",
+        "md": "jev-chapter06.md",
+        "quiz_total": 15,
+    },
 ]
 
 
@@ -85,9 +166,12 @@ def extract_chapter(ch):
                 a["href"] = "#" + prefix + href[1:]
             quick_links.append(str(a))
 
-    # Extract CUSTOM_JS from the final <script> tag (everything after `track();`)
-    scripts = soup.find_all("script")
-    main_js = scripts[-1].get_text()
+    # Extract CUSTOM_JS from the chapter's main <script> tag (ignoring injected SEO/GEO scripts)
+    scripts = [
+        s for s in soup.find_all("script")
+        if not s.get("data-seo-geo") and s.get("type") != "application/ld+json"
+    ]
+    main_js = scripts[-1].get_text() if scripts else ""
     marker = "track();"
     idx = main_js.rfind(marker)
     custom_js = main_js[idx + len(marker):].strip() if idx != -1 else ""
@@ -467,12 +551,85 @@ function initFromHash(){
 }
 """
 
+    today = date.today().isoformat()
+    site_title = "AI 决策模型深度研究（第 01–06 章完整合订本） · 风柳骑士"
+    site_desc = (
+        "完全开放的 AI 决策模型（JEV / GEV）深度研究交互式技术手册："
+        "覆盖技术定位、底层架构训练、性能评测选型、行业商业价值、开源生态拆解与 Decision Harness 工程实践，"
+        "全书 6 章 · 158 张矢量图 · 33 个交互实验 · 83 道自测题。"
+    )
+    site_keywords = "JEV, GEV, AI 决策模型, TypeSafe Jev, Decision Head, Decision Harness, System 1 System 2, Strands Decider, Agent Harness, 知识可视化, 风柳骑士"
+
+    book_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": f"{SITE_URL}/#website",
+                "url": f"{SITE_URL}/",
+                "name": "AI 决策模型深度研究 · 风柳骑士",
+                "description": site_desc,
+                "inLanguage": "zh-CN",
+            },
+            {
+                "@type": "Book",
+                "@id": f"{SITE_URL}/#book",
+                "name": "AI 决策模型深度研究（JEV / GEV Handbook）",
+                "alternateName": "AI 决策模型深度研究：从 JEV 技术原理、行业应用到 Agent Harness 工程实践",
+                "description": site_desc,
+                "url": f"{SITE_URL}/",
+                "inLanguage": "zh-CN",
+                "isAccessibleForFree": True,
+                "dateModified": today,
+                "author": {"@type": "Person", "name": "风柳骑士"},
+                "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization"},
+                "image": f"{SITE_URL}/og-cover.svg",
+                "keywords": site_keywords,
+                "hasPart": [
+                    {
+                        "@type": "Chapter",
+                        "position": int(ch["num"]),
+                        "name": ch["title"],
+                        "description": ch["desc"],
+                        "url": f"{SITE_URL}/{ch['dir']}/",
+                    }
+                    for ch in CHAPTERS
+                ],
+            },
+        ],
+    }
+    book_ld_json = json.dumps(book_ld, ensure_ascii=False).replace("</", "<\\/")
+
+    footer_ch_links = " · ".join(
+        f'<a href="{ch["dir"]}/">第{ch["num"]}章 {E(ch["label"])}</a>' for ch in CHAPTERS
+    )
+
     full_html = f"""<!doctype html>
 <html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 决策模型深度研究（第 01–06 章完整合订本） · 风柳骑士</title>
+<title>{site_title}</title>
+<meta name="description" content="{E(site_desc)}">
+<meta name="keywords" content="{E(site_keywords)}">
+<meta name="author" content="风柳骑士">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="{SITE_URL}/">
+<link rel="icon" type="image/svg+xml" href="{FAVICON_DATA_URI}">
+<link rel="alternate" type="text/markdown" title="LLMs Index (llms.txt)" href="{SITE_URL}/llms.txt">
+<link rel="alternate" type="text/markdown" title="Full Markdown Corpus (llms-full.txt)" href="{SITE_URL}/llms-full.txt">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="风柳骑士 · Knowledge Visualization">
+<meta property="og:title" content="{E(site_title)}">
+<meta property="og:description" content="{E(site_desc)}">
+<meta property="og:url" content="{SITE_URL}/">
+<meta property="og:image" content="{SITE_URL}/og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(site_title)}">
+<meta name="twitter:description" content="{E(site_desc)}">
+<meta name="twitter:image" content="{SITE_URL}/og-cover.svg">
+<script type="application/ld+json">{book_ld_json}</script>
 <script>
 try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch{{}}
 </script>
@@ -523,8 +680,13 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
       {"".join(panes_html)}
     </article>
     <footer>
-      <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究（第 01–06 章完整单文件合订本）</span>
-      <a href="#top">返回顶部 ↑</a>
+      <div style="margin-bottom:8px">
+        <span>风柳骑士 · Knowledge Visualization（知识可视化） · AI 决策模型深度研究（第 01–06 章完整单文件合订本）</span>
+        <a href="#top">返回顶部 ↑</a>
+      </div>
+      <div style="font-size:13px;color:var(--g);line-height:1.8">
+        独立章节直达：{footer_ch_links} · <a href="llms.txt">llms.txt（AI 索引）</a> · <a href="llms-full.txt">纯文本全集</a> · <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub 开源仓库</a>
+      </div>
     </footer>
   </main>
 </div>
@@ -562,6 +724,308 @@ initFromHash();
     out_main.write_text(full_html, encoding="utf-8")
     out_idx.write_text(full_html, encoding="utf-8")
     print(f"Built JEV-Handbook.html & index.html ({len(full_html):,} chars, {len(full_html)/1024/1024:.2f} MB, {len(all_search)} searchable headings)")
+
+    # === SEO & GEO Artifacts + Standalone Chapter Enhancements ===
+    generate_seo_geo_artifacts(today, site_desc)
+    enhance_standalone_chapters(today, base_css)
+
+
+def generate_seo_geo_artifacts(today: str, site_desc: str):
+    """Generate og-cover.svg, robots.txt, sitemap.xml, llms.txt, and llms-full.txt."""
+    # 1. og-cover.svg (1200x630 editorial social preview card)
+    pills = []
+    for idx, ch in enumerate(CHAPTERS):
+        x = 84 + idx * 174
+        pills.append(
+            f'<rect x="{x}" y="446" width="160" height="44" rx="4" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-opacity="0.22"/>'
+            f'<text x="{x+16}" y="473" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#D96C37">{ch["num"]}</text>'
+            f'<text x="{x+46}" y="473" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="600" fill="#172B3A">{E(ch["short"])}</text>'
+        )
+    og_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F5F4EF"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#D96C37"/>
+  <rect x="44" y="44" width="1112" height="542" fill="none" stroke="#172B3A" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(84,86)">
+    <path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/>
+    <path fill="#D96C37" d="M17 28H32L24 38Z"/>
+    <text x="52" y="29" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#172B3A">风柳骑士</text>
+    <text x="166" y="29" font-family="Arial,sans-serif" font-size="18" fill="#56616C">|  Knowledge Visualization · Open Handbook</text>
+  </g>
+  <rect x="84" y="160" width="54" height="5" fill="#D96C37"/>
+  <text x="84" y="232" font-family="Songti SC,STSong,PingFang SC,serif" font-size="56" font-weight="900" fill="#172B3A">AI 决策模型深度研究</text>
+  <text x="84" y="290" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="600" fill="#D96C37">JEV / GEV 原理、性能评测、商业价值与 Decision Harness 工程实践</text>
+  <text x="84" y="352" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#56616C">全书 6 章  ·  158 张原创矢量图  ·  33 个交互式实验  ·  83 道自测题  ·  完全开放</text>
+  <line x1="84" y1="406" x2="1116" y2="406" stroke="#172B3A" stroke-opacity="0.18" stroke-width="1"/>
+  {"".join(pills)}
+  <text x="84" y="548" font-family="Arial,sans-serif" font-size="18" fill="#56616C">{SITE_URL}/</text>
+  <text x="1116" y="548" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#56616C">Updated {today}</text>
+</svg>
+"""
+    (ROOT / "og-cover.svg").write_text(og_svg, encoding="utf-8")
+
+    # 2. robots.txt
+    robots_txt = f"""# Robots & AI Crawler Policy for {SITE_URL}/
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: {SITE_URL}/sitemap.xml
+"""
+    (ROOT / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
+    # 3. sitemap.xml
+    urls = [
+        (f"{SITE_URL}/", "weekly", "1.0"),
+        (f"{SITE_URL}/llms.txt", "weekly", "0.8"),
+        (f"{SITE_URL}/llms-full.txt", "weekly", "0.8"),
+    ]
+    for ch in CHAPTERS:
+        urls.append((f"{SITE_URL}/{ch['dir']}/", "weekly", "0.9"))
+        urls.append((f"{SITE_URL}/{ch['dir']}/{ch['md']}", "weekly", "0.7"))
+
+    url_entries = "\n".join(
+        f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>"
+        for loc, freq, prio in urls
+    )
+    sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{url_entries}
+</urlset>
+"""
+    (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+
+    # 4. llms.txt (llmstxt.org compliant AI discovery index)
+    ch_lines = []
+    for ch in CHAPTERS:
+        ch_lines.append(
+            f"- [{ch['title']}]({SITE_URL}/{ch['dir']}/{ch['md']}) "
+            f"([交互网页版]({SITE_URL}/{ch['dir']}/)): {ch['desc']}"
+        )
+    llms_txt = f"""# AI 决策模型深度研究（JEV / GEV Handbook）
+
+> {site_desc}
+
+- Website: {SITE_URL}/
+- Repository: {REPO_URL}
+- Author / Brand: 风柳骑士 · Knowledge Visualization
+- License / Access: Completely open-access technical handbook & engineering code
+- Updated: {today}
+
+## Core Topics
+- Typed Decision Models (JEV / GEV / TypeSafe Jev / AutoTrust JEV & GEV / Perplexity Decider / AWS Strands Decider / Cloudflare Clef)
+- Decision Protocols (Choice, Score, Noul), Decision Template, Decision Head, Calibration (ECE), KL & RPS Loss, Knowledge Distillation
+- System 1 (fast typed decision) vs. System 2 (LLM reasoning) routing, Benchmark evaluation, TCO & ROI analysis
+- Agent Harness & Decision Harness engineering (Unified Decision Schema, Decision Gateway, Model Registry, Policy Governance, GEO MVP)
+
+## Chapters (Clean Markdown & Interactive HTML)
+{chr(10).join(ch_lines)}
+
+## Full Corpus
+- [全书六章完整纯文本合集（llms-full.txt）]({SITE_URL}/llms-full.txt): Complete clean Markdown of all 6 chapters (~300 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.
+"""
+    (ROOT / "llms.txt").write_text(llms_txt, encoding="utf-8")
+
+    # 5. llms-full.txt (clean concatenated Markdown of all 6 chapters)
+    full_parts = [
+        f"# AI 决策模型深度研究（JEV / GEV Handbook）— 全书六章完整纯文本合集\n\n"
+        f"> 来源：{SITE_URL}/\n"
+        f"> 开源仓库：{REPO_URL}\n"
+        f"> 作者与品牌：风柳骑士 · Knowledge Visualization\n"
+        f"> 更新日期：{today}\n"
+    ]
+    for ch in CHAPTERS:
+        md_path = ROOT / ch["dir"] / ch["md"]
+        if md_path.exists():
+            md_txt = md_path.read_text(encoding="utf-8").strip()
+            full_parts.append(f"\n\n---\n\n<!-- Chapter {ch['num']}: {SITE_URL}/{ch['dir']}/ -->\n\n{md_txt}\n")
+    llms_full = "".join(full_parts)
+    (ROOT / "llms-full.txt").write_text(llms_full, encoding="utf-8")
+    print(f"Generated SEO & GEO files: og-cover.svg, robots.txt, sitemap.xml ({len(urls)} URLs), llms.txt, llms-full.txt ({len(llms_full)/1024:.1f} KB)")
+
+
+def enhance_standalone_chapters(today: str, base_css: str):
+    """Idempotently inject SEO/GEO head tags, JSON-LD (TechArticle + FAQPage), dark theme, and home link into standalone chapter HTMLs."""
+    # Extract dark theme rules from base_css
+    dark_css_lines = [line for line in base_css.splitlines() if line.startswith('html[data-theme="dark"]') or line.startswith('body,header,aside')]
+    dark_css = "\n".join(dark_css_lines) + """
+.ch-util-bar{display:inline-flex;align-items:center;gap:8px}
+.ch-home-link,.ch-theme-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13px;font-weight:600;color:var(--n);min-height:34px;white-space:nowrap}
+.ch-home-link:hover,.ch-theme-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
+html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{background:#161E28;border-color:rgba(232,230,223,.18);color:var(--n)}
+@media(max-width:640px){.ch-home-link span,.ch-theme-btn .t-lbl{display:none}}
+"""
+
+    theme_init_js = "try{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch{}"
+    theme_toggle_js = """
+(()=>{
+  const btn=document.getElementById('ch-theme-toggle');
+  if(!btn) return;
+  function apply(mode,save){
+    const d=mode==='dark';
+    document.documentElement.setAttribute('data-theme',d?'dark':'light');
+    btn.setAttribute('aria-pressed',String(d));
+    btn.innerHTML=d?'<span aria-hidden="true">☀️</span><span class="t-lbl">亮色</span>':'<span aria-hidden="true">🌙</span><span class="t-lbl">暗色</span>';
+    if(save){try{localStorage.setItem('jev-theme',d?'dark':'light')}catch{}}
+  }
+  apply(document.documentElement.getAttribute('data-theme')||'light',false);
+  btn.addEventListener('click',()=>apply(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark',true));
+})();
+"""
+
+    total_faqs = 0
+    for ch in CHAPTERS:
+        ch_path = ROOT / ch["dir"] / ch["file"]
+        soup = BeautifulSoup(ch_path.read_text(encoding="utf-8"), "html.parser")
+
+        # Clean previous injected elements for idempotency
+        for old in soup.select('[data-seo-geo="1"]'):
+            old.decompose()
+
+        html_tag = soup.find("html")
+        if html_tag and not html_tag.get("data-theme"):
+            html_tag["data-theme"] = "light"
+
+        # Extract FAQ pairs from .quiz-row or fallback
+        faqs = []
+        for row in soup.select(".quiz-row"):
+            lbl = row.find("label")
+            ans = row.select_one("details p")
+            if lbl and ans:
+                q_txt = re.sub(r"^\d+\.\s*", "", lbl.get_text(" ", strip=True))
+                a_txt = ans.get_text(" ", strip=True)
+                if q_txt and a_txt:
+                    faqs.append((q_txt, a_txt))
+        if not faqs and ch.get("fallback_faq"):
+            faqs = list(ch["fallback_faq"])
+        total_faqs += len(faqs)
+
+        ch_url = f"{SITE_URL}/{ch['dir']}/"
+        md_url = f"{SITE_URL}/{ch['dir']}/{ch['md']}"
+        page_title = f"{ch['title']} · AI 决策模型深度研究 · 风柳骑士"
+
+        graph = [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "AI 决策模型深度研究（合订本）", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": ch["title"], "item": ch_url},
+                ],
+            },
+            {
+                "@type": "TechArticle",
+                "headline": ch["title"],
+                "description": ch["desc"],
+                "keywords": ch["keywords"],
+                "url": ch_url,
+                "inLanguage": "zh-CN",
+                "isAccessibleForFree": True,
+                "dateModified": today,
+                "author": {"@type": "Person", "name": "风柳骑士"},
+                "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization"},
+                "image": f"{SITE_URL}/og-cover.svg",
+                "isPartOf": {"@type": "Book", "name": "AI 决策模型深度研究（JEV / GEV Handbook）", "url": f"{SITE_URL}/"},
+            },
+        ]
+        if faqs:
+            graph.append(
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a},
+                        }
+                        for q, a in faqs
+                    ],
+                }
+            )
+
+        ld_json = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+
+        head = soup.find("head")
+        if head:
+            title_tag = head.find("title")
+            if title_tag:
+                title_tag.string = page_title
+            inject_head_html = f"""
+<meta data-seo-geo="1" name="description" content="{E(ch['desc'])}">
+<meta data-seo-geo="1" name="keywords" content="{E(ch['keywords'])}">
+<meta data-seo-geo="1" name="author" content="风柳骑士">
+<meta data-seo-geo="1" name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link data-seo-geo="1" rel="canonical" href="{ch_url}">
+<link data-seo-geo="1" rel="icon" type="image/svg+xml" href="{FAVICON_DATA_URI}">
+<link data-seo-geo="1" rel="alternate" type="text/markdown" title="{E(ch['title'])} (Markdown)" href="{md_url}">
+<meta data-seo-geo="1" property="og:type" content="article">
+<meta data-seo-geo="1" property="og:locale" content="zh_CN">
+<meta data-seo-geo="1" property="og:site_name" content="风柳骑士 · Knowledge Visualization">
+<meta data-seo-geo="1" property="og:title" content="{E(page_title)}">
+<meta data-seo-geo="1" property="og:description" content="{E(ch['desc'])}">
+<meta data-seo-geo="1" property="og:url" content="{ch_url}">
+<meta data-seo-geo="1" property="og:image" content="{SITE_URL}/og-cover.svg">
+<meta data-seo-geo="1" name="twitter:card" content="summary_large_image">
+<meta data-seo-geo="1" name="twitter:title" content="{E(page_title)}">
+<meta data-seo-geo="1" name="twitter:description" content="{E(ch['desc'])}">
+<meta data-seo-geo="1" name="twitter:image" content="{SITE_URL}/og-cover.svg">
+<script data-seo-geo="1" type="application/ld+json">{ld_json}</script>
+<script data-seo-geo="1">{theme_init_js}</script>
+<style data-seo-geo="1">{dark_css}</style>
+"""
+            frag = BeautifulSoup(inject_head_html, "html.parser")
+            for node in list(frag.contents):
+                if str(node).strip():
+                    head.append(node)
+
+        # Update logo SVG fill for dark mode compatibility & inject home/theme controls in header
+        header_div = soup.select_one("header > div")
+        if header_div:
+            logo_svg = header_div.select_one(".logo svg")
+            if logo_svg:
+                paths = logo_svg.find_all("path")
+                if len(paths) >= 1 and paths[0].get("fill") == "#172B3A":
+                    paths[0]["fill"] = "currentColor"
+                if len(paths) >= 2 and paths[1].get("fill") == "#D96C37":
+                    paths[1]["fill"] = "var(--o)"
+            util_frag = BeautifulSoup(
+                f'<div class="ch-util-bar" data-seo-geo="1">'
+                f'<a class="ch-home-link" href="../#ch{ch["num"]}" title="返回全书六章合订本">← <span>全书合订本</span></a>'
+                f'<button type="button" id="ch-theme-toggle" class="ch-theme-btn" aria-label="切换亮色或暗色风格" aria-pressed="false">'
+                f'<span aria-hidden="true">🌙</span><span class="t-lbl">暗色</span></button>'
+                f'</div>',
+                "html.parser",
+            )
+            toc_btn = header_div.find(id="toc")
+            if toc_btn:
+                toc_btn.insert_before(util_frag)
+            else:
+                header_div.append(util_frag)
+
+        body = soup.find("body")
+        if body:
+            sc = soup.new_tag("script", attrs={"data-seo-geo": "1"})
+            sc.string = theme_toggle_js
+            body.append(sc)
+
+        ch_path.write_text(str(soup), encoding="utf-8")
+        shutil.copyfile(ch_path, ch_path.parent / "index.html")
+    print(f"Enhanced all 6 standalone chapter HTMLs (SEO/GEO meta, dark theme, {total_faqs} FAQPage items)")
 
 
 if __name__ == "__main__":
