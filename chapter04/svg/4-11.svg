@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="电商商品匹配漏斗" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>电商商品匹配漏斗</title>
+<defs><marker id="m411O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m411N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m411G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–11</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">电商商品匹配漏斗</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">多级漏斗图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="70.0" y="104.0" width="900.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="138.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">商品数据库  ·  100,000 件</text>
+<path d="M520.0 162.0 L520.0 180.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m411N)"/>
+<rect x="140.0" y="182.0" width="760.0" height="58.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="216.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">SQL 确定性过滤  ·  5,000 件</text>
+<path d="M520.0 240.0 L520.0 258.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m411N)"/>
+<rect x="210.0" y="260.0" width="620.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="294.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">向量召回 / 搜索引擎  ·  200 件</text>
+<path d="M520.0 318.0 L520.0 336.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m411N)"/>
+<rect x="280.0" y="338.0" width="480.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="372.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">决策模型 / Reranker 评价  ·  20 件</text>
+<path d="M520.0 396.0 L520.0 414.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m411O)"/>
+<rect x="350.0" y="416.0" width="340.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM 生成推荐说明  ·  5 件</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">SQL 与向量召回先将十万级商品压缩至 200 件，再由决策模型精排 20 件交 LLM 生成说明。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

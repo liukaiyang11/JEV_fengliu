@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="738" viewBox="0 0 1040 738" role="img" aria-label="面向业务转化的实时语音决策系统" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>面向业务转化的实时语音决策系统</title>
+<defs><marker id="m408O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m408N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m408G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="738" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">面向业务转化的实时语音决策系统</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">语音决策架构</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="110.0" y="102.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="123.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">客户语音输入</text>
+<text x="520.0" y="149.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">电话线路 / 在线语音会话</text>
+<path d="M520.0 164.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m408N)"/>
+<rect x="110.0" y="184.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="220.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">VAD 语音活动检测 · ASR 自动语音识别</text>
+<path d="M520.0 246.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m408N)"/>
+<rect x="110.0" y="266.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="287.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Conversation State 会话状态</text>
+<text x="520.0" y="313.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">当前表达、历史沟通、CRM、产品及业务规则</text>
+<path d="M520.0 328.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m408N)"/>
+<rect x="110.0" y="348.0" width="820.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="369.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Consent &amp; Policy Gate</text>
+<text x="520.0" y="395.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">联系授权、拒接退订、通话限制、敏感操作权限</text>
+<path d="M520.0 410.0 L520.0 427.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m408N)"/>
+<rect x="110.0" y="430.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="451.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">实时语义决策模型</text>
+<text x="520.0" y="477.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">客户意向 · 拒绝联系识别 · 购买障碍 · 下一步动作 · 话术分支 · 人工接管</text>
+<path d="M520.0 492.0 L520.0 509.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m408O)"/>
+<rect x="110.0" y="512.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="533.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Policy 决策策略</text>
+<text x="520.0" y="559.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">话术模板 / LLM 回复 / 人工接管 / 结束联系</text>
+<path d="M520.0 574.0 L520.0 591.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m408N)"/>
+<rect x="110.0" y="594.0" width="820.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="615.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">执行与反馈层</text>
+<text x="520.0" y="641.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">TTS 语音合成 · CRM 更新 · 跟进任务 · 质检记录</text>
+<path d="M40 678 L1000 678" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="714" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">授权与策略网关前置，实时语义决策模型驱动话术分支、LLM 兜底或人工接管。</text>
+<text x="1000" y="714" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img" aria-label="业务产品与技术底座的双层架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>业务产品与技术底座的双层架构</title>
+<defs><marker id="m424O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m424N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m424G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="460" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–24</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">业务产品与技术底座的双层架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双层演进架构</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="104.0" width="436.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="282.0" y="133.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">AI 外呼质检产品</text>
+<text x="282.0" y="161.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">客户意图、质量检查、跟进建议</text>
+<rect x="540.0" y="104.0" width="436.0" height="78.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="758.0" y="133.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">GEO 内容质检产品</text>
+<text x="758.0" y="161.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">关键词、证据、质量与优化</text>
+<path d="M282 182 V208 H758 V182 M520 208 V228" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m424N)"/>
+<rect x="100.0" y="232.0" width="840.0" height="82.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="263.6" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Harness · 共享技术底座</text>
+<text x="520.0" y="291.4" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">统一协议 · 模型适配器 · 评测引擎 · 概率校准 · 策略路由 · 执行治理</text>
+<path d="M520.0 314.0 L520.0 336.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m424O)"/>
+<rect x="100.0" y="340.0" width="840.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="373.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">真实业务数据与 Bad Case 闭环（沉淀新规则、评测数据、决策技能与模型配置）</text>
+<path d="M40 400 L1000 400" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="436" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">上层并行验证外呼质检与 GEO 质检产品，下层沉淀统一的 Decision Harness 共享底座。</text>
+<text x="1000" y="436" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

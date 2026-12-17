@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="414" viewBox="0 0 1040 414" role="img" aria-label="Coding Agent 的动态技能路由" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Coding Agent 的动态技能路由</title>
+<defs><marker id="m417O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m417N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m417G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="414" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Coding Agent 的动态技能路由</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技能路由概率</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="254.0" y="135.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">geo-content-review</text>
+<rect x="270.0" y="116.0" width="610.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="116.0" width="573.4" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="894.0" y="135.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">94%</text>
+<text x="254.0" y="189.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">geo-content-production</text>
+<rect x="270.0" y="170.0" width="610.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="170.0" width="18.3" height="28.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="894.0" y="189.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">3%</text>
+<text x="254.0" y="243.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">code-review</text>
+<rect x="270.0" y="224.0" width="610.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="224.0" width="12.2" height="28.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="894.0" y="243.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">2%</text>
+<text x="254.0" y="297.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">geo-distribution</text>
+<rect x="270.0" y="278.0" width="610.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="278.0" width="6.1" height="28.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="894.0" y="297.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">1%</text>
+<path d="M40 354 L1000 354" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="390" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">geo-content-review 概率 94%；多技能协同场景应使用多标签或 Top-K 召回而非强制单选。</text>
+<text x="1000" y="390" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

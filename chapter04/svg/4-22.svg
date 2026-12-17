@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="574" viewBox="0 0 1040 574" role="img" aria-label="决策模型产业链与创业切入位置" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>决策模型产业链与创业切入位置</title>
+<defs><marker id="m422O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m422N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m422G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="574" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">决策模型产业链与创业切入位置</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">产业链分层图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="110.0" y="102.0" width="820.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="123.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L1 · 硬件与推理基础设施</text>
+<text x="520.0" y="149.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">GPU、云算力、推理引擎</text>
+<path d="M520.0 164.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m422N)"/>
+<rect x="110.0" y="184.0" width="820.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="205.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L2 · 基础决策模型</text>
+<text x="520.0" y="231.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">预训练、蒸馏、模型权重、训练数据</text>
+<path d="M520.0 246.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m422N)"/>
+<rect x="110.0" y="266.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="287.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L3 · Decision Service 决策中间件</text>
+<text x="520.0" y="313.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">模型适配、决策协议、评测与策略</text>
+<path d="M520.0 328.0 L520.0 345.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m422O)"/>
+<rect x="110.0" y="348.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="369.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L4 · 垂直行业决策产品</text>
+<text x="520.0" y="395.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">客服质检、GEO 质检、Agent 路由</text>
+<path d="M520.0 410.0 L520.0 427.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m422O)"/>
+<rect x="110.0" y="430.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="451.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">L5 · 企业集成与业务服务</text>
+<text x="520.0" y="477.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">业务交付、陪跑、数据与持续运营</text>
+<path d="M40 514 L1000 514" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="550" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">个人与小团队宜优先切入 L3 中间件、L4 垂直质检产品与 L5 业务交付层（焦橙色）。</text>
+<text x="1000" y="550" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

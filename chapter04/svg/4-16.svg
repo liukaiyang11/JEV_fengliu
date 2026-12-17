@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="386" viewBox="0 0 1040 386" role="img" aria-label="GEO 工作台的读、判、写、监控能力" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>GEO 工作台的读、判、写、监控能力</title>
+<defs><marker id="m416O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m416N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m416G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="386" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–16</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">GEO 工作台的读、判、写、监控能力</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">四象限能力图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="106.0" width="462.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="277.0" y="140.5" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">READ · 数据读取</text>
+<text x="277.0" y="167.6" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">网站、关键词、业务数据、公开资料</text>
+<rect x="532.0" y="106.0" width="462.0" height="88.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="763.0" y="140.5" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">DECIDE · 语义决策</text>
+<text x="763.0" y="167.6" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">分类、评价、质检、内容优化建议</text>
+<rect x="46.0" y="216.0" width="462.0" height="88.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="277.0" y="250.5" font-size="17.5" fill="#172B3A" font-weight="650" text-anchor="middle">WRITE · 内容执行</text>
+<text x="277.0" y="277.6" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">CMS 更新、授权发布、文章修改</text>
+<rect x="532.0" y="216.0" width="462.0" height="88.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="763.0" y="250.5" font-size="17.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">MONITOR · 效果监控</text>
+<text x="763.0" y="277.6" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">索引状态、曝光、点击、转化</text>
+<path d="M40 326 L1000 326" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="362" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">围绕 READ / DECIDE / WRITE / MONITOR 构建内容生产与持续优化闭环。</text>
+<text x="1000" y="362" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

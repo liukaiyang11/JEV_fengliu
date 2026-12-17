@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="450" viewBox="0 0 1040 450" role="img" aria-label="真实决策请求的业务分布" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>真实决策请求的业务分布</title>
+<defs><marker id="m404O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m404N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m404G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="450" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">真实决策请求的业务分布</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">占比环形图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<circle cx="270" cy="236" r="108" fill="none" stroke="#56616C" stroke-opacity="0.22" stroke-width="46"/>
+<circle cx="270" cy="236" r="108" fill="none" stroke="#D96C37" stroke-opacity="1.0" stroke-width="46" stroke-dasharray="124.48 554.10" stroke-dashoffset="-0.00" transform="rotate(-90 270 236)"/>
+<circle cx="270" cy="236" r="108" fill="none" stroke="#172B3A" stroke-opacity="1.0" stroke-width="46" stroke-dasharray="119.85 558.73" stroke-dashoffset="-124.48" transform="rotate(-90 270 236)"/>
+<circle cx="270" cy="236" r="108" fill="none" stroke="#56616C" stroke-opacity="0.78" stroke-width="46" stroke-dasharray="100.71 577.88" stroke-dashoffset="-244.33" transform="rotate(-90 270 236)"/>
+<text x="270.0" y="240.0" font-size="34" fill="#172B3A" font-weight="700" text-anchor="middle">50.8%</text>
+<text x="270.0" y="268.0" font-size="15" fill="#56616C" font-weight="600" text-anchor="middle">前三类任务</text>
+<rect x="492.0" y="134.0" width="18.0" height="18.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="524.0" y="148.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="start">信息提取</text>
+<text x="978.0" y="148.0" font-size="16.5" fill="#D96C37" font-weight="700" text-anchor="end">18.3%（425,402）</text>
+<rect x="492.0" y="188.0" width="18.0" height="18.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="524.0" y="202.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="start">领域分类</text>
+<text x="978.0" y="202.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="end">17.7%（409,564）</text>
+<rect x="492.0" y="242.0" width="18.0" height="18.0" fill="#56616C" fill-opacity="0.78" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="524.0" y="256.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="start">情感分析</text>
+<text x="978.0" y="256.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="end">14.8%（344,158）</text>
+<rect x="492.0" y="296.0" width="18.0" height="18.0" fill="#56616C" fill-opacity="0.28" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="524.0" y="310.0" font-size="17" fill="#172B3A" font-weight="650" text-anchor="start">其他七类任务</text>
+<text x="978.0" y="310.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="end">49.2%（1,139,763）</text>
+<path d="M40 390 L1000 390" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="426" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">信息提取、领域分类与情感分析合计占 50.8%，其余七类任务占 49.2%。</text>
+<text x="1000" y="426" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

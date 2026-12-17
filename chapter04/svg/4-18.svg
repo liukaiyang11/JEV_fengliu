@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-label="Coding Agent 上下文筛选漏斗" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Coding Agent 上下文筛选漏斗</title>
+<defs><marker id="m418O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m418N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m418G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Coding Agent 上下文筛选漏斗</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">三层过滤漏斗</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="60.0" y="104.0" width="920.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="140.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">完整代码仓库与知识资产</text>
+<path d="M520.0 166.0 L520.0 184.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m418N)"/>
+<rect x="115.0" y="186.0" width="810.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="207.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">第一层：确定性检索</text>
+<text x="520.0" y="233.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">文件路径、关键字、AST 抽象语法树、依赖关系</text>
+<path d="M520.0 248.0 L520.0 266.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m418N)"/>
+<rect x="170.0" y="268.0" width="700.0" height="62.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="289.9" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">第二层：语义召回</text>
+<text x="520.0" y="315.1" font-size="13" fill="#56616C" font-weight="500" text-anchor="middle">Embedding、向量检索、Reranker</text>
+<path d="M520.0 330.0 L520.0 348.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m418N)"/>
+<rect x="225.0" y="350.0" width="590.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="371.9" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">第三层：任务相关性决策</text>
+<text x="520.0" y="397.1" font-size="13" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">相关、可能相关、无关</text>
+<path d="M520.0 412.0 L520.0 430.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m418O)"/>
+<rect x="280.0" y="432.0" width="480.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="468.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM Context（精简后的高信噪比上下文）</text>
+<path d="M40 520 L1000 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">确定性检索 + 语义召回 + 任务相关性决策层层压缩上下文，保留必要指令与依赖。</text>
+<text x="1000" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

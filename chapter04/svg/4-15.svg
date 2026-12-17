@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="902" viewBox="0 0 1040 902" role="img" aria-label="决策增强型 GEO 工作台" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>决策增强型 GEO 工作台</title>
+<defs><marker id="m415O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m415N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m415G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="902" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">4–15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">决策增强型 GEO 工作台</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">内容运营流水线</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="110.0" y="102.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="123.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">关键词发现</text>
+<text x="520.0" y="149.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">站点数据、行业词、真实用户查询</text>
+<path d="M520.0 164.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m415N)"/>
+<rect x="110.0" y="184.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="205.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">关键词意图判断</text>
+<text x="520.0" y="231.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">信息型、交易型、导航型、其他</text>
+<path d="M520.0 246.0 L520.0 263.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m415O)"/>
+<rect x="110.0" y="266.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="287.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">选题与内容价值评价</text>
+<text x="520.0" y="313.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">需求匹配、已有内容重复、业务相关性</text>
+<path d="M520.0 328.0 L520.0 345.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m415O)"/>
+<rect x="110.0" y="348.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="369.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">素材与证据筛选</text>
+<text x="520.0" y="395.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">资料相关性、来源可靠性、证据充分性</text>
+<path d="M520.0 410.0 L520.0 427.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m415O)"/>
+<rect x="110.0" y="430.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="451.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">内容规划与生成</text>
+<text x="520.0" y="477.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">LLM 生成大纲、正文与页面</text>
+<path d="M520.0 492.0 L520.0 509.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m415N)"/>
+<rect x="110.0" y="512.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="533.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">多维内容质检</text>
+<text x="520.0" y="559.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">语义质量、事实支持、品牌规范</text>
+<path d="M520.0 574.0 L520.0 591.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m415O)"/>
+<rect x="110.0" y="594.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="615.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">发布资格判断</text>
+<text x="520.0" y="641.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">规则校验、人工审核、发布条件</text>
+<path d="M520.0 656.0 L520.0 673.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m415O)"/>
+<rect x="110.0" y="676.0" width="820.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="697.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">平台执行与数据监控</text>
+<text x="520.0" y="723.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">CMS、Search Console、业务 API</text>
+<path d="M520.0 738.0 L520.0 755.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m415N)"/>
+<rect x="110.0" y="758.0" width="820.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="779.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">内容优化决策</text>
+<text x="520.0" y="805.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">更新、合并、补充证据或保留</text>
+<path d="M40 842 L1000 842" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="878" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">焦橙色标注 6 个语义判断与质检节点；最终发布许可与真实性仍须独立规则把关。</text>
+<text x="1000" y="878" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
