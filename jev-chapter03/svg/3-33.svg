@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="610" viewBox="0 0 1040 610" role="img" aria-label="企业决策模型综合评价体系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业决策模型综合评价体系</title>
+<defs><marker id="m333O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m333N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m333G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–33</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业决策模型综合评价体系</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">八维能力雷达图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<polygon points="520.0,248.0 546.9,259.1 558.0,286.0 546.9,312.9 520.0,324.0 493.1,312.9 482.0,286.0 493.1,259.1" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1"/>
+<polygon points="520.0,210.0 573.7,232.3 596.0,286.0 573.7,339.7 520.0,362.0 466.3,339.7 444.0,286.0 466.3,232.3" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1"/>
+<polygon points="520.0,172.0 600.6,205.4 634.0,286.0 600.6,366.6 520.0,400.0 439.4,366.6 406.0,286.0 439.4,205.4" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1"/>
+<polygon points="520.0,134.0 627.5,178.5 672.0,286.0 627.5,393.5 520.0,438.0 412.5,393.5 368.0,286.0 412.5,178.5" fill="none" fill-opacity="1" stroke="#56616C" stroke-width="1"/>
+<path d="M520.0 286.0 L520.0 134.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="520.0" y="107.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">准确率</text>
+<path d="M520.0 286.0 L627.5 178.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="650.1" y="160.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">泛化能力</text>
+<path d="M520.0 286.0 L672.0 286.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="704.0" y="291.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">概率校准</text>
+<path d="M520.0 286.0 L627.5 393.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="650.1" y="421.1" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">决策延迟</text>
+<path d="M520.0 286.0 L520.0 438.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="520.0" y="475.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">吞吐量</text>
+<path d="M520.0 286.0 L412.5 393.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="389.9" y="421.1" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">部署难度</text>
+<path d="M520.0 286.0 L368.0 286.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="336.0" y="291.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">运行成本</text>
+<path d="M520.0 286.0 L412.5 178.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.35"/>
+<text x="389.9" y="160.9" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">生态成熟度</text>
+<polygon points="520.0,156.8 603.8,202.2 634.0,286.0 616.7,382.7 520.0,415.2 460.9,345.1 398.4,286.0 450.1,216.1" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37" stroke-width="2.6"/>
+<polygon points="520.0,149.2 618.9,187.1 603.6,286.0 563.0,329.0 520.0,362.0 436.2,369.8 447.0,286.0 417.9,183.9" fill="#172B3A" fill-opacity="0.14" stroke="#172B3A" stroke-width="2.6"/>
+<rect x="280.0" y="512.0" width="16.0" height="16.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="304.0" y="525.0" font-size="14.5" fill="#D96C37" font-weight="650" text-anchor="start">假设候选方案 A（专用决策侧重）</text>
+<rect x="560.0" y="512.0" width="16.0" height="16.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="584.0" y="525.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">假设候选方案 B（通用大模型侧重）</text>
+<path d="M40 550 L1000 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">企业选型须综合准确率、校准、延迟、吞吐、部署、成本与生态八大维度，不可唯精度论。</text>
+<text x="1000" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

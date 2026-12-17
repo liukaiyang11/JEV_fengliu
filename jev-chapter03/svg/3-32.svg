@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" role="img" aria-label="多级决策与计算预算治理架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多级决策与计算预算治理架构</title>
+<defs><marker id="m332O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m332N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m332G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–32</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">多级决策与计算预算治理架构</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分层治理架构</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="220.0" y="100.0" width="620.0" height="56.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="118.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">业务请求</text>
+<text x="530.0" y="144.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">状态 · 任务 · 候选动作 · 业务约束</text>
+<path d="M530.0 156.0 L530.0 178.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m332N)"/>
+<rect x="220.0" y="182.0" width="620.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="200.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Policy Router（策略路由器）</text>
+<text x="530.0" y="226.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">规则 · 任务类型 · 时间预算 · 风险等级</text>
+<path d="M530.0 238.0 L530.0 256.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M162.0 256.0 L898.0 256.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M162.0 256.0 L162.0 276.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m332N)"/>
+<rect x="46.0" y="280.0" width="232.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="162.0" y="312.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">LEVEL 0 · 规则 / ML</text>
+<text x="162.0" y="335.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">确定性判断与结构化预测</text>
+<path d="M162.0 362.0 L162.0 382.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M407.0 256.0 L407.0 276.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m332O)"/>
+<rect x="291.0" y="280.0" width="232.0" height="82.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="407.0" y="312.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">LEVEL 1 · Decision Model</text>
+<text x="407.0" y="335.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">动态语义选择与评分</text>
+<path d="M407.0 362.0 L407.0 382.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M652.0 256.0 L652.0 276.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m332N)"/>
+<rect x="536.0" y="280.0" width="232.0" height="82.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="652.0" y="312.0" font-size="14.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">LEVEL 2 · Reasoning LLM</text>
+<text x="652.0" y="335.1" font-size="12.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">复杂推理与开放式生成</text>
+<path d="M652.0 362.0 L652.0 382.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M897.0 256.0 L897.0 276.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m332N)"/>
+<rect x="781.0" y="280.0" width="232.0" height="82.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="897.0" y="312.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="middle">LEVEL 3 · HITL 人在环</text>
+<text x="897.0" y="335.1" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">高风险与异常业务审核</text>
+<path d="M897.0 362.0 L897.0 382.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M162.0 382.0 L898.0 382.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M530.0 382.0 L530.0 402.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m332N)"/>
+<rect x="220.0" y="406.0" width="620.0" height="54.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="423.6" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Gateway（决策网关）</text>
+<text x="530.0" y="448.7" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">统一结果 · 阈值 · 权限 · 审计</text>
+<path d="M530.0 460.0 L530.0 478.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m332O)"/>
+<rect x="220.0" y="482.0" width="620.0" height="34.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="530.0" y="504.3" font-size="15.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Tool / Skill / Workflow 执行层</text>
+<path d="M40 520 L1020 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">通过 Policy Router 按规则与预算分流至四级路径，再由 Decision Gateway 统一校验落地。</text>
+<text x="1020" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="382" viewBox="0 0 1040 382" role="img" aria-label="部分决策模型的百万任务成本" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>部分决策模型的百万任务成本</title>
+<defs><marker id="m327O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m327N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m327G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="382" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–27</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">部分决策模型的百万任务成本</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">数据对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="254.0" y="131.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="end">Celeris-1.1 Decision</text>
+<rect x="270.0" y="114.0" width="620.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="114.0" width="10.1" height="24.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="904.0" y="131.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="start">14 USD</text>
+<text x="254.0" y="177.0" font-size="15" fill="#56616C" font-weight="500" text-anchor="end">Decider v1.2</text>
+<rect x="270.0" y="160.0" width="620.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="160.0" width="49.1" height="24.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="904.0" y="177.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">68 USD</text>
+<text x="254.0" y="223.0" font-size="15" fill="#56616C" font-weight="500" text-anchor="end">Drex Max v1.1</text>
+<rect x="270.0" y="206.0" width="620.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="206.0" width="73.6" height="24.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="904.0" y="223.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">102 USD</text>
+<text x="254.0" y="269.0" font-size="15" fill="#56616C" font-weight="500" text-anchor="end">Clef</text>
+<rect x="270.0" y="252.0" width="620.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="270.0" y="252.0" width="620.0" height="24.0" fill="#56616C" fill-opacity="0.5" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="904.0" y="269.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">859 USD</text>
+<path d="M40 322 L1000 322" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="358" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">来源：[R3-07]。美元/百万标准评测任务；非统一 Token 单价，质量不同。</text>
+<text x="1000" y="358" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

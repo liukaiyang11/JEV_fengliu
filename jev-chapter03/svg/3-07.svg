@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="654" viewBox="0 0 1040 654" role="img" aria-label="多问题业务决策评测结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多问题业务决策评测结构</title>
+<defs><marker id="m307O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m307N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m307G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="654" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">多问题业务决策评测结构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">架构流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="102.0" width="780.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">State：客户沟通记录</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">价格偏高，暂时不购买，希望下周再次联系</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m307N)"/>
+<rect x="130.0" y="184.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Q1 · Noul</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">是否有后续联系意愿？</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m307N)"/>
+<rect x="130.0" y="266.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Q2 · Score</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">当前购买意向等级？</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m307N)"/>
+<rect x="130.0" y="348.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Q3 · Choice</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">下一步应该执行什么动作？</text>
+<path d="M520.0 408.0 L520.0 427.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m307N)"/>
+<rect x="130.0" y="430.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">Q4 · Noul</text>
+<text x="520.0" y="476.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">是否需要立即转人工？</text>
+<path d="M520.0 490.0 L520.0 509.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m307N)"/>
+<rect x="130.0" y="512.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="532.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Q5 · Choice</text>
+<text x="520.0" y="558.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">当前主要购买障碍是什么？</text>
+<path d="M40 594 L1000 594" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="630" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">统一业务案例，不是评测数据集原始样本。</text>
+<text x="1000" y="630" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

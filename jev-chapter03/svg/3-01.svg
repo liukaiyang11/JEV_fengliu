@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="818" viewBox="0 0 1040 818" role="img" aria-label="本章研究全链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>本章研究全链路</title>
+<defs><marker id="m301O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m301N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m301G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="818" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">本章研究全链路</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">架构流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="102.0" width="780.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">01 · Model Registry</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">模型资产清单与版本核查</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="184.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 · Compute Analysis</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">参数规模与实际计算开销</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="266.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">03 · Benchmark</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">公开评测与统一对照实验</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="348.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">04 · Reliability</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">准确率、概率校准与泛化能力</text>
+<path d="M520.0 408.0 L520.0 427.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="430.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 · Deployment</text>
+<text x="520.0" y="476.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">CPU、GPU、Mac 与量化部署</text>
+<path d="M520.0 490.0 L520.0 509.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="512.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="532.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">06 · Cost Modeling</text>
+<text x="520.0" y="558.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">运行成本、错误成本与商业价值</text>
+<path d="M520.0 572.0 L520.0 591.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="594.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="614.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">07 · Model Selection</text>
+<text x="520.0" y="640.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">基于业务需求进行模型选型</text>
+<path d="M520.0 654.0 L520.0 673.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m301N)"/>
+<rect x="130.0" y="676.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="696.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">可复用的企业决策模型选型体系</text>
+<text x="520.0" y="722.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">承接前两章的 20 项研究债务</text>
+<path d="M40 758 L1000 758" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="794" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">本章研究路线。</text>
+<text x="1000" y="794" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

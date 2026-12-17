@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="696" viewBox="0 0 1040 696" role="img" aria-label="不同参数规模的模型权重内存需求" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>不同参数规模的模型权重内存需求</title>
+<defs><marker id="m313O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m313N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m313G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="696" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">不同参数规模的模型权重内存需求</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">分组对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="230.0" y="98.0" width="16.0" height="16.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="254.0" y="111.0" font-size="14.5" fill="#172B3A" font-weight="650" text-anchor="start">BF16 (16-bit)</text>
+<rect x="450.0" y="98.0" width="16.0" height="16.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="474.0" y="111.0" font-size="14.5" fill="#D96C37" font-weight="650" text-anchor="start">INT4 (4-bit)</text>
+<text x="214.0" y="164.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">Julia 1</text>
+<rect x="230.0" y="136.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="136.0" width="3.0" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="150.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">0.29 GB</text>
+<rect x="230.0" y="160.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="160.0" width="3.0" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="174.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">0.07 GB</text>
+<text x="214.0" y="232.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">0.8B</text>
+<rect x="230.0" y="204.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="204.0" width="15.1" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="218.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">1.6 GB</text>
+<rect x="230.0" y="228.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="228.0" width="3.8" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="242.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">0.4 GB</text>
+<text x="214.0" y="300.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">2B</text>
+<rect x="230.0" y="272.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="272.0" width="37.7" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="286.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">4 GB</text>
+<rect x="230.0" y="296.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="296.0" width="9.4" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="310.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">1 GB</text>
+<text x="214.0" y="368.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">4B</text>
+<rect x="230.0" y="340.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="340.0" width="75.4" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="354.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">8 GB</text>
+<rect x="230.0" y="364.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="364.0" width="18.9" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="378.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">2 GB</text>
+<text x="214.0" y="436.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">9B</text>
+<rect x="230.0" y="408.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="408.0" width="169.7" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="422.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">18 GB</text>
+<rect x="230.0" y="432.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="432.0" width="42.4" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="446.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">4.5 GB</text>
+<text x="214.0" y="504.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">26B</text>
+<rect x="230.0" y="476.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="476.0" width="490.3" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="490.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">52 GB</text>
+<rect x="230.0" y="500.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="500.0" width="122.6" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="514.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">13 GB</text>
+<text x="214.0" y="572.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="end">35B</text>
+<rect x="230.0" y="544.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="544.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="558.0" font-size="13.5" fill="#172B3A" font-weight="700" text-anchor="start">70 GB</text>
+<rect x="230.0" y="568.0" width="660.0" height="18.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="3"/>
+<rect x="230.0" y="568.0" width="165.0" height="18.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="904.0" y="582.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">17.5 GB</text>
+<path d="M40 636 L1000 636" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="672" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">理论权重，不含运行开销；不代表量化格式可用。</text>
+<text x="1000" y="672" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

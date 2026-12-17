@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="408" viewBox="0 0 1040 408" role="img" aria-label="TypeSafe Jev · 官方公开报价" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>TypeSafe Jev · 官方公开报价</title>
+<defs><marker id="m326O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m326N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m326G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="408" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">TypeSafe Jev · 官方公开报价</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">定价参考</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="102.0" width="780.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">$0.042 / 百万输入 Token</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">输出 Token 免费；无额外请求费用</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m326N)"/>
+<rect x="130.0" y="184.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">80 请求/s</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">初始请求速率限制</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m326N)"/>
+<rect x="130.0" y="266.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">100,000 Token/s</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">初始 Token 速率限制</text>
+<path d="M40 348 L1000 348" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="384" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">原章核查日期 2026-11-30；来源：[R3-11]。</text>
+<text x="1000" y="384" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

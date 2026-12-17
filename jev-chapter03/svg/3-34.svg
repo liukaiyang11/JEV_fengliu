@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-label="20 项研究债务当前状态" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>20 项研究债务当前状态</title>
+<defs><marker id="m334O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m334N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m334G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="340" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–34</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">20 项研究债务当前状态</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">进度分布图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="110.0" width="189.6" height="36.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="140.8" y="134.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">4 项</text>
+<rect x="235.6" y="110.0" width="521.4" height="36.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="496.3" y="134.0" font-size="15" fill="#F5F4EF" font-weight="700" text-anchor="middle">11 项</text>
+<rect x="757.0" y="110.0" width="237.0" height="36.0" fill="#56616C" fill-opacity="0.45" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="875.5" y="134.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="middle">5 项</text>
+<rect x="46.0" y="166.0" width="16.0" height="16.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="74.0" y="179.0" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="start">达到当前理论、设计或公开证据目标</text>
+<text x="994.0" y="179.0" font-size="15.5" fill="#D96C37" font-weight="700" text-anchor="end">4 项（20%）</text>
+<rect x="46.0" y="200.0" width="16.0" height="16.0" fill="#172B3A" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="74.0" y="213.0" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="start">已获得阶段性证据，仍需补充实验</text>
+<text x="994.0" y="213.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="end">11 项（55%）</text>
+<rect x="46.0" y="234.0" width="16.0" height="16.0" fill="#56616C" fill-opacity="0.45" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="74.0" y="247.0" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="start">关键实验尚未执行</text>
+<text x="994.0" y="247.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="end">5 项（25%）</text>
+<path d="M40 280 L1000 280" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="316" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">20 项研究债务中 4 项达标、11 项获阶段性证据、5 项关键实验待补齐。</text>
+<text x="1000" y="316" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

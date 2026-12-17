@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="机器人机械臂仿真决策实验" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>机器人机械臂仿真决策实验</title>
+<defs><marker id="m317O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m317N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m317G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">机器人机械臂仿真决策实验</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">延迟-成功率图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M118.0 120.0 L118.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="118.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">0</text>
+<path d="M273.6 120.0 L273.6 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="273.6" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">50</text>
+<path d="M429.1 120.0 L429.1 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="429.1" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">100</text>
+<path d="M584.7 120.0 L584.7 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="584.7" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">150</text>
+<path d="M740.2 120.0 L740.2 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="740.2" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">200</text>
+<path d="M895.8 120.0 L895.8 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="895.8" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">250</text>
+<path d="M118.0 440.0 L958.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="445.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">0</text>
+<path d="M118.0 376.0 L958.0 376.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="381.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">20</text>
+<path d="M118.0 312.0 L958.0 312.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="317.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">40</text>
+<path d="M118.0 248.0 L958.0 248.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="253.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">60</text>
+<path d="M118.0 184.0 L958.0 184.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="189.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">80</text>
+<path d="M118.0 120.0 L958.0 120.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="125.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">100</text>
+<path d="M118 120 V440 H958" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<text x="538.0" y="492.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">单次决策延迟 ms</text>
+<text transform="translate(52 280.0) rotate(-90)" text-anchor="middle" font-size="15.5" font-weight="650" fill="#172B3A">任务成功率 %</text>
+<circle cx="307.8" cy="312.0" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.8"/>
+<text x="317.8" y="302.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">GEV-26B (61ms/40%)</text>
+<circle cx="625.1" cy="280.0" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.8"/>
+<text x="635.1" y="270.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="start">JEV-9B (163ms/50%)</text>
+<circle cx="861.6" cy="200.0" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.8"/>
+<text x="851.6" y="188.0" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="end">JEV-27B-VL (239ms/75%)</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">官方模型卡 [R3-04]：20 个随机仿真场景。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

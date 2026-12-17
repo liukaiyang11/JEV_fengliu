@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-label="工具调用与分类任务的快慢决策对比" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>工具调用与分类任务的快慢决策对比</title>
+<defs><marker id="m330O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m330N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m330G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="430" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–30</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">工具调用与分类任务的快慢决策对比</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">指标对照表</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="948.0" height="42.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="76.0" y="131.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">评测集</text>
+<text x="390.0" y="131.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">System 1</text>
+<text x="595.0" y="131.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">自适应思考</text>
+<text x="810.0" y="131.0" font-size="15.5" fill="#F5F4EF" font-weight="700" text-anchor="start">思考触发比例</text>
+<rect x="46.0" y="152.0" width="948.0" height="38.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="0.8" stroke-opacity="0.22" rx="3"/>
+<text x="76.0" y="177.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">BFCL</text>
+<text x="390.0" y="177.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">94.4</text>
+<text x="595.0" y="177.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">96.0</text>
+<text x="810.0" y="177.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">7%</text>
+<rect x="46.0" y="194.0" width="948.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="0.8" stroke-opacity="0.22" rx="3"/>
+<text x="76.0" y="219.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">API-Bank</text>
+<text x="390.0" y="219.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">84.3</text>
+<text x="595.0" y="219.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">86.0</text>
+<text x="810.0" y="219.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">18%</text>
+<rect x="46.0" y="236.0" width="948.0" height="38.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="0.8" stroke-opacity="0.22" rx="3"/>
+<text x="76.0" y="261.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">CLINC150+OOS</text>
+<text x="390.0" y="261.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">93.3</text>
+<text x="595.0" y="261.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">94.4</text>
+<text x="810.0" y="261.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">10%</text>
+<rect x="46.0" y="278.0" width="948.0" height="38.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="0.8" stroke-opacity="0.22" rx="3"/>
+<text x="76.0" y="303.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">ToolRet</text>
+<text x="390.0" y="303.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">66.8</text>
+<text x="595.0" y="303.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">66.9</text>
+<text x="810.0" y="303.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">84%</text>
+<rect x="46.0" y="320.0" width="948.0" height="38.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="0.8" stroke-opacity="0.22" rx="3"/>
+<text x="76.0" y="345.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">BANKING77</text>
+<text x="390.0" y="345.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">88.0</text>
+<text x="595.0" y="345.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="start">85.0 ↓</text>
+<text x="810.0" y="345.0" font-size="15" fill="#172B3A" font-weight="500" text-anchor="start">19%</text>
+<path d="M40 370 L1000 370" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="406" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">自适应思考并非稳赚：在 BANKING77 上反而从 88 降至 85，须分任务实测。</text>
+<text x="1000" y="406" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

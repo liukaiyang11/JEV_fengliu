@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="736" viewBox="0 0 1040 736" role="img" aria-label="统一业务决策评测架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>统一业务决策评测架构</title>
+<defs><marker id="m320O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m320N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m320G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="736" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">统一业务决策评测架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">架构流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="102.0" width="780.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">统一业务数据集</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">客户对话、业务状态、候选动作、真实标签</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m320N)"/>
+<rect x="130.0" y="184.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">A · 传统机器学习</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">LR / XGBoost</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m320N)"/>
+<rect x="130.0" y="266.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">B · 深度学习分类</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">BERT / NLI</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m320N)"/>
+<rect x="130.0" y="348.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">C · 生成式语言模型</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">LLM + JSON</text>
+<path d="M520.0 408.0 L520.0 427.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m320N)"/>
+<rect x="130.0" y="430.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">D · 优化语言模型</text>
+<text x="520.0" y="476.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">LLM + 单 Token / Logits</text>
+<path d="M520.0 490.0 L520.0 509.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m320N)"/>
+<rect x="130.0" y="512.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="532.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">E · 专用决策模型</text>
+<text x="520.0" y="558.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">JEV / GEV / Decider</text>
+<path d="M520.0 572.0 L520.0 591.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m320O)"/>
+<rect x="130.0" y="594.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="614.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Evaluation Engine</text>
+<text x="520.0" y="640.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">准确率、F1、P50/P95、ECE、风险覆盖、泛化、成本</text>
+<path d="M40 676 L1000 676" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="712" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">公平对照：算法级、模型级、业务级分别控制变量。</text>
+<text x="1000" y="712" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

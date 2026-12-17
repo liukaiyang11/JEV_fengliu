@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="572" viewBox="0 0 1040 572" role="img" aria-label="模型部署内存组成" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>模型部署内存组成</title>
+<defs><marker id="m314O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m314N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m314G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="572" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–14</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">模型部署内存组成</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">架构流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="102.0" width="780.0" height="60.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="122.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">模型权重</text>
+<text x="520.0" y="148.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Backbone、Decision Head、Adapter</text>
+<path d="M520.0 162.0 L520.0 181.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m314N)"/>
+<rect x="130.0" y="184.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="204.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">中间激活值</text>
+<text x="520.0" y="230.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">前向传播过程中的临时张量</text>
+<path d="M520.0 244.0 L520.0 263.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m314N)"/>
+<rect x="130.0" y="266.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="286.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">缓存</text>
+<text x="520.0" y="312.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">KV Cache、共享上下文及其他缓存</text>
+<path d="M520.0 326.0 L520.0 345.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m314N)"/>
+<rect x="130.0" y="348.0" width="780.0" height="60.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="368.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">运行时开销</text>
+<text x="520.0" y="394.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">推理框架、算子工作区、内存分配器</text>
+<path d="M520.0 408.0 L520.0 427.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m314N)"/>
+<rect x="130.0" y="430.0" width="780.0" height="60.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="450.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">系统与其他服务</text>
+<text x="520.0" y="476.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">操作系统、API 服务、业务进程</text>
+<path d="M40 512 L1000 512" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="548" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">占比受模型结构、长度、并发、推理实现影响，不使用固定比例。</text>
+<text x="1000" y="548" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

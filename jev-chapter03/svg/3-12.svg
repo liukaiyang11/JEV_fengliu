@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="风险与自动执行覆盖率" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>风险与自动执行覆盖率</title>
+<defs><marker id="m312O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m312N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m312G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">3–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">风险与自动执行覆盖率</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">风险覆盖曲线</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M118.0 120.0 L118.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="118.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">0</text>
+<path d="M286.0 120.0 L286.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="286.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">20</text>
+<path d="M454.0 120.0 L454.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="454.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">40</text>
+<path d="M622.0 120.0 L622.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="622.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">60</text>
+<path d="M790.0 120.0 L790.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="790.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">80</text>
+<path d="M958.0 120.0 L958.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="958.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">100</text>
+<path d="M118.0 440.0 L958.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="445.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">0</text>
+<path d="M118.0 367.3 L958.0 367.3" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="372.3" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">5</text>
+<path d="M118.0 294.5 L958.0 294.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="299.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">10</text>
+<path d="M118.0 221.8 L958.0 221.8" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="226.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">15</text>
+<path d="M118.0 149.1 L958.0 149.1" fill="none" stroke="#56616C" stroke-width="1" opacity="0.2"/>
+<text x="106.0" y="154.1" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">20</text>
+<path d="M118 120 V440 H958" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<text x="538.0" y="492.0" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">自动执行覆盖率 %</text>
+<text transform="translate(52 280.0) rotate(-90)" text-anchor="middle" font-size="15.5" font-weight="650" fill="#172B3A">自动执行错误率 %</text>
+<path d="M118.0 425.5 L958.0 425.5" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" stroke-dasharray="6 4"/>
+<text x="950.0" y="415.5" font-size="13.5" fill="#D96C37" font-weight="700" text-anchor="end">风险限制 1%</text>
+<path d="M202.0 438.5 L286.0 437.1 L454.0 432.0 L622.0 425.5 L790.0 396.4 L958.0 294.5" fill="none" stroke="#D96C37" stroke-width="3.2" opacity="1"/>
+<circle cx="202.0" cy="438.5" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="286.0" cy="437.1" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="454.0" cy="432.0" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="622.0" cy="425.5" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="790.0" cy="396.4" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="958.0" cy="294.5" r="4.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<rect x="138.0" y="96.0" width="14.0" height="14.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="160.0" y="108.0" font-size="14" fill="#D96C37" font-weight="650" text-anchor="start">模型 A（较好校准）</text>
+<path d="M202.0 432.0 L286.0 424.0 L454.0 396.4 L622.0 352.7 L790.0 280.0 L958.0 178.2" fill="none" stroke="#172B3A" stroke-width="3.2" opacity="1"/>
+<circle cx="202.0" cy="432.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="286.0" cy="424.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="454.0" cy="396.4" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="622.0" cy="352.7" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="790.0" cy="280.0" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<circle cx="958.0" cy="178.2" r="4.5" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.4"/>
+<rect x="338.0" y="96.0" width="14.0" height="14.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="360.0" y="108.0" font-size="14" fill="#172B3A" font-weight="650" text-anchor="start">模型 B（偏差较大）</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">教学假设曲线，非实际 JEV 结果。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
