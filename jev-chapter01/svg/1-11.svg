@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-label="不同模型的应用能力定位" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>不同模型的应用能力定位</title>
+<defs><marker id="m111O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m111N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m111G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="580" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–11</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">不同模型的应用能力定位</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">二维定位图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M124.0 456.0 L964.0 456.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m111N)"/>
+<path d="M124.0 456.0 L124.0 114.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m111N)"/>
+<path d="M544.0 124.0 L544.0 456.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="5 5"/>
+<path d="M124.0 285.0 L954.0 285.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="5 5"/>
+<text x="544.0" y="504.0" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">输出空间的开放程度</text>
+<text x="130.0" y="482.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">固定</text>
+<text x="958.0" y="482.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="end">开放</text>
+<text transform="translate(56 285.0) rotate(-90)" text-anchor="middle" font-size="16.5" font-weight="650" fill="#172B3A">任务适用范围与通用性</text>
+<text x="110.0" y="128.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="end">高</text>
+<text x="110.0" y="452.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="end">低</text>
+<ellipse cx="240" cy="404" rx="92" ry="34" fill="#F5F4EF" stroke="#56616C" stroke-width="1.5"/>
+<text x="240.0" y="410.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">规则引擎</text>
+<ellipse cx="332" cy="326" rx="112" ry="38" fill="#F5F4EF" stroke="#56616C" stroke-width="1.5"/>
+<text x="332.0" y="322.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">传统 ML</text>
+<text x="332.0" y="344.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">结构化特征预测</text>
+<ellipse cx="444" cy="240" rx="146" ry="42" fill="#172B3A" fill-opacity="0.08" stroke="#172B3A" stroke-width="1.5"/>
+<text x="444.0" y="236.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="middle">BERT / 零样本</text>
+<text x="444.0" y="258.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">分类模型</text>
+<ellipse cx="606" cy="174" rx="150" ry="48" fill="#D96C37" fill-opacity="0.14" stroke="#D96C37" stroke-width="2.4"/>
+<text x="606.0" y="170.0" font-size="18" fill="#D96C37" font-weight="700" text-anchor="middle">JEV / GEV</text>
+<text x="606.0" y="192.0" font-size="13.5" fill="#172B3A" font-weight="500" text-anchor="middle">受约束的语义决策</text>
+<ellipse cx="866" cy="152" rx="86" ry="40" fill="#172B3A" stroke="#172B3A" stroke-width="1.8"/>
+<text x="866.0" y="148.0" font-size="18" fill="#F5F4EF" font-weight="700" text-anchor="middle">LLM</text>
+<text x="866.0" y="170.0" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">开放推理与生成</text>
+<path d="M40 520 L1000 520" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="556" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">JEV / GEV 试图在受约束输出空间与通用语义泛化之间找到工程平衡点。</text>
+<text x="1000" y="556" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

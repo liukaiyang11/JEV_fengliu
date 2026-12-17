@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="568" viewBox="0 0 1040 568" role="img" aria-label="不同模型的代表性参数规模" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>不同模型的代表性参数规模</title>
+<defs><marker id="m112O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m112N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m112G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="568" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">不同模型的代表性参数规模</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">对数尺度对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M323.4 100.0 L323.4 470.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="3 4"/>
+<text x="323.4" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">0.1B</text>
+<path d="M517.2 100.0 L517.2 470.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="3 4"/>
+<text x="517.2" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">1B</text>
+<path d="M711.1 100.0 L711.1 470.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="3 4"/>
+<text x="711.1" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">10B</text>
+<path d="M905.0 100.0 L905.0 470.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.25" stroke-dasharray="3 4"/>
+<text x="905.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">100B</text>
+<text x="249.0" y="135.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">BERT Base</text>
+<rect x="265.0" y="116.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="116.0" width="66.4" height="28.0" fill="#56616C" fill-opacity="0.55" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="135.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">0.11B</text>
+<text x="249.0" y="187.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">BERT Large</text>
+<rect x="265.0" y="168.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="168.0" width="161.4" height="28.0" fill="#56616C" fill-opacity="0.55" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="187.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">0.34B</text>
+<text x="249.0" y="239.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-9B</text>
+<rect x="265.0" y="220.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="220.0" width="437.2" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="239.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">9B</text>
+<text x="249.0" y="291.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">GEV-26B (MoE)</text>
+<rect x="265.0" y="272.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="272.0" width="526.6" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="291.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">26B</text>
+<text x="249.0" y="343.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-27B</text>
+<rect x="265.0" y="324.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="324.0" width="529.8" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="343.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">27B</text>
+<text x="249.0" y="395.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-35B</text>
+<rect x="265.0" y="376.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="376.0" width="551.6" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="395.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">35B</text>
+<text x="249.0" y="447.0" font-size="16" fill="#172B3A" font-weight="500" text-anchor="end">Qwen-72B 示例</text>
+<rect x="265.0" y="428.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="428.0" width="612.3" height="28.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="447.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">72B</text>
+<path d="M40 508 L1000 508" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="544" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">决策模型不一定是小模型；总参数量与激活参数量需区分，且不能直接换算为推理速度。</text>
+<text x="1000" y="544" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

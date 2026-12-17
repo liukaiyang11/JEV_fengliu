@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img" aria-label="Choice 决策结果示例" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Choice 决策结果示例</title>
+<defs><marker id="m106O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m106N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m106G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="360" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–06</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">Choice 决策结果示例</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">概率分布图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M265.0 100.0 L265.0 262.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="265.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">0%</text>
+<path d="M425.0 100.0 L425.0 262.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="425.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">25%</text>
+<path d="M585.0 100.0 L585.0 262.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="585.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">50%</text>
+<path d="M745.0 100.0 L745.0 262.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="745.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">75%</text>
+<path d="M905.0 100.0 L905.0 262.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="905.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">100%</text>
+<text x="249.0" y="135.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">财务与支付 (billing)</text>
+<rect x="265.0" y="116.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="116.0" width="620.8" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="135.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">97%</text>
+<text x="249.0" y="187.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技术支持 (technical)</text>
+<rect x="265.0" y="168.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="168.0" width="12.8" height="28.0" fill="#56616C" fill-opacity="0.55" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="187.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">2%</text>
+<text x="249.0" y="239.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">销售咨询 (sales)</text>
+<rect x="265.0" y="220.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="220.0" width="6.4" height="28.0" fill="#56616C" fill-opacity="0.55" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="239.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">1%</text>
+<path d="M40 300 L1000 300" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="336" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">推荐部门：财务与支付（97%）。候选类别可在运行时动态增改，无需立即重训模型。</text>
+<text x="1000" y="336" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

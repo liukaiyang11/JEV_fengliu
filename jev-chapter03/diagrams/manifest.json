@@ -1,0 +1,177 @@
+{
+  "fig01": {
+    "title": "图 3-1：本章研究全链路",
+    "caption": "本章研究路线。",
+    "path": "diagrams/fig01.svg"
+  },
+  "fig02": {
+    "title": "图 3-2：当前决策模型的四类技术路线",
+    "caption": "根据公开模型主要能力进行分类，各路线并不互斥。",
+    "path": "diagrams/fig02.svg"
+  },
+  "extra_julia": {
+    "title": "Julia 1 · 官方模型卡报告",
+    "caption": "来源：Julia 1 模型卡 [R3-10]。2,000 项测试判断上的报告结果，不代表所有业务场景均优于 Jev。",
+    "path": "diagrams/extra_julia.svg"
+  },
+  "fig03": {
+    "title": "图 3-3：决策模型参数规模跨度",
+    "caption": "公开标称总参数规模，不表示性能排名。MoE 使用总参数量。",
+    "path": "diagrams/fig03.svg"
+  },
+  "fig04": {
+    "title": "图 3-4：Dense 与 MoE 模型的参数差异",
+    "caption": "基础模型标称规模。忽略适配器和附加组件，不是实际 FLOPs 测量。",
+    "path": "diagrams/fig04.svg"
+  },
+  "fig05": {
+    "title": "图 3-5：模型推理性能的两类瓶颈",
+    "caption": "屋顶线模型原理示意。实际瓶颈受序列长度、批次及硬件影响。",
+    "path": "diagrams/fig05.svg"
+  },
+  "fig06": {
+    "title": "图 3-6：多问题业务决策评测结构",
+    "caption": "统一业务案例，不是评测数据集原始样本。",
+    "path": "diagrams/fig06.svg"
+  },
+  "extra_typed": {
+    "title": "Typed Decisions · 评测数据规模",
+    "caption": "来源：Typed Decisions [R3-05]。",
+    "path": "diagrams/extra_typed.svg"
+  },
+  "extra_gev": {
+    "title": "GEV · 不同评测口径",
+    "caption": "来源：[R3-04] [R3-05]。两项指标不能直接比较。",
+    "path": "diagrams/extra_gev.svg"
+  },
+  "fig07": {
+    "title": "图 3-7：Typed Decisions 部分模型准确率",
+    "caption": "来源：[R3-05]。400 个案例，2,000 个决策问题；不同提交者和请求方式可能不同。",
+    "path": "diagrams/fig07.svg"
+  },
+  "fig08": {
+    "title": "图 3-8：模型准确率与校准误差",
+    "caption": "依据 [R3-05]。右下通常更理想，仍需考虑覆盖率与其他概率指标。",
+    "path": "diagrams/fig08.svg"
+  },
+  "fig09": {
+    "title": "图 3-9：风险与自动执行覆盖率",
+    "caption": "教学假设曲线，非实际 JEV 结果。",
+    "path": "diagrams/fig09.svg"
+  },
+  "fig10": {
+    "title": "图 3-10：不同参数规模的模型权重内存需求",
+    "caption": "理论权重，不含运行开销；不代表量化格式可用。",
+    "path": "diagrams/fig10.svg"
+  },
+  "fig11": {
+    "title": "图 3-11：模型部署内存组成",
+    "caption": "占比受模型结构、长度、并发、推理实现影响，不使用固定比例。",
+    "path": "diagrams/fig11.svg"
+  },
+  "fig12": {
+    "title": "图 3-12：量化对决策概率的潜在影响",
+    "caption": "教学假设：90% 自动执行阈值下，BF16 允许进入自动路径，INT4 升级二次判断。",
+    "path": "diagrams/fig12.svg"
+  },
+  "fig13": {
+    "title": "图 3-13：计算机界面操作实验",
+    "caption": "官方报告 [R3-04]：60 个多步骤任务，单张 B200，三者任务完成率均为 95%；特定浏览器操作原型。",
+    "path": "diagrams/fig13.svg"
+  },
+  "fig14": {
+    "title": "图 3-14：机器人机械臂仿真决策实验",
+    "caption": "官方模型卡 [R3-04]：20 个随机仿真场景。61ms/40%，163ms/50%，239ms/75%。样本较少。",
+    "path": "diagrams/fig14.svg"
+  },
+  "extra_latency": {
+    "title": "第三方评测中的部分低延迟模型",
+    "caption": "来源：[R3-07]。特定单任务耗时，非 P95 API 延迟。",
+    "path": "diagrams/extra_latency.svg"
+  },
+  "fig15": {
+    "title": "图 3-15：单请求延迟与批处理效率",
+    "caption": "批处理可以降低平均每个决策的资源消耗，但也可能引入等待时间。",
+    "path": "diagrams/fig15.svg"
+  },
+  "fig16": {
+    "title": "图 3-16：统一业务决策评测架构",
+    "caption": "公平对照：算法级、模型级、业务级分别控制变量。",
+    "path": "diagrams/fig16.svg"
+  },
+  "fig17": {
+    "title": "图 3-17：本次自主实验准确率",
+    "caption": "第三章原文报告的合成数据实测结果。近似线性数据天然有利于 LR，不能外推。",
+    "path": "diagrams/fig17.svg"
+  },
+  "fig18": {
+    "title": "图 3-18：本次自主实验概率校准误差",
+    "caption": "第三章原文报告值。ECE 越低越好，但不能单独评价模型。",
+    "path": "diagrams/fig18.svg"
+  },
+  "fig19": {
+    "title": "图 3-19：CPU 单样本推理延迟",
+    "caption": "第三章原文报告的 CPU P50；包含部分预测接口开销，不含文本处理、通信或业务执行。",
+    "path": "diagrams/fig19.svg"
+  },
+  "extra_head": {
+    "title": "Lab 3-02 · 输出头独立计算实验",
+    "caption": "原文报告值；仅测试随机初始化线性层，较大矩阵约 2.46 GB FP32。",
+    "path": "diagrams/extra_head.svg"
+  },
+  "extra_distill": {
+    "title": "Lab 3-03 · 第二章实验复核",
+    "caption": "原文报告值；合成数据原理验证，不是自然语言泛化实测。",
+    "path": "diagrams/extra_distill.svg"
+  },
+  "extra_price": {
+    "title": "TypeSafe Jev · 官方公开报价",
+    "caption": "原章核查日期 2026-11-30；来源：[R3-11]。",
+    "path": "diagrams/extra_price.svg"
+  },
+  "fig20": {
+    "title": "图 3-20：部分决策模型的百万任务成本",
+    "caption": "来源：[R3-07]。美元/百万标准评测任务；非统一 Token 单价，质量不同。",
+    "path": "diagrams/fig20.svg"
+  },
+  "fig21": {
+    "title": "图 3-21：企业 AI 决策系统成本结构",
+    "caption": "TCO 六类成本。",
+    "path": "diagrams/fig21.svg"
+  },
+  "fig22": {
+    "title": "图 3-22：复杂推理任务的快慢决策对比",
+    "caption": "AutoTrust 官方实验 [R3-04]；特定生成式谜题任务，不能外推。",
+    "path": "diagrams/fig22.svg"
+  },
+  "fig23": {
+    "title": "图 3-23：工具调用与分类任务的快慢决策对比",
+    "caption": "来源：[R3-04]。BFCL/API-Bank 准确率类指标；CLINC150/BANKING77 Macro-F1；ToolRet nDCG@10。",
+    "path": "diagrams/fig23.svg"
+  },
+  "fig24": {
+    "title": "图 3-24：快慢路径的时间尺度差异",
+    "caption": "来源：[R3-04]。45ms 与复杂任务估算值不同统计口径；仅展示时间量级。",
+    "path": "diagrams/fig24.svg"
+  },
+  "fig25": {
+    "title": "图 3-25：多级决策与计算预算治理架构",
+    "caption": "本系列研究设计，非厂商现有实现。各路径可独立运行或按条件升级。",
+    "path": "diagrams/fig25.svg"
+  },
+  "fig26": {
+    "title": "图 3-26：企业决策模型综合评价体系",
+    "caption": "教学框架。分数为构造数据，统一越高越好，不代表真实模型评价。",
+    "path": "diagrams/fig26.svg"
+  },
+  "fig27": {
+    "title": "图 3-27：20 项研究债务当前状态",
+    "caption": "阶段性完成不等于全部技术假设通过生产级验证。",
+    "path": "diagrams/fig27.svg"
+  },
+  "fig28": {
+    "title": "图 3-28：企业决策模型评测与选型全景图",
+    "caption": "前三章知识整合形成的工程参考架构。",
+    "path": "diagrams/fig28.svg"
+  }
+}

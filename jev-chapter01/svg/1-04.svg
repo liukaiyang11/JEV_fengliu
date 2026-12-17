@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="788" viewBox="0 0 1040 788" role="img" aria-label="新一轮类型化决策模型发展时间线" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>新一轮类型化决策模型发展时间线</title>
+<defs><marker id="m104O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m104N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m104G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="788" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–04</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">新一轮类型化决策模型发展时间线</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">生态演进时间线</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M84.0 122.0 L84.0 641.0" fill="none" stroke="#56616C" stroke-width="2.2" opacity="0.45"/>
+<rect x="112.0" y="100.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="122.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="124.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.09.15</text>
+<text x="314.0" y="125.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">TypeSafe 正式发布 Jev</text>
+<text x="130.0" y="152.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">将 System One Model 作为独立的模型产品方向。[R01]</text>
+<rect x="112.0" y="183.0" width="884.0" height="98.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="205.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="207.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.09.29</text>
+<text x="314.0" y="208.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">出现独立学术评测</text>
+<text x="130.0" y="235.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">《Evaluating and Benchmarking the System One Model Jev》研究开始评估其决策能力。</text>
+<text x="130.0" y="256.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">[R07]</text>
+<rect x="112.0" y="287.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="309.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="311.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.10</text>
+<text x="314.0" y="312.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">开放权重决策模型生态扩展</text>
+<text x="130.0" y="339.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">AutoTrust JEV、GEV 及 Perplexity Decider 等实现进入公开技术讨论与评测。</text>
+<rect x="112.0" y="370.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="392.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="394.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.10</text>
+<text x="314.0" y="395.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">TypeSafe Jev 1.14</text>
+<text x="130.0" y="422.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">开始进一步探索图像输入、新决策类型和更长上下文。</text>
+<rect x="112.0" y="453.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="475.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="477.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.11.09</text>
+<text x="314.0" y="478.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">Hugging Face Transformers 接入 JEV</text>
+<text x="130.0" y="505.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">决策模型逐步进入通用模型加载与推理工具体系。[R03]</text>
+<rect x="112.0" y="536.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="558.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="560.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2026.11.12</text>
+<text x="314.0" y="561.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">Perplexity Decider v1.3 技术报告</text>
+<text x="130.0" y="588.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">进一步拓展类型化判断与证据片段提取能力。[R06]</text>
+<rect x="112.0" y="619.0" width="884.0" height="77.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<circle cx="84.0" cy="641.0" r="10.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<text x="130.0" y="643.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="start">2026.11</text>
+<text x="314.0" y="644.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">决策模型标准化与研究进一步展开</text>
+<text x="130.0" y="671.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">Hugging Face 推动通用决策接口，研究者开始对不同决策头进行受控实验。[R02, R08]</text>
+<path d="M40 728 L1000 728" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="764" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">2026 年下半年起，商业模型、开放权重实现、推理框架集成与公开评测数据集已初具雏形。</text>
+<text x="1000" y="764" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

@@ -1,0 +1,82 @@
+chapter: 3
+items:
+- id: D01
+  question: 当前有哪些决策模型？
+  conclusion: 已建立代表性模型清单，生态远超 JEV
+  status: 部分完成
+- id: D02
+  question: 参数量是多少？
+  conclusion: 已核实主要模型量级，原版 Jev 未公开
+  status: 部分完成
+- id: D03
+  question: 是否比 LLM 更快？
+  conclusion: 部分快速决策模式具备优势，公平对照待完成
+  status: 部分完成
+- id: D04
+  question: 与传统 ML 相比如何？
+  conclusion: 已完成轻量计算基线，真实语义任务待测
+  status: 部分完成
+- id: D05
+  question: 概率是否可信？
+  conclusion: 已验证公开模型校准差异，业务数据待测
+  status: 部分完成
+- id: D06
+  question: 快慢系统是否节省成本？
+  conclusion: 已建立数学模型，收益具有明确条件
+  status: 理论完成
+- id: D07
+  question: 五类技术谁更适合销售？
+  conclusion: 已完成统一评测设计
+  status: 待实测
+- id: D08
+  question: 小模型能否优于大模型？
+  conclusion: 公开评测支持特定任务下可能成立
+  status: 公开证据支持
+- id: D09
+  question: 原模型选型方法是否合理？
+  conclusion: 已升级为多级决策与质量准入体系
+  status: 设计完成
+- id: D10
+  question: 小型决策头能快多少？
+  conclusion: 已实测孤立线性层开销
+  status: 部分完成
+- id: D11
+  question: 动态候选项是否真正泛化？
+  conclusion: 数学实验支持重排等变，语义泛化待测
+  status: 部分完成
+- id: D12
+  question: 与单 Token LLM 的差距？
+  conclusion: 已定义公平对照，未完成真实模型测试
+  status: 待实测
+- id: D13
+  question: 联合问题如何节省计算？
+  conclusion: 已核实部分模型支持，建立输入量公式
+  status: 部分完成
+- id: D14
+  question: 多问题是否相互干扰？
+  conclusion: 已建立扰动测试规范
+  status: 待实测
+- id: D15
+  question: Head-only 与 LoRA 效果差距？
+  conclusion: 尚缺完整受控训练实验
+  status: 待实测
+- id: D16
+  question: 知识蒸馏与校准是否有效？
+  conclusion: 已复核蒸馏实验，真实校准收益待验证
+  status: 部分完成
+- id: D17
+  question: MoE 能否带来速度优势？
+  conclusion: 部分公开实验支持，不能普遍外推
+  status: 部分完成
+- id: D18
+  question: 自动思考阈值如何选择？
+  conclusion: 已建立风险覆盖率及计算预算方法
+  status: 理论完成
+- id: D19
+  question: Mac 可以运行哪些模型？
+  conclusion: 已发现轻量资源并完成内存初筛
+  status: 部分完成
+- id: D20
+  question: 真实 JEV / GEV 能否跑通？
+  conclusion: 已核实公开接口，尚未下载实际权重
+  status: 待实测

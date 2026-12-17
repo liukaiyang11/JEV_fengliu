@@ -1,0 +1,43 @@
+# 第三章示例，待验证模型指标保留 null。
+models:
+  - id: julia-1
+    provider: local
+    parameters_m: 144.3
+    model_family: typed-decision
+    artifact:
+      format: transformers
+      repository: SupersonicLabs/Julia-1
+      revision: null
+    runtime:
+      device: cpu
+      status: pending_validation
+    evaluation:
+      accuracy: null
+      p95_ms: null
+      ece: null
+
+  - id: typesafe-jev
+    provider: typesafe
+    model_family: typed-decision
+    pricing:
+      currency: USD
+      input_per_million: 0.042
+      output_per_million: 0
+    evaluation:
+      accuracy: null
+      p95_ms: null
+      ece: null
+
+  - id: gev-26b
+    provider: self-hosted
+    parameters_b: 26
+    active_parameters_b: 4
+    model_family: moe-decision
+    repository: autotrust/GEV-26B-Decide
+    thinking_modes:
+      - off
+      - auto
+      - on
+    runtime:
+      device: gpu
+      status: pending_validation

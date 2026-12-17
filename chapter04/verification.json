@@ -1,0 +1,259 @@
+{
+  "checks": [
+    {
+      "name": "章节目录链接",
+      "passed": true,
+      "detail": "21"
+    },
+    {
+      "name": "25 张编号图示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "8 个实验",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "15 道自测题",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "30 项决策场景",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "14 个参考资料",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "所有 SVG 图示可解码",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MathML 公式",
+      "passed": true,
+      "detail": "14"
+    },
+    {
+      "name": "数学公式已布局",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-1 默认计算",
+      "passed": true,
+      "detail": "原有方案 | 1,400 ms | 混合决策方案 | 830 ms |  | ■ ASR　■ 决策　■ TTS　■ 其他 |  | 整体响应时间改善比例 | 40.7%"
+    },
+    {
+      "name": "实验 4-2 默认计算",
+      "passed": true,
+      "detail": "全部走检索链路 / 日 | ¥300.00 | 引入决策层 / 日 | ¥215.00 | 每月增量成本节省（30 天） | ¥2,550.00"
+    },
+    {
+      "name": "实验 4-3 默认计算",
+      "passed": true,
+      "detail": "加权内容质量分 | 78.3 | 当前处理策略 | 补充事实核查 | 综合质量分 | 78.3"
+    },
+    {
+      "name": "实验 4-4 默认计算",
+      "passed": true,
+      "detail": "原始任务输入费用 | $1.200 | 筛选后的费用 | $0.520 | 理论费用节省 | 56.7%"
+    },
+    {
+      "name": "实验 4-5 默认计算",
+      "passed": true,
+      "detail": "每月释放工时 | 100.0 小时 | 实际经济收益 / 月 | ¥2,000 | 月净收益 | ¥900 | 预计投资回收周期 | 5.6 个月 | 第一年累计净收益（扣除初始投入） | ¥5,800"
+    },
+    {
+      "name": "实验 4-6 默认计算",
+      "passed": true,
+      "detail": "直接放行期望成本 | ¥5.00 | 人工审核成本 | ¥2.00 | 当前经济性策略 | 人工审核成本不高于直接放行 | 理论复核临界概率 | 2.00%"
+    },
+    {
+      "name": "实验 4-7 默认计算",
+      "passed": true,
+      "detail": "1. GEO 内容质检 | 87.0 分 | 2. AI 外呼质检 | 79.0 分 | 3. Agent 决策网关 | 76.0 分 | 4. RAG 知识治理 | 74.0 分 | 当前评价权重 | 已有业务基础 | 20% | 开发便利性 | 15% | 数据便利性 | 15% | 商业验证速度 | 15% | 技术复用价值 | 25% | 风险控制 | 10%"
+    },
+    {
+      "name": "实验 4-8 默认计算",
+      "passed": true,
+      "detail": "月经营收入 | ¥4,000 | 月经营现金结余 | ¥3,300 | 预计月投入工时 | 50 小时 | 单位工时经营结余 | ¥66.0 | 数学上满足当前收入与时间约束 | 仍需验证真实成交、回款、续费与交付工时。"
+    },
+    {
+      "name": "实验 4-1 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-1 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-2 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-2 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-3 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-3 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-4 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-4 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-5 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-5 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-6 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-6 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-7 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-7 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-8 参数变化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实验 4-8 参数重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GEO 合规硬约束",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "GEO 事实核查分支",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "按行业筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "关键词与行业联合筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV 导出当前筛选结果",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "空搜索结果",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "自测答案展开",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "自测进度更新",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "自测进度重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SVG 图示放大",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面布局无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端布局无横向溢出",
+      "passed": true,
+      "detail": "390"
+    },
+    {
+      "name": "移动端目录展开",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端目录点击关闭",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JS 无未捕获异常",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "离线加载无外部网络请求",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SVG 文字未超出画布",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "limitations": [
+    "未进行原聊天逐字符自动比对；图表为矢量重建。",
+    "外部引用链接沿用原研究正文，未重新联网逐条校验。",
+    "使用 Chromium set_content 渲染验证（容器禁止 file:// 与 localhost 导航），未实测本地文件存储持久化或用户的 Mac / Safari。"
+  ]
+}

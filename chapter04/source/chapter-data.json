@@ -1,0 +1,318 @@
+{
+  "scenes": [
+    [
+      "Agent",
+      "意图路由",
+      "Choice",
+      "P0"
+    ],
+    [
+      "Agent",
+      "工具选择",
+      "Choice",
+      "P0"
+    ],
+    [
+      "Agent",
+      "技能选择",
+      "Choice",
+      "P0"
+    ],
+    [
+      "Agent",
+      "执行结果验证",
+      "Noul",
+      "P0"
+    ],
+    [
+      "Agent",
+      "失败日志分类",
+      "Choice",
+      "P0"
+    ],
+    [
+      "外呼",
+      "客户意向判断",
+      "Score",
+      "P0"
+    ],
+    [
+      "外呼",
+      "拒绝联系识别",
+      "Noul",
+      "P0"
+    ],
+    [
+      "外呼",
+      "跟进动作建议",
+      "Choice",
+      "P0"
+    ],
+    [
+      "客服",
+      "工单分类",
+      "Choice",
+      "P0"
+    ],
+    [
+      "客服",
+      "通话质量评价",
+      "Score",
+      "P0"
+    ],
+    [
+      "客服",
+      "违规承诺识别",
+      "Noul",
+      "P0"
+    ],
+    [
+      "RAG",
+      "知识库路由",
+      "Choice",
+      "P0"
+    ],
+    [
+      "RAG",
+      "检索必要性",
+      "Noul",
+      "P0"
+    ],
+    [
+      "RAG",
+      "证据充分性",
+      "Score",
+      "P0"
+    ],
+    [
+      "RAG",
+      "答案证据验证",
+      "Choice",
+      "P0"
+    ],
+    [
+      "GEO",
+      "关键词意图",
+      "Choice",
+      "P0"
+    ],
+    [
+      "GEO",
+      "内容相关性",
+      "Score",
+      "P0"
+    ],
+    [
+      "GEO",
+      "事实支持判断",
+      "Noul",
+      "P0"
+    ],
+    [
+      "GEO",
+      "内容优化策略",
+      "Choice",
+      "P0"
+    ],
+    [
+      "GEO",
+      "品牌质量检查",
+      "Score",
+      "P0"
+    ],
+    [
+      "电商",
+      "商品语义匹配",
+      "Score",
+      "P1"
+    ],
+    [
+      "电商",
+      "售后原因分类",
+      "Choice",
+      "P1"
+    ],
+    [
+      "电商",
+      "商品图片异常",
+      "Noul",
+      "P1"
+    ],
+    [
+      "营销",
+      "客户购买障碍",
+      "Choice",
+      "P1"
+    ],
+    [
+      "AI Coding",
+      "上下文相关性",
+      "Score",
+      "P0"
+    ],
+    [
+      "AI Coding",
+      "工具风险初判",
+      "Choice",
+      "P1"
+    ],
+    [
+      "AI Coding",
+      "测试失败归因",
+      "Choice",
+      "P0"
+    ],
+    [
+      "工业",
+      "运维工单分类",
+      "Choice",
+      "P1"
+    ],
+    [
+      "工业",
+      "告警等级判断",
+      "Score",
+      "P1"
+    ],
+    [
+      "具身智能",
+      "高层候选动作评价",
+      "Choice",
+      "P2"
+    ]
+  ],
+  "quiz": [
+    [
+      "为什么决策模型的研究对象应该是业务决策节点，而不是整个行业？",
+      "因为同一个行业内部同时存在确定性规则、预测、语义判断和开放式生成任务，不同节点适合不同技术。"
+    ],
+    [
+      "企业引入决策模型的五个证据成熟度是什么？",
+      "L0 理论适用、L1 技术验证、L2 产品集成、L3 生产应用、L4 商业价值验证。"
+    ],
+    [
+      "Jack & Jill 为什么值得作为决策模型的商业案例研究？",
+      "它选择了高频且结果受约束的初步评价节点进行模型替换，并保留后续深入评价流程，披露了质量、成本与时间的对照。"
+    ],
+    [
+      "AI 外呼为什么不能只考察决策模型延迟？",
+      "真实语音响应还包含端点检测、ASR、回复生成、TTS、网络及执行开销。"
+    ],
+    [
+      "客户购买意向评分等于实际成交概率吗？",
+      "不等于。评分、未来成交概率和营销增量效果需要通过不同数据和方法验证。"
+    ],
+    [
+      "RAG 中有哪些节点适合专用决策模型？",
+      "检索必要性、知识库路由、证据充分性、相关性评分、答案验证及异常恢复路由。"
+    ],
+    [
+      "为什么内容通过决策模型质检，仍然不能保证可以发布？",
+      "模型评价不能代替事实核查、版权与平台规范检查，以及独立发布权限。"
+    ],
+    [
+      "GEO 工作台为什么不仅需要 LLM？",
+      "完整业务还包括数据读取、分类、评价、证据判断、发布接口和结果监控。"
+    ],
+    [
+      "Coding Agent 中决策模型是否能够替代编程模型？",
+      "不能直接替代。它更适合技能路由、上下文筛选、工具选择和结果验证等受约束任务。"
+    ],
+    [
+      "为什么 GEV 的几十毫秒级延迟不代表可以直接用于实时机器人控制？",
+      "机器人还需要运动规划、闭环控制、确定性时序、碰撞检测和独立安全系统。"
+    ],
+    [
+      "企业 ROI 为什么不能只计算模型费用？",
+      "还需要考虑人工、开发、运维、返工、错误损失和新增贡献利润。"
+    ],
+    [
+      "为什么不同业务需要不同置信度阈值？",
+      "假阳性、假阴性及人工复核的成本不同，风险约束也不同，需要依据业务数据优化阈值。"
+    ],
+    [
+      "个人开发者为什么适合从决策服务层和垂直行业产品切入？",
+      "可以利用现有模型与软件接口，降低模型训练投入，并通过具体任务验证客户价值。"
+    ],
+    [
+      "本章是否已经验证 GEO 工作台能够增加网站排名和经营收入？",
+      "没有。本章完成技术架构与商业假设设计，真实排名、成交及收入仍需实际验证。"
+    ],
+    [
+      "第四章与第六章 Harness 工程实践的关系是什么？",
+      "第四章确定业务需求、决策节点、经济目标和风险约束，第六章将这些要求实现为可运行、可评测的工程组件。"
+    ]
+  ],
+  "references": [
+    [
+      "TypeSafe：Jack & Jill 客户案例",
+      "https://typesafe.ai/blog/jack-jill-jev-case-study",
+      "真实模型替换及商业指标"
+    ],
+    [
+      "Perplexity Decider v1.3",
+      "https://www.perplexity.ai/zh-TW/hub/blog/perplexity-decider",
+      "生产请求、Agent 治理及内部评测"
+    ],
+    [
+      "AWS：Code for rules, models for judgment",
+      "https://aws.amazon.com/blogs/machine-learning/cut-generative-ai-costs-code-for-rules-models-for-judgment/",
+      "确定性快速路径"
+    ],
+    [
+      "Cloudflare Clef",
+      "https://blog.cloudflare.com/clef-decision-models/",
+      "开放决策模型及托管服务"
+    ],
+    [
+      "Generative AI at Work",
+      "https://doi.org/10.1093/qje/qjae044",
+      "客服生产力实证研究"
+    ],
+    [
+      "AutoTrust GEV-26B-Decide",
+      "https://huggingface.co/autotrust/GEV-26B-Decide",
+      "视觉决策与具身智能实验"
+    ],
+    [
+      "Vercel：Jev vs Perplexity",
+      "https://vercel.com/i/jev-vs-perplexity",
+      "决策 API 工程集成"
+    ],
+    [
+      "Google Search Console API",
+      "https://developers.google.com/webmaster-tools/v1/api_reference_index",
+      "网站搜索数据与索引监控"
+    ],
+    [
+      "Google Indexing API",
+      "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+      "索引接口使用边界"
+    ],
+    [
+      "Google 生成式搜索优化指南",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "GEO 与 SEO 平台规范"
+    ],
+    [
+      "Google 搜索反垃圾政策",
+      "https://developers.google.com/search/docs/essentials/spam-policies",
+      "自动化内容生产边界"
+    ],
+    [
+      "GitHub Copilot Agents 应用说明",
+      "https://docs.github.com/en/copilot/responsible-use/agents",
+      "编程智能体安全治理"
+    ],
+    [
+      "Shopify GraphQL Order API",
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/order",
+      "电商业务执行接口"
+    ],
+    [
+      "Typed Decision Models：早期证据审计",
+      "https://arxiv.org/abs/2609.32160",
+      "决策模型研究可靠性"
+    ]
+  ]
+}

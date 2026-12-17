@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="630" viewBox="0 0 1060 630" role="img" aria-label="类型化决策模型的潜在应用领域" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>类型化决策模型的潜在应用领域</title>
+<defs><marker id="m121O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m121N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m121G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="630" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–21</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">类型化决策模型的潜在应用领域</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">行业应用矩阵</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="112.0" width="468.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="56.0" y="101.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="86.0" y="116.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">优先研究</text>
+<text x="280.0" y="150.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">AI Agent</text>
+<text x="280.0" y="178.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">意图识别、工具选择、任务路由、结果验证</text>
+<rect x="546.0" y="112.0" width="468.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="556.0" y="101.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="586.0" y="116.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">优先研究</text>
+<text x="780.0" y="150.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">智能客服</text>
+<text x="780.0" y="178.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">客户分类、售后分流、转人工判断</text>
+<rect x="46.0" y="228.0" width="468.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="56.0" y="217.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="86.0" y="232.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">优先研究</text>
+<text x="280.0" y="266.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">智能营销</text>
+<text x="280.0" y="294.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">客户意向、跟进策略、话术路径</text>
+<rect x="546.0" y="228.0" width="468.0" height="96.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<rect x="556.0" y="217.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="586.0" y="232.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">优先研究</text>
+<text x="780.0" y="266.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">AI Coding</text>
+<text x="780.0" y="294.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">上下文筛选、工具路由、操作风险判断</text>
+<rect x="46.0" y="344.0" width="468.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="333.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="86.0" y="348.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">重点探索</text>
+<text x="280.0" y="382.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">电子商务</text>
+<text x="280.0" y="410.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">商品分类、评价质检、售后流程</text>
+<rect x="546.0" y="344.0" width="468.0" height="96.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<rect x="556.0" y="333.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="586.0" y="348.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">重点探索</text>
+<text x="780.0" y="382.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">内容与安全治理</text>
+<text x="780.0" y="410.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">内容审核、异常识别、输出验证</text>
+<rect x="46.0" y="460.0" width="468.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="56.0" y="449.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="86.0" y="464.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">审慎验证</text>
+<text x="280.0" y="498.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">工业制造</text>
+<text x="280.0" y="526.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">告警分级、异常辅助判断、任务调度</text>
+<rect x="546.0" y="460.0" width="468.0" height="96.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<rect x="556.0" y="449.0" width="60.0" height="22.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="586.0" y="464.5" font-size="12" fill="#F5F4EF" font-weight="700" text-anchor="middle">审慎验证</text>
+<text x="780.0" y="498.6" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">具身智能</text>
+<text x="780.0" y="526.4" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">视觉判断、候选动作选择、任务规划辅助</text>
+<path d="M40 570 L1020 570" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="606" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">优先级反映本系列研究推进顺序，优先从高频、动态类别、强语义判断的 Agent 与客服场景切入。</text>
+<text x="1020" y="606" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

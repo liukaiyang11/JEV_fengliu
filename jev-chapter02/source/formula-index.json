@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "latex": "X\\in\\mathbb{R}^{L\\times d}",
+    "file": "assets/formulas/eq-01.svg"
+  },
+  {
+    "id": 2,
+    "latex": "H=f_\\theta(X),\\qquad H\\in\\mathbb{R}^{L\\times d}",
+    "file": "assets/formulas/eq-02.svg"
+  },
+  {
+    "id": 3,
+    "latex": "\\mathrm{Attention}(Q,K,V)=\\mathrm{softmax}\\left(\\frac{QK^\\top}{\\sqrt{d_k}}+M\\right)V",
+    "file": "assets/formulas/eq-03.svg"
+  },
+  {
+    "id": 4,
+    "latex": "h_1=H_{m_1-1},\\quad h_2=H_{m_2-1},\\quad h_3=H_{m_3-1}",
+    "file": "assets/formulas/eq-04.svg"
+  },
+  {
+    "id": 5,
+    "latex": "h\\in\\mathbb{R}^{d},\\qquad z=W_{\\mathrm{lm}}h+b_{\\mathrm{lm}}",
+    "file": "assets/formulas/eq-05.svg"
+  },
+  {
+    "id": 6,
+    "latex": "W_{\\mathrm{lm}}\\in\\mathbb{R}^{V\\times d}",
+    "file": "assets/formulas/eq-06.svg"
+  },
+  {
+    "id": 7,
+    "latex": "150000\\times4096=614400000",
+    "file": "assets/formulas/eq-07.svg"
+  },
+  {
+    "id": 8,
+    "latex": "z=W_{\\mathrm{decision}}h+b,\\qquad W_{\\mathrm{decision}}\\in\\mathbb{R}^{24\\times4096}",
+    "file": "assets/formulas/eq-08.svg"
+  },
+  {
+    "id": 9,
+    "latex": "24\\times4096+24=98328",
+    "file": "assets/formulas/eq-09.svg"
+  },
+  {
+    "id": 10,
+    "latex": "z=Wh=(0.35,\\ 1.52,\\ -0.05)^\\top",
+    "file": "assets/formulas/eq-10.svg"
+  },
+  {
+    "id": 11,
+    "latex": "p_i=\\frac{e^{z_i}}{\\sum_j e^{z_j}}",
+    "file": "assets/formulas/eq-11.svg"
+  },
+  {
+    "id": 12,
+    "latex": "p_i=\\frac{e^{z_i}}{\\sum_{j\\in A_{\\mathrm{active}}} e^{z_j}}",
+    "file": "assets/formulas/eq-12.svg"
+  },
+  {
+    "id": 13,
+    "latex": "p_{\\mathrm{true}}=\\frac{e^{z_{\\mathrm{true}}}}{e^{z_{\\mathrm{true}}}+e^{z_{\\mathrm{false}}}}",
+    "file": "assets/formulas/eq-13.svg"
+  },
+  {
+    "id": 14,
+    "latex": "p_{\\mathrm{true}}=\\sigma(z_{\\mathrm{true}}-z_{\\mathrm{false}}),\\qquad \\sigma(x)=\\frac{1}{1+e^{-x}}",
+    "file": "assets/formulas/eq-14.svg"
+  },
+  {
+    "id": 15,
+    "latex": "q=[0.05,0.80,0.10,0.05],\\qquad y=[0,1,0,0]",
+    "file": "assets/formulas/eq-15.svg"
+  },
+  {
+    "id": 16,
+    "latex": "W_0\\in\\mathbb{R}^{d_{\\mathrm{out}}\\times d_{\\mathrm{in}}},\\qquad W=W_0+\\frac{\\alpha}{r}BA",
+    "file": "assets/formulas/eq-16.svg"
+  },
+  {
+    "id": 17,
+    "latex": "A\\in\\mathbb{R}^{r\\times d_{\\mathrm{in}}},\\qquad B\\in\\mathbb{R}^{d_{\\mathrm{out}}\\times r}",
+    "file": "assets/formulas/eq-17.svg"
+  },
+  {
+    "id": 18,
+    "latex": "4096\\times4096=16777216",
+    "file": "assets/formulas/eq-18.svg"
+  },
+  {
+    "id": 19,
+    "latex": "16\\times4096+4096\\times16=131072",
+    "file": "assets/formulas/eq-19.svg"
+  },
+  {
+    "id": 20,
+    "latex": "\\mathcal{L}_{\\mathrm{CE}}=-\\sum_{i=1}^{K}y_i\\log p_i",
+    "file": "assets/formulas/eq-20.svg"
+  },
+  {
+    "id": 21,
+    "latex": "-\\log(0.45)\\approx0.799,\\qquad -\\log(0.90)\\approx0.105",
+    "file": "assets/formulas/eq-21.svg"
+  },
+  {
+    "id": 22,
+    "latex": "D_{\\mathrm{KL}}(q\\Vert p)=\\sum_{i=1}^{K}q_i\\log\\frac{q_i}{p_i}",
+    "file": "assets/formulas/eq-22.svg"
+  },
+  {
+    "id": 23,
+    "latex": "D_{\\mathrm{KL}}(q\\Vert p)=H(q,p)-H(q)",
+    "file": "assets/formulas/eq-23.svg"
+  },
+  {
+    "id": 24,
+    "latex": "\\mathrm{RPS}(p,q)=\\frac{1}{K-1}\\sum_{k=1}^{K-1}\\left(\\sum_{i=1}^{k}p_i-\\sum_{i=1}^{k}q_i\\right)^2",
+    "file": "assets/formulas/eq-24.svg"
+  },
+  {
+    "id": 25,
+    "latex": "\\mathcal{L}_{\\mathrm{JEV}}=D_{\\mathrm{KL}}(q\\Vert p)+\\frac{1}{2}\\mathbf{1}_{\\mathrm{score}}\\,\\mathrm{RPS}(p,q)",
+    "file": "assets/formulas/eq-25.svg"
+  },
+  {
+    "id": 26,
+    "latex": "z'=c\\tanh\\left(\\frac{z}{c}\\right)",
+    "file": "assets/formulas/eq-26.svg"
+  },
+  {
+    "id": 27,
+    "latex": "p_i(T)=\\frac{e^{z_i/T}}{\\sum_j e^{z_j/T}}",
+    "file": "assets/formulas/eq-27.svg"
+  },
+  {
+    "id": 28,
+    "latex": "\\mathrm{ECE}=\\sum_{m=1}^{M}\\frac{|B_m|}{N}\\left|\\mathrm{acc}(B_m)-\\mathrm{conf}(B_m)\\right|",
+    "file": "assets/formulas/eq-28.svg"
+  },
+  {
+    "id": 29,
+    "latex": "y=\\sum_{i\\in S(x)}g_i(x)E_i(x)",
+    "file": "assets/formulas/eq-29.svg"
+  },
+  {
+    "id": 30,
+    "latex": "p_{\\mathrm{final}}=(1-\\lambda)p_{\\mathrm{fast}}+\\lambda p_{\\mathrm{slow}}",
+    "file": "assets/formulas/eq-30.svg"
+  },
+  {
+    "id": 31,
+    "latex": "H(p)=-\\sum_{i=1}^{K}p_i\\ln p_i",
+    "file": "assets/formulas/eq-31.svg"
+  },
+  {
+    "id": 32,
+    "latex": "128\\times24+24=3096",
+    "file": "assets/formulas/eq-32.svg"
+  },
+  {
+    "id": 33,
+    "latex": "\\mathrm{Weight\\ Size}=\\mathrm{Parameters}\\times\\frac{\\mathrm{Bits}}{8}",
+    "file": "assets/formulas/eq-33.svg"
+  }
+]

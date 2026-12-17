@@ -1,0 +1,31 @@
+﻿行业,决策节点,决策类型,研究优先级
+Agent,意图路由,Choice,P0
+Agent,工具选择,Choice,P0
+Agent,技能选择,Choice,P0
+Agent,执行结果验证,Noul,P0
+Agent,失败日志分类,Choice,P0
+外呼,客户意向判断,Score,P0
+外呼,拒绝联系识别,Noul,P0
+外呼,跟进动作建议,Choice,P0
+客服,工单分类,Choice,P0
+客服,通话质量评价,Score,P0
+客服,违规承诺识别,Noul,P0
+RAG,知识库路由,Choice,P0
+RAG,检索必要性,Noul,P0
+RAG,证据充分性,Score,P0
+RAG,答案证据验证,Choice,P0
+GEO,关键词意图,Choice,P0
+GEO,内容相关性,Score,P0
+GEO,事实支持判断,Noul,P0
+GEO,内容优化策略,Choice,P0
+GEO,品牌质量检查,Score,P0
+电商,商品语义匹配,Score,P1
+电商,售后原因分类,Choice,P1
+电商,商品图片异常,Noul,P1
+营销,客户购买障碍,Choice,P1
+AI Coding,上下文相关性,Score,P0
+AI Coding,工具风险初判,Choice,P1
+AI Coding,测试失败归因,Choice,P0
+工业,运维工单分类,Choice,P1
+工业,告警等级判断,Score,P1
+具身智能,高层候选动作评价,Choice,P2

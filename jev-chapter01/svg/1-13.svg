@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="712" viewBox="0 0 1040 712" role="img" aria-label="快速决策与深度思考的协同架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>快速决策与深度思考的协同架构</title>
+<defs><marker id="m113O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m113N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m113G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="712" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–13</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">快速决策与深度思考的协同架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">双系统架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="948.0" height="68.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="143.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">用户请求 / 业务事件</text>
+<rect x="46.0" y="206.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="236.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">System 1 · 快速决策</text>
+<text x="520.0" y="262.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">候选判断、复杂度识别、风险初判</text>
+<path d="M520.0 172.0 V189.0 H520.0 V203.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m113O)"/>
+<rect x="46.0" y="320.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="350.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">业务策略分流</text>
+<text x="520.0" y="376.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">结合风险等级、置信度阈值与任务类型</text>
+<path d="M520.0 286.0 V303.0 H520.0 V317.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m113O)"/>
+<rect x="46.0" y="434.0" width="301.3" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="196.7" y="464.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">直接执行</text>
+<text x="196.7" y="490.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">简单且可靠 · Tool / Skill</text>
+<rect x="369.3" y="434.0" width="301.3" height="80.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="464.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">System 2 深度思考</text>
+<text x="520.0" y="490.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">复杂或不确定 · LLM 推理规划</text>
+<rect x="692.7" y="434.0" width="301.3" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="843.3" y="464.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">拦截审核</text>
+<text x="843.3" y="490.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">高风险或无权限 · 规则 / 人工</text>
+<path d="M520.0 400.0 V417.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 417.0 L843.3 417.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 417.0 L196.7 431.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m113O)"/>
+<path d="M520.0 417.0 L520.0 431.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m113N)"/>
+<path d="M843.3 417.0 L843.3 431.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m113N)"/>
+<rect x="46.0" y="548.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="578.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">统一执行与治理层</text>
+<text x="520.0" y="604.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">验证 · 权限 · 状态 · 日志 · 反馈</text>
+<path d="M196.7 514.0 V531.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 514.0 V531.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M843.3 514.0 V531.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 531.0 L843.3 531.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 531.0 L520.0 545.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m113N)"/>
+<path d="M40 652 L1000 652" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="688" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">由 System 1 承接高频常规判断，结合业务策略将复杂任务升级至 System 2、高风险任务拦截审核。</text>
+<text x="1000" y="688" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

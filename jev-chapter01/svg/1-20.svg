@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="998" viewBox="0 0 1040 998" role="img" aria-label="智能销售 Agent 的混合决策架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>智能销售 Agent 的混合决策架构</title>
+<defs><marker id="m120O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m120N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m120G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="998" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–20</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">智能销售 Agent 的混合决策架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">混合系统架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="948.0" height="68.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="143.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">客户语音 / 在线会话</text>
+<rect x="46.0" y="198.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="228.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">ASR（自动语音识别）与上下文构建</text>
+<text x="520.0" y="254.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">当前表达 · CRM 客户数据 · 历史沟通记录</text>
+<path d="M520.0 172.0 V185.0 H520.0 V195.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<rect x="46.0" y="304.0" width="948.0" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="334.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">确定性规则层</text>
+<text x="520.0" y="360.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">联系授权、黑名单、退订状态、优惠权限</text>
+<path d="M520.0 278.0 V291.0 H520.0 V301.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<rect x="46.0" y="410.0" width="463.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="277.5" y="440.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">传统机器学习</text>
+<text x="277.5" y="466.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">客户成交概率预测 · 历史客户价值评估</text>
+<rect x="531.0" y="410.0" width="463.0" height="80.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="762.5" y="440.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">JEV 决策模型</text>
+<text x="762.5" y="466.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">客户实时意图判断 · 候选业务动作选择</text>
+<path d="M520.0 384.0 V397.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M277.5 397.0 L762.5 397.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M277.5 397.0 L277.5 407.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<path d="M762.5 397.0 L762.5 407.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m120O)"/>
+<rect x="46.0" y="516.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="546.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">策略融合与风险校验</text>
+<text x="520.0" y="572.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">综合模型置信度、规则边界与风险等级</text>
+<path d="M277.5 490.0 V503.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M762.5 490.0 V503.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M277.5 503.0 L762.5 503.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 503.0 L520.0 513.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<rect x="46.0" y="622.0" width="301.3" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="196.7" y="652.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">模板回复</text>
+<text x="196.7" y="678.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">简单高频问题</text>
+<rect x="369.3" y="622.0" width="301.3" height="80.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="652.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM 回复</text>
+<text x="520.0" y="678.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">复杂沟通生成</text>
+<rect x="692.7" y="622.0" width="301.3" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="843.3" y="652.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">人工接管</text>
+<text x="843.3" y="678.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">高风险与特殊情况</text>
+<path d="M520.0 596.0 V609.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 609.0 L843.3 609.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 609.0 L196.7 619.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<path d="M520.0 609.0 L520.0 619.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<path d="M843.3 609.0 L843.3 619.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<rect x="46.0" y="728.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="758.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Harness 统一执行层</text>
+<text x="520.0" y="784.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">CRM 更新 · 跟进任务 · 工具调用 · 权限与日志</text>
+<path d="M196.7 702.0 V715.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 702.0 V715.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M843.3 702.0 V715.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 715.0 L843.3 715.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 715.0 L520.0 725.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m120N)"/>
+<rect x="46.0" y="834.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="864.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">业务结果与数据闭环</text>
+<text x="520.0" y="890.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">真实 QA · Bad Case（失败案例）· 转化结果 · 模型评测</text>
+<path d="M520.0 808.0 V821.0 H520.0 V831.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m120O)"/>
+<path d="M40 938 L1000 938" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="974" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">不是用 JEV 替代一切，而是让规则、传统 ML、JEV、LLM 与 Harness 各司其职形成数据闭环。</text>
+<text x="1000" y="974" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

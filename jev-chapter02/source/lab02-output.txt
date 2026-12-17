@@ -1,0 +1,4 @@
+Accuracy: 1.0000
+KL divergence: 0.000003
+Permutation error: 0.000000
+Trainable parameters: 8

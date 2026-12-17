@@ -1,0 +1,23 @@
+{
+  "series_name": "AI 决策模型深度研究",
+  "series_code": "JEV / GEV",
+  "brand_footer": "风柳骑士  /  AI 决策模型深度研究",
+  "mode": "handbook",
+  "file_pattern": "jev-chapter0N",
+  "features": {
+    "two_level_toc": true,
+    "chapter_bar": true,
+    "dark_code_copy": true,
+    "mathml": true,
+    "quiz": true,
+    "lab": true
+  },
+  "chapters": [
+    { "num": "01", "label": "认知" },
+    { "num": "02", "label": "原理" },
+    { "num": "03", "label": "性能" },
+    { "num": "04", "label": "业务" },
+    { "num": "05", "label": "生态" },
+    { "num": "06", "label": "工程" }
+  ]
+}

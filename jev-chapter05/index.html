@@ -1,0 +1,991 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JEV · 第五章 开源生态与项目拆解</title><link rel="stylesheet" href="source/style.css"></head><body><div id="progress"></div><header><button id="menu">☰ 目录</button><b>DECISION MODEL RESEARCH</b><span>05 / 06</span><button id="theme">切换主题</button></header><div class="layout"><nav id="nav"><small>CHAPTER 05 · 章节目录</small><a href="#s0">5.0 本章导读</a><a href="#s1">5.1 全球决策模型开源生态地图</a><a href="#s2">5.2 TypeSafe Jev：统一决策协议</a><a href="#s3">5.3 AutoTrust JEV / GEV：模型与源码</a><a href="#s4">5.4 Perplexity Decider：证据级决策</a><a href="#s5">5.5 AWS Strands 与 Cloudflare Clef</a><a href="#s6">5.6 轻量本地决策模型：Mac 实验</a><a href="#s7">5.7 真实开源应用项目拆解</a><a href="#s8">5.8 Decision API 与推理框架</a><a href="#s9">5.9 DeepSeek Harness 扩展机制</a><a href="#s10">5.10 许可证与二次开发选型</a><a href="#s11">5.11 第六章工程方案准备</a><a href="#s12">5.12 研究债务与实施计划</a><a href="#s13">5.13 本章工程全景</a><a href="#s14">5.14 十二条核心结论</a><a href="#s15">A 项目资产库</a><a href="#s16">B 工程目录与开发规范</a><a href="#s17">C 核心术语</a><a href="#s18">D 学习自测</a><a href="#s19">E 参考资料与第六章预告</a></nav><main><div class="hero"><p>AI 决策模型深度研究 / 05</p><h1>开源生态与真实项目深度拆解</h1><p>从模型、协议、推理框架到 DeepSeek Harness 工程实践</p><div class="stats">26 张图示 · 5 个交互实验 · 17 道自测 · 23 项资源</div></div><section id="s0"><h2>5.0 本章导读</h2><p>第一章建立认知，第二章理解底层架构，第三章建立评测选型方法，第四章分析行业应用。第五章研究现有开源工程，第六章将开发自己的 Decision Harness（决策智能体运行框架）。</p>
+<p>本章重点不是罗列链接，而是核查权重、源码、运行机制、协议、许可证与二次开发价值。</p>
+<figure><a href="assets/fig01.svg" target="_blank"><img loading="lazy" src="assets/fig01.svg" alt="第五章研究全链路"></a><figcaption>图 5-1 · 第五章研究全链路（矢量重建，点击放大）</figcaption></figure>
+
+<table>
+<thead>
+<tr>
+  <th>等级</th>
+  <th>验收状态</th>
+  <th>标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>R0</td>
+  <td>项目发现</td>
+  <td>公开地址</td>
+</tr>
+<tr>
+  <td>R1</td>
+  <td>文档核查</td>
+  <td>官方功能与接口</td>
+</tr>
+<tr>
+  <td>R2</td>
+  <td>源码核查</td>
+  <td>关键源码与调用链</td>
+</tr>
+<tr>
+  <td>R3</td>
+  <td>环境运行</td>
+  <td>实际安装和运行</td>
+</tr>
+<tr>
+  <td>R4</td>
+  <td>业务集成</td>
+  <td>真实业务测试</td>
+</tr>
+<tr>
+  <td>R5</td>
+  <td>生产验证</td>
+  <td>稳定性、安全及长期维护</td>
+</tr>
+</tbody>
+</table>
+</section><section id="s1"><h2>5.1 全球决策模型开源生态地图</h2><h3>5.1.1 生态分层</h3>
+<p>决策模型开始形成模型、推理、接口、评测、应用的分层体系。Hugging Face 的 Decision Models 文档是统一调用研究入口。接口仍可能变化，不能假设所有模型兼容所有框架。</p>
+<figure><a href="assets/fig02.svg" target="_blank"><img loading="lazy" src="assets/fig02.svg" alt="全球决策模型工程生态地图"></a><figcaption>图 5-2 · 全球决策模型工程生态地图（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.1.2 核心资产</h3>
+<table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>研究资产</th>
+  <th>优先级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TypeSafe Jev</td>
+  <td>商业协议与 API</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>AutoTrust JEV-9B</td>
+  <td>决策头与 LoRA</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>GEV-26B</td>
+  <td>MoE、多模态</td>
+  <td>P1</td>
+</tr>
+<tr>
+  <td>Perplexity Decider</td>
+  <td>多问题与证据定位</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>Cloudflare Clef</td>
+  <td>托管服务</td>
+  <td>P1</td>
+</tr>
+<tr>
+  <td>Strands Decider</td>
+  <td>轻量服务及训练</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>Julia 1</td>
+  <td>亿级模型</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>Transformers</td>
+  <td>统一推理</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>LangChain4j</td>
+  <td>决策抽象</td>
+  <td>P1</td>
+</tr>
+<tr>
+  <td>JevBench</td>
+  <td>基准评测</td>
+  <td>P0</td>
+</tr>
+<tr>
+  <td>DSH</td>
+  <td>插件化框架</td>
+  <td>P0</td>
+</tr>
+</tbody>
+</table>
+<h3>5.1.3 开放权重不等于完全开源</h3>
+<p>API 可用、开放权重、推理代码、训练代码、训练数据、可复现训练和商业许可必须分别核查。</p>
+</section><section id="s2"><h2>5.2 TypeSafe Jev：统一决策协议</h2><h3>5.2.1 Chat API 与 Decision API</h3>
+<p>Chat API 生成文本或 JSON，Decision API 则明确 State（状态）、Questions（问题）及候选空间。两者都需要校验。</p>
+<figure><a href="assets/fig03.svg" target="_blank"><img loading="lazy" src="assets/fig03.svg" alt="Chat API 与 Decision API"></a><figcaption>图 5-3 · Chat API 与 Decision API（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.2.2 四类决策原语</h3>
+<table>
+<thead>
+<tr>
+  <th>原语</th>
+  <th>含义</th>
+  <th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Choice</td>
+  <td>候选项选择</td>
+  <td>Skill 选择</td>
+</tr>
+<tr>
+  <td>Score</td>
+  <td>有序等级评分</td>
+  <td>文章质量</td>
+</tr>
+<tr>
+  <td>Noul</td>
+  <td>二元判断</td>
+  <td>是否检索</td>
+</tr>
+<tr>
+  <td>Locate</td>
+  <td>证据定位</td>
+  <td>退款原文</td>
+</tr>
+</tbody>
+</table>
+<p>内部协议示例（不是厂商官方请求格式）：</p>
+<pre><code class="language-json">{&quot;request_id&quot;:&quot;decision-001&quot;,&quot;state&quot;:{&quot;text&quot;:&quot;课程价格有点贵，下周再联系我吧。&quot;},&quot;questions&quot;:[{&quot;id&quot;:&quot;next_action&quot;,&quot;type&quot;:&quot;choice&quot;,&quot;instruction&quot;:&quot;选择后续处理方式&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;followup&quot;,&quot;label&quot;:&quot;安排后续联系&quot;},{&quot;id&quot;:&quot;review&quot;,&quot;label&quot;:&quot;人工复核&quot;}]}]}
+</code></pre>
+<h3>5.2.3 概率语义</h3>
+<p>不能只返回 confidence。应记录概率分布、score_semantics、calibration_status、model_id、decision_status 与 execution_authorized。概率未校准不能当作真实正确率，模型不能自行授权。</p>
+<h3>5.2.4 接口趋同与适配器</h3>
+<table>
+<thead>
+<tr>
+  <th>服务</th>
+  <th>接口或调用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TypeSafe</td>
+  <td>POST /v1/systemone</td>
+</tr>
+<tr>
+  <td>Strands</td>
+  <td>POST /v1/systemone</td>
+</tr>
+<tr>
+  <td>Perplexity</td>
+  <td>POST /v1/decisions</td>
+</tr>
+<tr>
+  <td>Cloudflare</td>
+  <td>Workers AI REST API</td>
+</tr>
+<tr>
+  <td>Julia</td>
+  <td>engine.predict()</td>
+</tr>
+<tr>
+  <td>Transformers</td>
+  <td>pipeline(&quot;decision&quot;)</td>
+</tr>
+</tbody>
+</table>
+<figure><a href="assets/fig04.svg" target="_blank"><img loading="lazy" src="assets/fig04.svg" alt="统一协议与模型适配器"></a><figcaption>图 5-4 · 统一协议与模型适配器（矢量重建，点击放大）</figcaption></figure>
+
+</section><section id="s3"><h2>5.3 AutoTrust JEV / GEV：模型与源码</h2><h3>5.3.1 研究仓库</h3>
+<p><a href="https://huggingface.co/autotrust/JEV-9B">AutoTrust JEV-9B</a> · <a href="https://huggingface.co/autotrust/GEV-26B-Decide">GEV-26B-Decide</a> · <a href="https://huggingface.co/docs/transformers/main/model_doc/jev">Transformers JEV</a>。GEV 是独立研发的开放权重模型，不是 TypeSafe Jev 官方开源版本。</p>
+<h3>5.3.2 源码阅读路径</h3>
+<figure><a href="assets/fig05.svg" target="_blank"><img loading="lazy" src="assets/fig05.svg" alt="JEV 源码阅读路径"></a><figcaption>图 5-5 · JEV 源码阅读路径（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.3.3 关键组件</h3>
+<table>
+<thead>
+<tr>
+  <th>组件</th>
+  <th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>JevConfig</td>
+  <td>模型与决策头配置</td>
+</tr>
+<tr>
+  <td>JevForDecision</td>
+  <td>前向计算</td>
+</tr>
+<tr>
+  <td>DecisionConfig</td>
+  <td>决策任务协议</td>
+</tr>
+<tr>
+  <td>AutoModelForDecision</td>
+  <td>自动加载</td>
+</tr>
+<tr>
+  <td>DecisionPipeline</td>
+  <td>推理流程</td>
+</tr>
+<tr>
+  <td>PEFT Adapter</td>
+  <td>低秩适配权重</td>
+</tr>
+</tbody>
+</table>
+<p>特定标记前的隐藏状态、线性投影与 Softcap（软截断）是值得对应第二章源码研究的机制。</p>
+<h3>5.3.4 GEV 双路径</h3>
+<figure><a href="assets/fig06.svg" target="_blank"><img loading="lazy" src="assets/fig06.svg" alt="GEV 双路径推理"></a><figcaption>图 5-6 · GEV 双路径推理（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.3.5 调用入口</h3>
+<pre><code class="language-python">from transformers import pipeline
+decide = pipeline(&quot;decision&quot;, model=&quot;autotrust/GEV-26B-Decide&quot;)
+</code></pre>
+<p>固定框架版本及模型 revision，检查适配器加载，保存原始结果，建立回归测试，分别验证视觉、思考及概率融合。当前未实测。</p>
+</section><section id="s4"><h2>5.4 Perplexity Decider：证据级决策</h2><h3>5.4.1 模型资产</h3>
+<p><a href="https://huggingface.co/perplexity-ai/pplx-decider-v1.3">完整版本</a> · <a href="https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3">Flash 版本</a>。原章记录完整版本为 27B、Apache 2.0、约 49 GiB BF16 权重、Python 3.12+ 与 CUDA；下载授权及具体版本仍需运行前复核。</p>
+<h3>5.4.2 Locate 的价值</h3>
+<figure><a href="assets/fig07.svg" target="_blank"><img loading="lazy" src="assets/fig07.svg" alt="从单纯判断到证据级决策"></a><figcaption>图 5-7 · 从单纯判断到证据级决策（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.4.3 字符区间实验</h3>
+<div id="locate" class="experiment"></div>
+
+<p>Python 按 Unicode 码点索引，JavaScript 使用 UTF-16 代码单元。真实协议需要声明 offset_unit 并验证原文。</p>
+<h3>5.4.4 产品能力递进</h3>
+<p>Label（标签）→ Probability（概率）→ Evidence（证据）→ Policy（业务策略）。前三层属于模型服务，最后一层属于业务治理。</p>
+</section><section id="s5"><h2>5.5 AWS Strands 与 Cloudflare Clef</h2><h3>5.5.1 Strands Decider</h3>
+<p><a href="https://github.com/strands-labs/strands-decider">官方仓库</a>。研究重点：模型、训练、概率校准、CPU/MPS/CUDA/MLX、本地 HTTP 服务和 Agent 集成。</p>
+<h3>5.5.2 源码目录</h3>
+<pre><code class="language-text">src/strands_decider/
+  schema.py
+  confidence.py
+  prompting.py
+  modeling.py
+  infer.py
+  mps_kernels.py
+  cpu_kernels.py
+  mlx_engine.py
+  server.py
+  cli.py
+  hf_export.py
+</code></pre>
+<figure><a href="assets/fig08.svg" target="_blank"><img loading="lazy" src="assets/fig08.svg" alt="Strands 模型推理工程分层"></a><figcaption>图 5-8 · Strands 模型推理工程分层（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.5.3 决策读出结构</h3>
+<p>Slot Head（槽位头）映射固定槽位；Pointer Head（指针头）根据候选表示计算匹配；Similarity Head（相似度头）比较表示。简化公式：</p>
+<div class="formula"><math display="block"><msub><mi>z</mi><mi>i</mi></msub><mo>=</mo><msup><mi>q</mi><mi>T</mi></msup><mi>W</mi><msub><mi>k</mi><mi>i</mi></msub></math><math display="block"><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><mfrac><msup><mi>e</mi><msub><mi>z</mi><mi>i</mi></msub></msup><mrow><msub><mo>∑</mo><mi>j</mi></msub><msup><mi>e</mi><msub><mi>z</mi><mi>j</mi></msub></msup></mrow></mfrac></math></div>
+这只是通用示意，不是特定检查点的精确公式。
+<figure><a href="assets/fig09.svg" target="_blank"><img loading="lazy" src="assets/fig09.svg" alt="槽位式与指针式决策头"></a><figcaption>图 5-9 · 槽位式与指针式决策头（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.5.4 共享状态计算</h3>
+<figure><a href="assets/fig10.svg" target="_blank"><img loading="lazy" src="assets/fig10.svg" alt="共享 State 推理"></a><figcaption>图 5-10 · 共享 State 推理（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.5.5 Cloudflare Clef</h3>
+<table>
+<thead>
+<tr>
+  <th>模型</th>
+  <th>标称规模</th>
+  <th>输入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Clef</td>
+  <td>27B</td>
+  <td>文本、图像</td>
+</tr>
+<tr>
+  <td>Clef-flash</td>
+  <td>9B</td>
+  <td>文本、图像</td>
+</tr>
+<tr>
+  <td>Clef-omni</td>
+  <td>30B / 约3B激活</td>
+  <td>文本、图像、音频、视频</td>
+</tr>
+</tbody>
+</table>
+<figure><a href="assets/fig11.svg" target="_blank"><img loading="lazy" src="assets/fig11.svg" alt="Cloudflare 决策服务集成"></a><figcaption>图 5-11 · Cloudflare 决策服务集成（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.5.6 两种路线</h3>
+<p>Strands 优先研究本地服务、训练代码及运行控制；Clef 优先研究托管推理与云端集成。云端需要审查数据处理条件。</p>
+</section><section id="s6"><h2>5.6 轻量本地决策模型：Mac 实验</h2><h3>5.6.1 候选清单</h3>
+<table>
+<thead>
+<tr>
+  <th>模型</th>
+  <th>规模</th>
+  <th>运行入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Julia 1</td>
+  <td>144.3M</td>
+  <td>Python / ONNX</td>
+</tr>
+<tr>
+  <td>Qwen3.5-0.8B-decision</td>
+  <td>0.8B</td>
+  <td>MLX 社区</td>
+</tr>
+<tr>
+  <td>Strands Qwen3.5</td>
+  <td>2B</td>
+  <td>CPU / MPS / MLX</td>
+</tr>
+<tr>
+  <td>Strands Gemma 4</td>
+  <td>E2B</td>
+  <td>原生 Python</td>
+</tr>
+<tr>
+  <td>JEV-9B</td>
+  <td>9B</td>
+  <td>Transformers</td>
+</tr>
+<tr>
+  <td>GEV-26B</td>
+  <td>26B</td>
+  <td>远程 GPU</td>
+</tr>
+</tbody>
+</table>
+<h3>5.6.2 Lab 5-01：Julia 1</h3>
+<p>原章记录检查点 550.5 MiB、Python 3.11+、Apache 2.0。实际存储大小不等于理论量化权重。以下为未运行的原章实验入口；安装前检查代码、依赖与 revision。</p>
+<pre><code class="language-bash">mkdir julia-decision-lab &amp;&amp; cd julia-decision-lab
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install huggingface_hub
+python -c &quot;from huggingface_hub import snapshot_download; snapshot_download('SupersonicLabs/Julia-1', local_dir='Julia-1')&quot;
+python -m pip install -e ./Julia-1
+</code></pre>
+<pre><code class="language-python">from julia import load_model
+engine = load_model('Julia-1', device='cpu', strict_encoding=True, max_length=8192, head_length=512)
+print(engine.predict(state='课程价格有点贵，下周再联系我吧。', questions={'followup_requested':{'type':'noul','instructions':'客户是否要求后续联系？'}}))
+</code></pre>
+<h3>5.6.3 Lab 5-02：Strands 本地服务</h3>
+<figure><a href="assets/fig12.svg" target="_blank"><img loading="lazy" src="assets/fig12.svg" alt="Mac 本地决策服务"></a><figcaption>图 5-12 · Mac 本地决策服务（矢量重建，点击放大）</figcaption></figure>
+
+<pre><code class="language-bash">git clone https://github.com/strands-labs/strands-decider.git
+cd strands-decider
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+strands-decider serve StrandsAgents/strands-decider-2B-qwen3.5-v1-2610 --device cpu --port 8099
+</code></pre>
+<pre><code class="language-bash">curl http://127.0.0.1:8099/health
+curl http://127.0.0.1:8099/ping
+curl -X POST http://127.0.0.1:8099/v1/systemone -H 'Content-Type: application/json' -d '{&quot;state&quot;:&quot;客户希望下周再次联系。&quot;,&quot;questions&quot;:{&quot;followup_requested&quot;:{&quot;type&quot;:&quot;noul&quot;,&quot;instructions&quot;:&quot;客户是否要求后续联系？&quot;}}}'
+</code></pre>
+<p>MLX 路径可以研究 <code>pip install -e &quot;.[mlx]&quot;</code> 与 <code>--device mlx</code>；先核实当前版本 CLI。</p>
+<h3>5.6.4 独立进程的理由</h3>
+<p>Python 与 Node.js 独立，方便重启模型、隔离故障、切换推理框架，但有 HTTP 开销。</p>
+<h3>5.6.5 官方 Mac 数据（原章记录）</h3>
+<figure><a href="assets/fig13.svg" target="_blank"><img loading="lazy" src="assets/fig13.svg" alt="Strands Mac 内存报告"></a><figcaption>图 5-13 · Strands Mac 内存报告（矢量重建，点击放大）</figcaption></figure>
+
+<p>M4 Pro 48GB、BF16、v19 检查点。测量口径不同，不能外推 MacBook Air。</p>
+<h3>5.6.6 资源预算</h3>
+<div id="memory" class="experiment"></div>
+
+</section><section id="s7"><h2>5.7 真实开源应用项目拆解</h2><h3>5.7.1 Jev RAG</h3>
+<p><a href="https://github.com/aifabrice/jev-rag">源码</a>。SQLite FTS5 全文检索与 BM25 召回，Jev 评价证据，LLM 生成。原章记录 NFCorpus 3,633 篇文档、323 查询；固定阈值 Passage Gate 未提高 nDCG@10。需消融实验，托管模型可能接收文档内容。</p>
+<figure><a href="assets/fig14.svg" target="_blank"><img loading="lazy" src="assets/fig14.svg" alt="Jev RAG 与传统向量 RAG"></a><figcaption>图 5-14 · Jev RAG 与传统向量 RAG（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.7.2 n8n Jev Classification</h3>
+<p><a href="https://github.com/khmuhtadin/n8n-nodes-jev-classification">源码</a>。低代码分类、评分、二元判断及人工复核。</p>
+<figure><a href="assets/fig15.svg" target="_blank"><img loading="lazy" src="assets/fig15.svg" alt="低代码决策工作流"></a><figcaption>图 5-15 · 低代码决策工作流（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.7.3 Strands Agent 工具拦截</h3>
+<p><a href="https://github.com/strands-labs/strands-decider/tree/main/examples/strands">示例</a>。工具调用前检查城市信息是否明确；不明确则要求补充。Agent 示例可能需要 Bedrock 凭据。</p>
+<figure><a href="assets/fig16.svg" target="_blank"><img loading="lazy" src="assets/fig16.svg" alt="工具执行前决策拦截"></a><figcaption>图 5-16 · 工具执行前决策拦截（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.7.4 AnyJev</h3>
+<p><a href="https://github.com/nokia-applied-research/AnyJev">源码</a>。原章研究免训练转换及 Tacit 自蒸馏模型，适合成为优化 LLM 对照组。</p>
+<figure><a href="assets/fig17.svg" target="_blank"><img loading="lazy" src="assets/fig17.svg" alt="AnyJev 公平对照实验"></a><figcaption>图 5-17 · AnyJev 公平对照实验（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.7.5 JevBench</h3>
+<p><a href="https://github.com/Leanmcp/jevbench">源码</a>。公共评测加中文垂直任务；核查任务覆盖和计分口径。</p>
+<h3>5.7.6 优先级</h3>
+<p>Strands 示例、AnyJev、Jev RAG、JevBench 为 P0；n8n 节点为 P1。均不能据本文认定已达到 R3。</p>
+</section><section id="s8"><h2>5.8 Decision API 与推理框架</h2><h3>5.8.1 推理技术路线</h3>
+<table>
+<thead>
+<tr>
+  <th>框架</th>
+  <th>用途</th>
+  <th>限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Transformers</td>
+  <td>模型研究</td>
+  <td>实验接口</td>
+</tr>
+<tr>
+  <td>PyTorch</td>
+  <td>原生计算</td>
+  <td>自行服务化</td>
+</tr>
+<tr>
+  <td>vLLM</td>
+  <td>GPU 并发</td>
+  <td>决策头适配</td>
+</tr>
+<tr>
+  <td>ONNX Runtime</td>
+  <td>跨平台 CPU</td>
+  <td>完整计算图导出</td>
+</tr>
+<tr>
+  <td>MLX</td>
+  <td>苹果芯片</td>
+  <td>决策读出适配</td>
+</tr>
+</tbody>
+</table>
+<figure><a href="assets/fig18.svg" target="_blank"><img loading="lazy" src="assets/fig18.svg" alt="推理框架与业务服务"></a><figcaption>图 5-18 · 推理框架与业务服务（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.8.2 适配器职责</h3>
+<p>请求转换、能力检查、上下文及候选限制、业务 ID 映射、概率校验、错误处理、版本与延迟元数据。缺失能力返回 unsupported_capability，不伪造证据。</p>
+<h3>5.8.3 注册表</h3>
+<pre><code class="language-yaml">providers:
+  - id: local-strands
+    endpoint: http://127.0.0.1:8099/v1/systemone
+    capabilities: {choice: true, score: true, noul: true, locate: false}
+    status: pending_runtime_test
+  - id: perplexity-decider
+    endpoint: https://api.perplexity.ai/v1/decisions
+    capabilities: {choice: true, score: true, noul: true, locate: true}
+    status: pending_api_test
+</code></pre>
+<h3>5.8.4 能力路由</h3>
+<div id="capability" class="experiment"></div>
+
+<h3>5.8.5 异常治理</h3>
+<figure><a href="assets/fig19.svg" target="_blank"><img loading="lazy" src="assets/fig19.svg" alt="决策服务异常处理"></a><figcaption>图 5-19 · 决策服务异常处理（矢量重建，点击放大）</figcaption></figure>
+
+</section><section id="s9"><h2>5.9 DeepSeek Harness 扩展机制</h2><h3>5.9.1 配置与运行层级</h3>
+<figure><a href="assets/fig20.svg" target="_blank"><img loading="lazy" src="assets/fig20.svg" alt="DSH 配置、插件与运行层级"></a><figcaption>图 5-20 · DSH 配置、插件与运行层级（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.9.2 Cordis 服务</h3>
+<p>Context（上下文）、Service（服务）、Inject（依赖注入）、Event（事件）。ctx.decision 为拟开发服务，不是官方已有服务。</p>
+<figure><a href="assets/fig21.svg" target="_blank"><img loading="lazy" src="assets/fig21.svg" alt="Decision Plugin 与 Cordis"></a><figcaption>图 5-21 · Decision Plugin 与 Cordis（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.9.3 三种集成深度</h3>
+<p>Tool：由 Agent 主动调用；Service：业务插件共享；Middleware：在生命周期中自动判断。先 Tool，再 Service，再 Hook。</p>
+<h3>5.9.4 Tool 原型（未编译）</h3>
+<pre><code class="language-typescript">import type { Context } from '@deepseek-ai/cordis'
+import { defineTool } from '@deepseek-ai/dsh-tools'
+export const name = 'decision-tool'
+export const inject = ['tools']
+export function apply(ctx: Context) {
+  ctx.tools.register(defineTool({
+    name: 'decide', description: 'Evaluate a semantic question',
+    parameters: {state: {type:'string',required:true}, question:{type:'string',required:true}},
+    output: {schema:{type:'string'}, render:(_args,value)=&gt;[{type:'text',text:value}]},
+    async execute(args) {
+      const response = await fetch('http://127.0.0.1:8099/v1/systemone',{
+        method:'POST',headers:{'Content-Type':'application/json'},
+        signal:AbortSignal.timeout(3000),
+        body:JSON.stringify({state:args.state,questions:{result:{type:'noul',instructions:args.question}}})
+      })
+      if (!response.ok) throw new Error(`Decision service error: ${response.status}`)
+      return JSON.stringify(await response.json())
+    }
+  }))
+}
+</code></pre>
+<h3>5.9.5 Service 原型（未编译）</h3>
+<pre><code class="language-typescript">import { Service, type Context } from '@deepseek-ai/cordis'
+export default class DecisionService extends Service {
+  constructor(ctx: Context) { super(ctx,'decision') }
+  async decide(request: unknown): Promise&lt;unknown&gt; {
+    const response = await fetch('http://127.0.0.1:8099/v1/systemone',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(3000),body:JSON.stringify(request)})
+    if (!response.ok) throw new Error(`Decision request failed: ${response.status}`)
+    return response.json()
+  }
+}
+declare module '@deepseek-ai/cordis' { interface Context { decision: DecisionService } }
+</code></pre>
+<h3>5.9.6 生命周期扩展点</h3>
+<table>
+<thead>
+<tr>
+  <th>扩展点</th>
+  <th>研究用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>agent/pre-step</td>
+  <td>步骤前</td>
+</tr>
+<tr>
+  <td>agent/request</td>
+  <td>模型请求</td>
+</tr>
+<tr>
+  <td>agent/request-error</td>
+  <td>异常</td>
+</tr>
+<tr>
+  <td>tools/pre-execute</td>
+  <td>执行前拦截</td>
+</tr>
+<tr>
+  <td>tools/execute</td>
+  <td>执行包装</td>
+</tr>
+<tr>
+  <td>tools/post-execute</td>
+  <td>结果处理</td>
+</tr>
+<tr>
+  <td>tools/result</td>
+  <td>结果观察</td>
+</tr>
+<tr>
+  <td>session/event</td>
+  <td>会话事件</td>
+</tr>
+<tr>
+  <td>ctx.tools.guard()</td>
+  <td>强制约束</td>
+</tr>
+</tbody>
+</table>
+<p>事件可订阅不等于可修改参数，需核实当前版本类型。</p>
+<h3>5.9.7 Hook 与 Guard</h3>
+<figure><a href="assets/fig22.svg" target="_blank"><img loading="lazy" src="assets/fig22.svg" alt="Hook 与确定性 Guard"></a><figcaption>图 5-22 · Hook 与确定性 Guard（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.9.8 Bundle 与 Profile</h3>
+<pre><code class="language-json">{&quot;name&quot;:&quot;dsh-decision-bundle&quot;,&quot;version&quot;:&quot;0.1.0&quot;,&quot;private&quot;:true,&quot;dsh&quot;:{&quot;bundle&quot;:{&quot;patch&quot;:&quot;./cordis.patch.yml&quot;}}}
+</code></pre>
+<p>这是清单草案，需补齐构建、依赖与入口。<code>dsh plugin --profile web add &lt;package&gt;</code> 是待核对安装入口；建议独立测试 Profile。</p>
+<h3>5.9.9 源码阅读地图</h3>
+<p><a href="https://github.com/deepseek-ai/deepseek-harness">DSH 仓库</a> · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.md">架构</a> · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/framework/service.md">Service</a> · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/tool.md">Tool</a> · <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cookbook/extension-cookbook.md">Cookbook</a>。</p>
+</section><section id="s10"><h2>5.10 许可证与二次开发选型</h2><h3>5.10.1 开放程度</h3>
+<table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>权重</th>
+  <th>代码</th>
+  <th>许可证（原章记录）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TypeSafe</td>
+  <td>未开放</td>
+  <td>API</td>
+  <td>商业条款</td>
+</tr>
+<tr>
+  <td>AutoTrust</td>
+  <td>开放权重或适配器</td>
+  <td>公开实现</td>
+  <td>按检查点核查</td>
+</tr>
+<tr>
+  <td>Perplexity</td>
+  <td>开放许可</td>
+  <td>原生运行时</td>
+  <td>Apache 2.0</td>
+</tr>
+<tr>
+  <td>Strands</td>
+  <td>开放</td>
+  <td>训练与服务</td>
+  <td>Apache 2.0，权重另查</td>
+</tr>
+<tr>
+  <td>Julia</td>
+  <td>开放</td>
+  <td>Python / ONNX</td>
+  <td>Apache 2.0</td>
+</tr>
+<tr>
+  <td>AnyJev</td>
+  <td>复用基础模型</td>
+  <td>转换与推理</td>
+  <td>Apache 2.0</td>
+</tr>
+<tr>
+  <td>DSH</td>
+  <td>不适用</td>
+  <td>源码</td>
+  <td>MIT</td>
+</tr>
+</tbody>
+</table>
+<h3>5.10.2 授权区别</h3>
+<p>MIT 通常保留版权及许可声明；Apache 2.0 含专利授权及声明义务。模型、数据、依赖和 API 条款需要分别审查。</p>
+<h3>5.10.3 Fork 与 Adapter</h3>
+<figure><a href="assets/fig23.svg" target="_blank"><img loading="lazy" src="assets/fig23.svg" alt="开源复用路线"></a><figcaption>图 5-23 · 开源复用路线（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.10.4 项目研究选型</h3>
+<div id="ranking" class="experiment"></div>
+
+<p>优先 Julia 1、Strands Decider、DeepSeek Harness，再研究 AnyJev、Perplexity 和 GEV。</p>
+</section><section id="s11"><h2>5.11 第六章工程方案准备</h2><h3>5.11.1 目标架构</h3>
+<figure><a href="assets/fig24.svg" target="_blank"><img loading="lazy" src="assets/fig24.svg" alt="Decision Harness 目标工程架构"></a><figcaption>图 5-24 · Decision Harness 目标工程架构（矢量重建，点击放大）</figcaption></figure>
+
+<h3>5.11.2 自主开发边界</h3>
+<p>复用主干、模型权重、推理服务及 DSH；自主开发协议、适配器、注册中心、业务策略、插件和垂直业务；公共评测复用并扩展。</p>
+<h3>5.11.3 Lab 5-03：离线协议验证</h3>
+<p>候选项一致性、有限数值、概率范围与总和校验；权限、风险、校准及阈值治理。</p>
+<pre><code class="language-python">import math
+def validate_choice(options, probabilities):
+    if len(options)&lt;2 or len(set(options))!=len(options):
+        raise ValueError('invalid candidates')
+    if set(options)!=set(probabilities):
+        raise ValueError('candidate mismatch')
+    if any(isinstance(v,bool) or not isinstance(v,(float,int)) or not math.isfinite(v) or not 0&lt;=v&lt;=1 for v in probabilities.values()):
+        raise ValueError('invalid probability')
+    if not math.isclose(sum(probabilities.values()),1,abs_tol=1e-6):
+        raise ValueError('invalid sum')
+    return max(options,key=probabilities.get)
+</code></pre>
+<h3>5.11.4 单元测试</h3>
+<p>原章 11 项离线测试；本包重建并重新执行同类测试。见 <a href="labs/test_contract.py">实验源码</a> 和 <a href="labs/results.txt">本次日志</a>。不代表真实模型运行或 DSH 编译。</p>
+<h3>5.11.5 策略模拟</h3>
+<div id="policy" class="experiment"></div>
+
+</section><section id="s12"><h2>5.12 研究债务与实施计划</h2><h3>5.12.1 历史债务更新</h3>
+<table>
+<thead>
+<tr>
+  <th>编号</th>
+  <th>问题</th>
+  <th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D10</td>
+  <td>决策头计算</td>
+  <td>部分完成</td>
+</tr>
+<tr>
+  <td>D11</td>
+  <td>动态候选泛化</td>
+  <td>待实测</td>
+</tr>
+<tr>
+  <td>D12</td>
+  <td>优化 LLM 对照</td>
+  <td>AnyJev 入口明确</td>
+</tr>
+<tr>
+  <td>D13</td>
+  <td>共享状态</td>
+  <td>源码路径明确</td>
+</tr>
+<tr>
+  <td>D14</td>
+  <td>多问题干扰</td>
+  <td>待实测</td>
+</tr>
+<tr>
+  <td>D15</td>
+  <td>Head-only / LoRA</td>
+  <td>待训练</td>
+</tr>
+<tr>
+  <td>D16</td>
+  <td>蒸馏与校准</td>
+  <td>部分完成</td>
+</tr>
+<tr>
+  <td>D19</td>
+  <td>Mac 部署</td>
+  <td>待设备实测</td>
+</tr>
+<tr>
+  <td>D20</td>
+  <td>真实模型调用</td>
+  <td>待运行</td>
+</tr>
+<tr>
+  <td>D21</td>
+  <td>中文外呼</td>
+  <td>待实测</td>
+</tr>
+<tr>
+  <td>D23</td>
+  <td>GEO 质检</td>
+  <td>待业务验证</td>
+</tr>
+<tr>
+  <td>D25</td>
+  <td>合法接口</td>
+  <td>未全部关闭</td>
+</tr>
+<tr>
+  <td>D26</td>
+  <td>DSH 扩展点</td>
+  <td>文档层验证</td>
+</tr>
+<tr>
+  <td>D27</td>
+  <td>上下文成本</td>
+  <td>待系统实测</td>
+</tr>
+<tr>
+  <td>D28</td>
+  <td>统一协议</td>
+  <td>部分完成</td>
+</tr>
+<tr>
+  <td>D29</td>
+  <td>客户付费</td>
+  <td>待验证</td>
+</tr>
+<tr>
+  <td>D30</td>
+  <td>现金流</td>
+  <td>待验证</td>
+</tr>
+</tbody>
+</table>
+<h3>5.12.2 新增债务</h3>
+<table>
+<thead>
+<tr>
+  <th>编号</th>
+  <th>问题</th>
+  <th>验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D31</td>
+  <td>协议兼容</td>
+  <td>多适配器同请求</td>
+</tr>
+<tr>
+  <td>D32</td>
+  <td>Locate 区间</td>
+  <td>中文英文 Emoji</td>
+</tr>
+<tr>
+  <td>D33</td>
+  <td>版本依赖</td>
+  <td>可重复构建</td>
+</tr>
+<tr>
+  <td>D34</td>
+  <td>Bundle 安装</td>
+  <td>独立 Profile</td>
+</tr>
+<tr>
+  <td>D35</td>
+  <td>异常降级</td>
+  <td>超时与故障</td>
+</tr>
+<tr>
+  <td>D36</td>
+  <td>权限分离</td>
+  <td>不可绕过</td>
+</tr>
+<tr>
+  <td>D37</td>
+  <td>许可证及供应链</td>
+  <td>依赖清单</td>
+</tr>
+<tr>
+  <td>D38</td>
+  <td>运行追踪</td>
+  <td>版本、延迟、结果</td>
+</tr>
+</tbody>
+</table>
+<figure><a href="assets/fig25.svg" target="_blank"><img loading="lazy" src="assets/fig25.svg" alt="第六章实施路线"></a><figcaption>图 5-25 · 第六章实施路线（矢量重建，点击放大）</figcaption></figure>
+
+</section><section id="s13"><h2>5.13 本章工程全景</h2><figure><a href="assets/fig26.svg" target="_blank"><img loading="lazy" src="assets/fig26.svg" alt="开源生态到自主工程资产"></a><figcaption>图 5-26 · 开源生态到自主工程资产（矢量重建，点击放大）</figcaption></figure>
+
+</section><section id="s14"><h2>5.14 十二条核心结论</h2><ol>
+<li>生态形成多层体系。</li>
+<li>权重、代码、数据和商业许可不同。</li>
+<li>API 趋同但尚未完全统一。</li>
+<li>JEV 适合槽位头研究，GEV 适合混合专家及快慢路径。</li>
+<li>Locate 支持证据定位。</li>
+<li>Strands 值得本地服务研究。</li>
+<li>Julia 提供轻量模型入口。</li>
+<li>AnyJev 提供优化 LLM 对照。</li>
+<li>增加决策组件不必然提升效果。</li>
+<li>DSH 有工具、服务、事件和装配机制。</li>
+<li>模型不能取代权限。</li>
+<li>第六章重点为 Gateway 与 DSH 插件。</li>
+</ol>
+</section><section id="s15"><h2>A 项目资产库</h2><div id="registry" class="experiment"></div>
+
+</section><section id="s16"><h2>B 工程目录与开发规范</h2><pre><code class="language-text">decision-model-research/
+  docs/01–06
+  research/{research-debt.yaml,source-registry.yaml,ERRATA.md}
+  model-registry/{models.yaml,capabilities.yaml,hardware-matrix.yaml}
+  ecosystem/{project-registry.yaml,license-registry.yaml,source-audit/}
+  decision-gateway/{schemas,adapters,registry,router,policies,tests}/
+  harness/dsh-decision-bundle/{package.json,cordis.patch.yml,src,tests}
+  skills/{decision-model-evaluation,geo-content-review,sales-quality-review,rag-evidence-verification}/
+  datasets/  benchmarks/  industry/  business/
+  labs/chapter-05/  diagrams/chapter-05/  book/
+</code></pre>
+<h3>AGENTS.md 建议</h3>
+<p>区分模拟与实测；不把开放权重当完整开源；固定 revision；未验证指标 null；优先适配器而非改核心；所有结果校验；概率不可绕过权限；新增功能附测试；维护研究债务、来源和勘误；HTML 验证图表、公式及交互。</p>
+</section><section id="s17"><h2>C 核心术语</h2><table>
+<thead>
+<tr>
+  <th>英文</th>
+  <th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Open Weights</td>
+  <td>开放权重</td>
+</tr>
+<tr>
+  <td>Inference Code</td>
+  <td>推理代码</td>
+</tr>
+<tr>
+  <td>Training Pipeline</td>
+  <td>训练流水线</td>
+</tr>
+<tr>
+  <td>Checkpoint</td>
+  <td>检查点</td>
+</tr>
+<tr>
+  <td>Revision</td>
+  <td>版本提交</td>
+</tr>
+<tr>
+  <td>Runtime</td>
+  <td>运行时</td>
+</tr>
+<tr>
+  <td>Adapter Pattern</td>
+  <td>适配器模式</td>
+</tr>
+<tr>
+  <td>Wire Schema</td>
+  <td>传输模式</td>
+</tr>
+<tr>
+  <td>Contract Validator</td>
+  <td>协议校验器</td>
+</tr>
+<tr>
+  <td>Capability Registry</td>
+  <td>能力注册表</td>
+</tr>
+<tr>
+  <td>Capability Router</td>
+  <td>能力路由器</td>
+</tr>
+<tr>
+  <td>Pointer Head</td>
+  <td>指针头</td>
+</tr>
+<tr>
+  <td>Slot Head</td>
+  <td>槽位头</td>
+</tr>
+<tr>
+  <td>Shared State Encoding</td>
+  <td>共享状态编码</td>
+</tr>
+<tr>
+  <td>Locate</td>
+  <td>证据定位</td>
+</tr>
+<tr>
+  <td>Span</td>
+  <td>文本片段</td>
+</tr>
+<tr>
+  <td>Offset</td>
+  <td>偏移</td>
+</tr>
+<tr>
+  <td>ONNX</td>
+  <td>开放神经网络交换格式</td>
+</tr>
+<tr>
+  <td>MLX</td>
+  <td>苹果芯片机器学习框架</td>
+</tr>
+<tr>
+  <td>MPS</td>
+  <td>苹果GPU加速接口</td>
+</tr>
+<tr>
+  <td>Service Abstraction</td>
+  <td>服务抽象</td>
+</tr>
+<tr>
+  <td>Dependency Injection</td>
+  <td>依赖注入</td>
+</tr>
+<tr>
+  <td>Context</td>
+  <td>上下文</td>
+</tr>
+<tr>
+  <td>Hook</td>
+  <td>钩子</td>
+</tr>
+<tr>
+  <td>Guard</td>
+  <td>守卫</td>
+</tr>
+<tr>
+  <td>Middleware</td>
+  <td>中间件</td>
+</tr>
+<tr>
+  <td>Bundle</td>
+  <td>装配包</td>
+</tr>
+<tr>
+  <td>Profile</td>
+  <td>宿主配置</td>
+</tr>
+<tr>
+  <td>Fork</td>
+  <td>派生仓库</td>
+</tr>
+<tr>
+  <td>Monorepo</td>
+  <td>单体多包仓库</td>
+</tr>
+<tr>
+  <td>Contract Test</td>
+  <td>契约测试</td>
+</tr>
+<tr>
+  <td>Regression Test</td>
+  <td>回归测试</td>
+</tr>
+<tr>
+  <td>Ablation Study</td>
+  <td>消融实验</td>
+</tr>
+</tbody>
+</table>
+</section><section id="s18"><h2>D 学习自测</h2><div id="quiz" class="experiment"></div>
+
+</section><section id="s19"><h2>E 参考资料与第六章预告</h2><div id="refs"></div>
+
+<h3>第六章：从零构建 Decision Harness</h3>
+<p>需求分析 → 总体架构 → Julia/Strands 真实运行 → Decision Schema → FastAPI Gateway → Adapter/Registry → Policy → DSH 插件 → Bundle/Profile/Preset → GEO MVP → Skill → Benchmark → Trace → 部署验收 → 研究债务复盘。</p>
+<p><strong>交付边界：</strong> 本网页是第五章的结构化重建版本，保留主要知识点、26 张编号图、5 个交互实验、17 道自测和项目库；部分长段落、代码及图形布局经压缩重排，不是对话原文逐字导出。未复核所有历史外部链接、模型参数或许可证；真实模型及 DSH 仍未运行。</p>
+</section></main><aside><h3>六章学习路线</h3><p>01 技术定位<br>02 架构与训练<br>03 性能与选型<br>04 行业与商业<br><strong>05 开源生态</strong><br>06 工程实践</p><h3>快捷入口</h3><a href="#locate">Locate 实验</a><a href="#memory">内存预算</a><a href="#capability">能力路由</a><a href="#ranking">项目选型</a><a href="#policy">策略模拟</a><a href="#registry">项目库</a><a href="#quiz">自测</a><p id="sidequiz">学习进度 0 / 17</p><button onclick="window.print()">打印 / PDF</button></aside></div><script src="source/interactions.js"></script></body></html>

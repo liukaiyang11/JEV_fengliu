@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="610" viewBox="0 0 1040 610" role="img" aria-label="概率校准与实际准确率" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>概率校准与实际准确率</title>
+<defs><marker id="m108O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m108N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m108G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">概率校准与实际准确率</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">趋势曲线图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M128.0 434.0 L956.0 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M128.0 118.0 L128.0 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="439.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">0%</text>
+<text x="128.0" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">0%</text>
+<path d="M128.0 370.8 L956.0 370.8" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M293.6 118.0 L293.6 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="375.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">20%</text>
+<text x="293.6" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">20%</text>
+<path d="M128.0 307.6 L956.0 307.6" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M459.2 118.0 L459.2 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="312.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">40%</text>
+<text x="459.2" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">40%</text>
+<path d="M128.0 244.4 L956.0 244.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M624.8 118.0 L624.8 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="249.4" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">60%</text>
+<text x="624.8" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">60%</text>
+<path d="M128.0 181.2 L956.0 181.2" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M790.4 118.0 L790.4 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="186.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">80%</text>
+<text x="790.4" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">80%</text>
+<path d="M128.0 118.0 L956.0 118.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<path d="M956.0 118.0 L956.0 434.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.14"/>
+<text x="114.0" y="123.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">100%</text>
+<text x="956.0" y="458.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">100%</text>
+<path d="M128 118 V434 H956" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<text x="542.0" y="486.0" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">模型预测置信度</text>
+<text transform="translate(56 276.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="650" fill="#172B3A">实际正确率</text>
+<path d="M128.0 434.0 L293.6 370.8 L459.2 307.6 L624.8 244.4 L790.4 181.2 L956.0 118.0" fill="none" stroke="#56616C" stroke-width="2.2" opacity="1" stroke-dasharray="7 5"/>
+<path d="M128.0 434.0 L293.6 377.1 L459.2 310.8 L624.8 250.7 L790.4 190.7 L956.0 127.5" fill="none" stroke="#172B3A" stroke-width="3.2" opacity="1"/>
+<circle cx="128.0" cy="434.0" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="293.6" cy="377.1" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="459.2" cy="310.8" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="624.8" cy="250.7" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="790.4" cy="190.7" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="956.0" cy="127.5" r="5.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<path d="M128.0 434.0 L293.6 402.4 L459.2 367.6 L624.8 326.6 L790.4 282.3 L956.0 231.8" fill="none" stroke="#D96C37" stroke-width="3.2" opacity="1"/>
+<circle cx="128.0" cy="434.0" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="293.6" cy="402.4" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="459.2" cy="367.6" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="624.8" cy="326.6" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="790.4" cy="282.3" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<circle cx="956.0" cy="231.8" r="5.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.5"/>
+<text x="575.1" y="238.1" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="end">理想校准（对角线）</text>
+<text x="790.4" y="218.5" font-size="14" fill="#172B3A" font-weight="700" text-anchor="start">较好校准</text>
+<text x="948.0" y="269.7" font-size="14" fill="#D96C37" font-weight="700" text-anchor="end">过度自信（如预测 100% 仅 64% 正确）</text>
+<path d="M220.0 522.0 L254.0 522.0" fill="none" stroke="#56616C" stroke-width="3" opacity="1" stroke-dasharray="6 4"/>
+<text x="264.0" y="527.0" font-size="14.5" fill="#56616C" font-weight="600" text-anchor="start">理想校准</text>
+<path d="M440.0 522.0 L474.0 522.0" fill="none" stroke="#172B3A" stroke-width="3" opacity="1"/>
+<text x="484.0" y="527.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="start">较好校准</text>
+<path d="M660.0 522.0 L694.0 522.0" fill="none" stroke="#D96C37" stroke-width="3" opacity="1"/>
+<text x="704.0" y="527.0" font-size="14.5" fill="#172B3A" font-weight="600" text-anchor="start">过度自信</text>
+<path d="M40 550 L1000 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">模型输出高置信度不等于高准确率；过度自信会直接破坏自动执行与人工审核的分流阈值。</text>
+<text x="1000" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

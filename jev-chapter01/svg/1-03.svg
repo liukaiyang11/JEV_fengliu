@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="851" viewBox="0 0 1040 851" role="img" aria-label="人工智能相关决策技术的发展脉络" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>人工智能相关决策技术的发展脉络</title>
+<defs><marker id="m103O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m103N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m103G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="851" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">人工智能相关决策技术的发展脉络</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技术演进时间线</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M84.0 122.0 L84.0 683.0" fill="none" stroke="#56616C" stroke-width="2.2" opacity="0.45"/>
+<rect x="112.0" y="100.0" width="884.0" height="98.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="122.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="124.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">1950s—1980s</text>
+<text x="314.0" y="125.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">规则引擎与专家系统</text>
+<text x="130.0" y="152.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">人类显式编写知识与判断条件，计算机根据确定性逻辑进行决策。IF 条件满足 → THEN 执行动</text>
+<text x="130.0" y="173.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">作</text>
+<rect x="112.0" y="204.0" width="884.0" height="98.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="226.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="228.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">1980s—2000s</text>
+<text x="314.0" y="229.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">统计机器学习</text>
+<text x="130.0" y="256.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">从历史数据中学习概率关系，形成分类、回归与预测能力。代表：逻辑回归、决策树、SVM（支</text>
+<text x="130.0" y="277.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">持向量机）</text>
+<rect x="112.0" y="308.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="330.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="332.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2000s—2010s</text>
+<text x="314.0" y="333.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">集成学习与深度学习</text>
+<text x="130.0" y="360.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">提升复杂模式识别能力，逐步减少手工特征工程。代表：随机森林、CNN、RNN、XGBoost</text>
+<rect x="112.0" y="391.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="413.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="415.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2017—2020</text>
+<text x="314.0" y="416.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">Transformer 与预训练模型</text>
+<text x="130.0" y="443.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">通过大规模预训练学习可迁移的语义表示。代表：BERT、GPT、基于自然语言推断的零样本分类</text>
+<rect x="112.0" y="474.0" width="884.0" height="98.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="496.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="498.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2020—2024</text>
+<text x="314.0" y="499.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">通用大语言模型</text>
+<text x="130.0" y="526.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">通过自然语言指令解决不同任务，并具备上下文学习和生成能力。代表：GPT、Llama、Qwen、</text>
+<text x="130.0" y="547.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">DeepSeek</text>
+<rect x="112.0" y="578.0" width="884.0" height="77.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.35" rx="6"/>
+<circle cx="84.0" cy="600.0" r="8.0" fill="#172B3A" fill-opacity="1" stroke="#F5F4EF" stroke-width="2"/>
+<text x="130.0" y="602.0" font-size="14" fill="#56616C" font-weight="700" text-anchor="start">2024—2026</text>
+<text x="314.0" y="603.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">推理模型与 Agent 系统</text>
+<text x="130.0" y="630.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">模型参与复杂任务规划、工具调用、环境交互与多步骤执行。</text>
+<rect x="112.0" y="661.0" width="884.0" height="98.0" fill="#D96C37" fill-opacity="0.08" stroke="#D96C37" stroke-width="1.6" rx="6"/>
+<circle cx="84.0" cy="683.0" r="10.0" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="2.5"/>
+<text x="130.0" y="685.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="start">2026 年 · 研究重点</text>
+<text x="314.0" y="686.0" font-size="18" fill="#172B3A" font-weight="700" text-anchor="start">通用类型化决策模型</text>
+<text x="130.0" y="713.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">尝试保留通用语义理解能力，同时将判断结果限制在软件定义的输出空间内。代表：TypeSafe</text>
+<text x="130.0" y="734.0" font-size="14.5" fill="#56616C" font-weight="500" text-anchor="start">Jev、AutoTrust JEV / GEV、Perplexity Decider</text>
+<path d="M40 791 L1000 791" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="827" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">决策能力并非由 LLM 发明；通用类型化决策模型是语义理解与受约束接口的工程融合。</text>
+<text x="1000" y="827" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

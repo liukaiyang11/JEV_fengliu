@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="880" viewBox="0 0 1040 880" role="img" aria-label="企业智能客服中的决策与生成" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业智能客服中的决策与生成</title>
+<defs><marker id="m101O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m101N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m101G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="880" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–01</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业智能客服中的决策与生成</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">业务流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="134.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">客户发起请求</text>
+<text x="520.0" y="160.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">「我的订单被重复扣款了，帮我处理一下。」</text>
+<rect x="46.0" y="206.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="236.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">01 意图识别 · 决策任务</text>
+<text x="520.0" y="262.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">判断客户属于退款、投诉还是售前咨询</text>
+<path d="M520.0 184.0 V195.0 H520.0 V203.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<rect x="46.0" y="308.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="338.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">02 任务路由 · 决策任务</text>
+<text x="520.0" y="364.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">选择财务、售后或销售工作流</text>
+<path d="M520.0 286.0 V297.0 H520.0 V305.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<rect x="46.0" y="410.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="440.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">03 工具选择 · 决策任务</text>
+<text x="520.0" y="466.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">查询订单、查询支付记录或查询退款记录</text>
+<path d="M520.0 388.0 V399.0 H520.0 V407.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<rect x="46.0" y="512.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="542.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">04 风险判断 · 决策任务</text>
+<text x="520.0" y="568.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">确定是否需要人工审批</text>
+<path d="M520.0 490.0 V501.0 H520.0 V509.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<rect x="46.0" y="614.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="644.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">05 业务动作选择 · 决策任务</text>
+<text x="520.0" y="670.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">退款、继续核查或转接人工</text>
+<path d="M520.0 592.0 V603.0 H520.0 V611.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<rect x="46.0" y="716.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="746.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">06 生成客户回复 · 生成任务</text>
+<text x="520.0" y="772.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">根据实际处理结果生成自然、完整的回复。</text>
+<path d="M520.0 694.0 V705.0 H520.0 V713.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m101O)"/>
+<path d="M40 820 L1000 820" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="856" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">前五个节点均为语义判断与路由决策，仅最后一步属于开放式自然语言生成。</text>
+<text x="1000" y="856" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

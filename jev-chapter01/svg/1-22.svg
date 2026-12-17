@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-label="部分模型公开决策评测准确率" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>部分模型公开决策评测准确率</title>
+<defs><marker id="m122O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m122N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m122G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="620" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">部分模型公开决策评测准确率</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">公开基准对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M265.0 100.0 L265.0 522.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="265.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">0%</text>
+<path d="M425.0 100.0 L425.0 522.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="425.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">25%</text>
+<path d="M585.0 100.0 L585.0 522.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="585.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">50%</text>
+<path d="M745.0 100.0 L745.0 522.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="745.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">75%</text>
+<path d="M905.0 100.0 L905.0 522.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+<text x="905.0" y="94.0" font-size="12.5" fill="#56616C" font-weight="500" text-anchor="middle">100%</text>
+<text x="249.0" y="135.0" font-size="16" fill="#172B3A" font-weight="500" text-anchor="end">FastBrain-9B</text>
+<rect x="265.0" y="116.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="116.0" width="481.6" height="28.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="135.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">75.25%</text>
+<text x="249.0" y="187.0" font-size="16" fill="#172B3A" font-weight="500" text-anchor="end">d3-mini 4B</text>
+<rect x="265.0" y="168.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="168.0" width="475.5" height="28.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="187.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">74.3%</text>
+<text x="249.0" y="239.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">TypeSafe Jev 1.13</text>
+<rect x="265.0" y="220.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="220.0" width="465.3" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="239.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">72.7%</text>
+<text x="249.0" y="291.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-35B</text>
+<rect x="265.0" y="272.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="272.0" width="448.0" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="291.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">70%</text>
+<text x="249.0" y="343.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-27B-VL</text>
+<rect x="265.0" y="324.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="324.0" width="440.3" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="343.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">68.8%</text>
+<text x="249.0" y="395.0" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">Qwen3.8-27B</text>
+<rect x="265.0" y="376.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="376.0" width="423.0" height="28.0" fill="#56616C" fill-opacity="0.55" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="395.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="start">66.1%</text>
+<text x="249.0" y="447.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">GEV-26B-Decide</text>
+<rect x="265.0" y="428.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="428.0" width="334.1" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="447.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">52.2%</text>
+<text x="249.0" y="499.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">JEV-27B</text>
+<rect x="265.0" y="480.0" width="640.0" height="28.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="265.0" y="480.0" width="316.8" height="28.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="921.0" y="499.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="start">49.5%</text>
+<path d="M40 560 L1000 560" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="596" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">专用决策模型并非在所有任务上都优于基础 LLM，大参数也不必然优于小参数，须实测选型。</text>
+<text x="1000" y="596" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

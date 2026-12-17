@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{PAGE_TITLE}} · 风柳骑士</title>
+<style>
+*{box-sizing:border-box}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
+body{margin:0}
+a,button,summary{cursor:pointer;color:inherit;text-decoration:none}
+a.ext,main a{color:var(--n);border-bottom:1px solid var(--o);padding-bottom:1px}
+a.ext:hover,main a:hover{color:var(--o)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0}
+header{position:sticky;top:0;z-index:5;background:var(--p);border-bottom:1px solid var(--line)}
+header>div,.layout{width:min(1180px,93%);margin:auto}
+header>div,.logo,.bar,.progress,figcaption{display:flex;align-items:center;justify-content:space-between}
+header>div{height:68px}
+.logo{font-weight:700;font-size:21px;gap:10px}
+.logo span{letter-spacing:.9px;font:500 14px Arial;color:var(--g);padding-left:12px;border-left:1px solid var(--line)}
+.jump,#toc{font-size:15px;font-weight:600}
+#toc{display:none}
+header i{height:3px;background:var(--o);position:absolute;bottom:-2px;left:0;width:0}
+.layout{display:grid;grid-template-columns:248px minmax(0,840px);gap:5.5%;justify-content:start}
+aside{min-width:0}
+nav{position:sticky;top:88px;max-height:calc(100dvh - 108px);overflow:auto;font-size:14px;padding:0 14px 16px 0;scrollbar-width:thin}
+nav a{display:block;padding:4px 0;color:var(--g);line-height:1.65}
+nav a span{display:inline-block;width:30px;font:12.5px Arial}
+nav a.active,nav a:hover,.jump:hover{color:var(--n);font-weight:700}
+nav a.active span,nav a:hover span{color:var(--o);font-weight:700}
+/* Two-level collapsible TOC for handbook mode */
+nav a.sub{font-size:13px;padding:3px 0 3px 16px;border-left:1.5px solid var(--line);margin-left:6px;display:none}
+nav a.sub.expanded{display:block}
+nav a.sub.active{border-left-color:var(--o);color:var(--n);font-weight:650}
+.navtitle{margin:16px 0 8px;letter-spacing:2px;font-size:13.5px;font-weight:650;border-bottom:1px solid var(--line);padding:0 0 6px}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.quick a{background:var(--wash);text-align:center;color:var(--n);font-weight:500;padding:6px 4px;border-radius:3px}
+.quick a:hover{background:var(--n);color:var(--p)}
+main{min-width:0;font-size:18px;line-height:1.96;overflow-wrap:anywhere}
+p{margin:1.05em 0}
+ul,ol{margin:.85em 0 1.2em;padding-left:1.45em}
+li{margin:.36em 0}
+strong,h1,h2,h3,h4,h5{font-weight:650}
+.hero{padding:52px 0 26px;border-bottom:2px solid var(--n);margin-bottom:32px}
+.series{letter-spacing:2.2px;font-weight:650;display:flex;gap:14px;align-items:center;font-size:15px}
+.series:before{content:"";width:35px;height:4px;background:var(--o)}
+h1{font-size:clamp(31px,3.5vw,48px);line-height:1.35;letter-spacing:-.03em;margin:22px 0 18px;font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;font-weight:900;text-wrap:balance}
+.sub{font-size:19px;color:var(--g)}
+.term,.hint,figcaption,.after,footer{color:var(--g);font-size:15px;line-height:1.76}
+.term{font-size:14px;margin:18px 0}
+.term b{margin-right:13px;color:var(--n);border-left:3px solid var(--o);padding-left:9px}
+.hero .term{margin-bottom:0}
+/* Series chapter progress bar (handbook mode) */
+.chapter-bar{margin:24px 0 34px;padding:16px 20px;border:1px solid var(--line);background:var(--wash)}
+.chapter-bar .kicker{font-size:13px;letter-spacing:.08em;color:var(--g);font-weight:600;margin-bottom:12px}
+.chapter-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:8px}
+.chapter-step{text-align:center;border-top:4px solid var(--line);padding:8px 4px 2px;font-size:13.5px;color:var(--g);line-height:1.45}
+.chapter-step span{display:block;font:700 12px Arial}
+.chapter-step.current{border-top-color:var(--o);color:var(--n);font-weight:700}
+.chapter-step.current span{color:var(--o)}
+h2{margin:82px 0 28px;padding-top:28px;border-top:2px solid var(--n);font-size:29px;line-height:1.46;position:relative;text-wrap:pretty}
+h2:before{content:"";position:absolute;left:0;top:-2px;width:60px;height:5px;background:var(--o)}
+h3{font-size:22px;margin:40px 0 16px;line-height:1.58}
+h4{font-size:20px;margin:26px 0 12px;line-height:1.5;color:var(--n)}
+h5{font-size:17px;margin:20px 0 8px;color:var(--n)}
+blockquote{margin:30px 0;border-left:4px solid var(--o);padding:4px 22px;font-size:20px;line-height:1.8}
+blockquote p{margin:0}
+figure{margin:30px 0 38px;break-inside:avoid}
+.view{cursor:zoom-in;width:100%;display:block;border:1px solid var(--line);background:var(--p)}
+.view:hover{border-color:var(--o)}
+img{width:100%;display:block}
+figcaption{gap:14px;padding-top:9px;font-size:14px}
+.zoom{white-space:nowrap;min-height:38px;color:var(--n);font-weight:600}
+.tbl{overflow:auto;margin:24px 0 30px;scrollbar-width:thin}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.68}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:12px 11px;word-break:normal;overflow-wrap:break-word}
+th{background:var(--n);color:var(--p);font-weight:550;white-space:nowrap}
+td:first-child{font-weight:600;min-width:108px}
+tr:nth-child(even){background:var(--wash)}
+/* Inline & Dark Code Blocks with Copy Button */
+p code,li code,td code{background:var(--wash);padding:2px 6px;border-radius:3px;font:14.5px ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--n)}
+.code-box,.prompt-box{border:1px solid var(--line);margin:24px 0 30px;background:var(--wash)}
+.code-dark{position:relative;margin:24px 0 30px;background:var(--n);color:var(--p);border-radius:4px;overflow:hidden}
+.code-dark .code-head{display:flex;align-items:center;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #f5f4ef24;font:12px Arial;letter-spacing:1px;color:#f5f4efbb}
+.code-dark .copy-btn{background:#f5f4ef1a;color:var(--p);padding:3px 10px;border-radius:3px;font-size:12.5px}
+.code-dark .copy-btn:hover{background:var(--o)}
+.code-dark pre{margin:0;padding:16px 18px;overflow:auto;font:13.5px/1.68 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre;color:var(--p)}
+.prompt-head{display:flex;align-items:center;gap:12px;background:var(--n);color:var(--p);padding:10px 18px;font-size:15px}
+.prompt-head span{background:var(--o);padding:2px 8px;font-size:12.5px;font-weight:700;border-radius:3px}
+.prompt-box pre,.code-box pre{margin:0;padding:18px 20px;overflow:auto;font:14px/1.72 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;color:var(--n)}
+/* Math & MathML */
+.eq{display:flex;align-items:center;justify-content:center;gap:.55em;font-size:20px;line-height:1.5;background:var(--wash);padding:18px 12px;margin:18px 0;border-left:3px solid var(--n)}
+.fraction{display:inline-grid;text-align:center}
+.fraction span:first-child{border-bottom:1.5px solid var(--n)}
+.fraction span{padding:2px 8px}
+math[display="block"],.math.display{display:block;max-width:100%;overflow-x:auto;margin:20px 0;padding:14px 10px;background:var(--wash);border-left:3px solid var(--n);font-size:1.08em;text-align:center}
+math[display="inline"]{font-size:1.02em}
+/* Interactive Tools, Labs, and Quizzes */
+.trio,.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;gap:1px;background:var(--line);border:1px solid var(--line)}
+.trio div,.metrics div{background:var(--p);padding:18px 16px;font-size:15px}
+.trio b,.metrics b,.decision b{display:block;font-size:clamp(19px,2.1vw,26px);line-height:1.4;font-family:Arial,"PingFang SC",sans-serif;margin:5px 0}
+.trio small,.metrics small{font-size:13.5px;color:var(--g);display:block}
+.tool,.lab,.quiz{border:1px solid var(--line);border-top:5px solid var(--n);padding:28px 30px;font-size:16px;line-height:1.65;margin:30px 0 42px;background:var(--wash)}
+.lab{border-top-color:var(--o)}
+.tool h4,.lab h4,.quiz h4{margin-top:0;font-size:22px}
+.twos{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-bottom:18px}
+.tool label,.lab label{display:block;min-width:0}
+.tool input[type=number],.lab input[type=number],.tool select,.lab select,textarea{width:100%;padding:8px 10px;background:var(--p);border:1px solid var(--line);margin-top:5px;font-weight:600;font-size:16px}
+.tool .slide,.lab .slide,.tool .sc{display:grid;align-items:center;grid-template-columns:1fr auto;gap:5px 14px;margin:10px 0}
+input[type=range]{width:100%;grid-column:1/-1;margin:0;accent-color:var(--o);height:28px;cursor:pointer}
+output{font-weight:650}
+.tool .sc{grid-template-columns:1.6fr 92px 2fr 52px;border-bottom:1px solid var(--line);margin:0;padding:10px 0}
+.sc small{color:var(--g);font-size:13.5px}
+.sc input[type=range]{grid-column:auto}
+.sc output{text-align:right}
+.tick{display:flex;align-items:flex-start;gap:11px;padding:8px 0;min-height:42px;cursor:pointer}
+.tick input{flex:none;margin:4px 0 0;width:19px;height:19px;accent-color:var(--n)}
+.tick:has(:checked){font-weight:600}
+.quiz-row{border-bottom:1px solid var(--line);padding:12px 0}
+.quiz-row:last-child{border-bottom:0}
+.quiz-row label{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.68;cursor:pointer}
+.quiz-row input{margin-top:5px;width:18px;height:18px;accent-color:var(--o);flex:none}
+.quiz-row details{margin:8px 0 0 28px}
+.quiz-row summary{font-size:14px;color:var(--o);font-weight:600}
+.quiz-row details p{background:var(--p);border-left:3px solid var(--o);padding:10px 14px;margin:8px 0 0;font-size:14.5px;color:var(--n)}
+.decision{background:var(--n);color:var(--p);padding:18px 20px;margin:16px 0;border-left:6px solid var(--o)}
+.tool button,.lab button,.quiz button,.bar button{background:var(--n);color:var(--p);padding:9px 17px;min-height:42px;font-size:15px;margin-top:8px;border-radius:3px}
+.tool button:hover,.lab button:hover,.quiz button:hover,.bar button:hover{background:var(--o)}
+.progress{gap:16px;margin-bottom:12px}
+progress{flex:1;min-width:0;height:13px;accent-color:var(--o)}
+dialog{color:var(--n);background:var(--p);width:min(1400px,96vw);max-width:98vw;max-height:96dvh;padding:0;border:0}
+dialog::backdrop{background:#172b3aca}
+body:has(dialog[open]){overflow:hidden}
+.bar{gap:7px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.bar button{margin:0;padding:7px 12px}
+.bar button:last-child{margin-left:auto}
+.canvas{overflow:auto;max-height:calc(96dvh - 62px)}
+.canvas img{max-height:calc(96dvh - 66px);object-fit:contain}
+.canvas.full img{max-height:none;width:max(100%,1060px)}
+.after,footer{margin:48px 0;padding-top:18px;border-top:1px solid var(--line)}
+footer{font-size:14px}
+footer a{float:right;font-weight:600;border:0}
+@media(max-width:1020px){
+  .layout{display:block;max-width:820px;width:90%}
+  header>div{width:90%;max-width:820px}
+  #toc{display:block;min-height:44px}
+  .jump{display:none}
+  aside{display:none;position:fixed;inset:69px 0 0;z-index:4;background:var(--p);overflow:auto}
+  aside.on{display:block}
+  nav{margin:0 auto;width:90%;max-width:820px;position:static;max-height:none;display:flex;flex-direction:column;padding:10px 0 30px;font-size:16px}
+  nav a{padding:7px 0;min-height:42px}
+  .quick{order:-1;grid-template-columns:1fr 1fr}
+  .navtitle:last-of-type{display:none}
+  nav .navtitle:nth-last-child(2){order:-2}
+  h1{font-size:5.2vw}
+  .hero{padding-top:34px}
+}
+@media(max-width:640px){
+  .logo span{display:none}
+  header>div{height:56px}
+  .logo{font-size:18px}
+  .logo svg{width:28px}
+  aside{top:57px}
+  main{font-size:17px;line-height:1.9}
+  h1{font-size:6.2vw;line-height:1.45;margin:14px 0;font-weight:800}
+  .hero{padding:28px 0 20px;margin-bottom:24px}
+  .series{font-size:13px;letter-spacing:1px}
+  .sub{font-size:16px}
+  h2{font-size:23px;margin:54px 0 20px;padding-top:20px}
+  h3,h4{font-size:19.5px;margin-top:28px}
+  .tbl:before{content:"左右滑动查看表格";font-size:13px;color:var(--g)}
+  table{min-width:540px;font-size:14.5px}
+  .tool,.lab,.quiz{padding:18px 14px;font-size:15px}
+  .tool .sc{grid-template-columns:1fr auto auto}
+  .tool .sc input{grid-row:2;grid-column:1/-1}
+  .twos,.trio,.metrics{grid-template-columns:1fr;gap:10px}
+  .eq{font-size:16px}
+}
+@media print{
+  header,aside,.zoom,button:not(.view),.tbl:before,.copy-btn{display:none!important}
+  .layout{display:block;width:100%}
+  main{font-size:11pt}
+  .tool,.lab,.quiz{break-inside:avoid}
+  h2,h3,h4{break-after:avoid}
+  *{print-color-adjust:exact}
+  table{min-width:0;font-size:10pt}
+  figure img{max-height:85vh;object-fit:contain}
+  .quiz-row details:not([open]) p{display:block}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <div>
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="#172B3A" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="#D96C37" d="M17 28H32L24 38Z"/></svg>
+      风柳骑士 <span>Knowledge Visualization</span>
+    </a>
+    <button id="toc" aria-expanded="false">目录与工具　☰</button>
+    <a class="jump" href="{{JUMP_HREF}}">{{JUMP_LABEL}}　↘</a>
+  </div>
+  <i id="reading"></i>
+</header>
+<div class="layout">
+  <aside>
+    <nav>
+      <div class="navtitle">章节目录</div>
+      {{NAV_LINKS}}
+      <div class="navtitle">实战工具</div>
+      <div class="quick">{{QUICK_LINKS}}</div>
+    </nav>
+  </aside>
+  <main>
+    <article>
+      {{ARTICLE_HTML}}
+    </article>
+    <footer>
+      <span>风柳骑士 · Knowledge Visualization（知识可视化） · {{VOLUME_LABEL}}</span>
+      <a href="#top">返回顶部 ↑</a>
+    </footer>
+  </main>
+</div>
+
+<dialog id="light" aria-label="图片放大查看">
+  <div class="bar">
+    <button id="fit" type="button">适应窗口</button>
+    <button id="actual" type="button">原始尺寸</button>
+    <button id="close" type="button">关闭 ×</button>
+  </div>
+  <div class="canvas"></div>
+</dialog>
+
+<script>
+const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const put=(id,v)=>{const el=$(id);if(el)el.textContent=v};
+const money=v=>{const s=v<0?'-':'';return s+'¥'+Math.round(Math.abs(v)).toLocaleString('zh-CN')};
+
+// Lightbox
+const canvas=document.querySelector('.canvas'), light=$('light');
+function fit(full){canvas.classList.toggle('full',full);canvas.scrollTo(0,0)}
+all('figure button').forEach(b=>b.onclick=()=>{
+  canvas.replaceChildren(b.closest('figure').querySelector('img').cloneNode());
+  light.showModal();
+  fit(innerWidth<820);
+});
+$('fit').onclick=()=>fit(false);
+$('actual').onclick=()=>fit(true);
+$('close').onclick=()=>light.close();
+
+// Dark Code Block Copy Buttons
+all('.code-dark .copy-btn').forEach(btn=>btn.onclick=async()=>{
+  const code=btn.closest('.code-dark').querySelector('pre').textContent;
+  try{await navigator.clipboard.writeText(code);btn.textContent='已复制';setTimeout(()=>btn.textContent='复制',1500)}
+  catch{btn.textContent='请手动复制';setTimeout(()=>btn.textContent='复制',1800)}
+});
+
+// Mobile TOC & 1-level / 2-level Reading Progress Tracking
+function menu(open){
+  document.querySelector('aside').classList.toggle('on',open);
+  $('toc').setAttribute('aria-expanded',open);
+  put('toc',open?'关闭　×':'目录与工具　☰');
+}
+$('toc').onclick=()=>menu($('toc').getAttribute('aria-expanded')==='false');
+all('nav a,header a').forEach(a=>a.onclick=()=>menu(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const headings=all('main h2[id], main h3[id]'), navLinks=all('nav a[href^="#"]');
+function track(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  $('reading').style.width=(max?scrollY/max*100:0)+'%';
+  const cur=headings.filter(h=>h.getBoundingClientRect().top<=130).pop();
+  if(!cur) return;
+  let activeParent=null;
+  navLinks.forEach(a=>{
+    const hit=decodeURIComponent(a.getAttribute('href').slice(1))===cur.id;
+    a.classList.toggle('active',hit);
+    if(hit) activeParent=a.dataset.parent||cur.id;
+  });
+  if(activeParent){
+    all('nav a.sub').forEach(s=>s.classList.toggle('expanded',s.dataset.parent===activeParent));
+  }
+}
+addEventListener('scroll',track,{passive:true});
+addEventListener('resize',track);
+addEventListener('load',track);
+track();
+
+{{CUSTOM_JS}}
+</script>
+</body>
+</html>

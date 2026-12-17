@@ -1,0 +1,40 @@
+{
+  "desktop": {
+    "test_method": "Chromium set_content with the exact HTML bytes, offline; file:// navigation blocked by environment policy",
+    "viewport": "1440 × 1000",
+    "image_loads": 28,
+    "formula_loads": 33,
+    "interactive_experiments_tested": 7,
+    "quiz_items": 12,
+    "anchors_and_ids": "pass",
+    "theme_toggle": "pass",
+    "zoom": "pass",
+    "network_requests": [],
+    "js_errors": [],
+    "horizontal_overflow": false
+  },
+  "mobile": {
+    "viewport": "390 × 844",
+    "images_and_formulas": "pass",
+    "navigation": "pass",
+    "horizontal_overflow": false,
+    "js_errors": []
+  },
+  "assets": {
+    "svg_count": 61,
+    "xml_parse": "pass",
+    "all_embedded": true
+  },
+  "python_labs": {
+    "lab01": "pass",
+    "lab02": "pass",
+    "lab02_stdout": "Accuracy: 1.0000\nKL divergence: 0.000003\nPermutation error: 0.000000\nTrainable parameters: 8",
+    "lab03": "safe default only; real model not run"
+  },
+  "limitations": [
+    "No original first-chapter HTML available for exact CSS comparison",
+    "Chapter 2 is reconstructed and edited for web reading; not a verbatim archive",
+    "External reference links and model claims not independently rechecked in this formatting turn",
+    "Screenshots are actual Chromium renders from exact HTML bytes with offline context; environment blocks file:// navigation, so direct file-opening and persistent localStorage were not tested; not tested in Safari on the user’s device"
+  ]
+}

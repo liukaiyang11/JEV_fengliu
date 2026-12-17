@@ -1,0 +1,16 @@
+test_denied (__main__.ContractTests.test_denied) ... ok
+test_highrisk (__main__.ContractTests.test_highrisk) ... ok
+test_lowconfidence (__main__.ContractTests.test_lowconfidence) ... ok
+test_missing (__main__.ContractTests.test_missing) ... ok
+test_nan (__main__.ContractTests.test_nan) ... ok
+test_negative (__main__.ContractTests.test_negative) ... ok
+test_reorder (__main__.ContractTests.test_reorder) ... ok
+test_route (__main__.ContractTests.test_route) ... ok
+test_sum (__main__.ContractTests.test_sum) ... ok
+test_uncalibrated (__main__.ContractTests.test_uncalibrated) ... ok
+test_valid (__main__.ContractTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK

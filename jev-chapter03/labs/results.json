@@ -1,0 +1,12 @@
+{
+  "evidence": "transcribed_from_previous_chapter_report_not_original_log",
+  "note": "Original result file was not mounted for this packaging task. These values are the rounded numbers reported in the previous chapter text; they are not newly measured results.",
+  "environment": {"machine": "x86_64", "torch": "2.10.0+cpu", "sklearn": "1.8.0", "numpy": "2.3.5"},
+  "synthetic_baselines": {
+    "LR": {"accuracy": 0.879, "nll": 0.2692, "brier": 0.1590, "ece": 0.0197, "p50_ms": 0.0340, "p95_ms": 0.0651},
+    "HistGB": {"accuracy": 0.821, "nll": 0.4511, "brier": 0.2577, "ece": 0.0367, "p50_ms": 1.8606, "p95_ms": 2.1610},
+    "MLP": {"accuracy": 0.868, "nll": 0.4351, "brier": 0.2099, "ece": 0.0773, "p50_ms": 0.0180, "p95_ms": 0.0246}
+  },
+  "chapter2_recheck": {"accuracy": 1.0, "kl": 0.00000348, "perm_error": 0.0, "trainable_parameters": 8},
+  "head_only": {"24_slots_ms": 0.0084, "150000_vocab_ms": 118.76}
+}

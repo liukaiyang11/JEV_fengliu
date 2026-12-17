@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="740" viewBox="0 0 1040 740" role="img" aria-label="企业 AI 决策技术选型路径" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>企业 AI 决策技术选型路径</title>
+<defs><marker id="m123O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m123N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m123G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="740" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–23</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">企业 AI 决策技术选型路径</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技术选型路径图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="102.0" width="948.0" height="56.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="136.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">明确业务目标、输入数据类型、输出形式与安全约束</text>
+<path d="M316.0 158.0 L316.0 186.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m123N)"/>
+<rect x="46.0" y="190.0" width="540.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="316.0" y="221.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否存在确定性规则？</text>
+<path d="M586.0 216.0 L650.0 216.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m123N)"/>
+<text x="618.0" y="207.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">是</text>
+<rect x="656.0" y="190.0" width="338.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="221.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">规则引擎</text>
+<path d="M316.0 242.0 L316.0 264.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m123N)"/>
+<text x="332.0" y="258.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">否</text>
+<rect x="46.0" y="268.0" width="540.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="316.0" y="299.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否为结构化数值预测？</text>
+<path d="M586.0 294.0 L650.0 294.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m123N)"/>
+<text x="618.0" y="285.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">是</text>
+<rect x="656.0" y="268.0" width="338.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="299.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">传统 ML（如 XGBoost）</text>
+<path d="M316.0 320.0 L316.0 342.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m123N)"/>
+<text x="332.0" y="336.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">否</text>
+<rect x="46.0" y="346.0" width="540.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="316.0" y="377.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否为稳定的固定分类？</text>
+<path d="M586.0 372.0 L650.0 372.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m123N)"/>
+<text x="618.0" y="363.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">是</text>
+<rect x="656.0" y="346.0" width="338.0" height="52.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="377.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">小型分类模型（如 BERT）</text>
+<path d="M316.0 398.0 L316.0 420.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m123N)"/>
+<text x="332.0" y="414.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">否</text>
+<rect x="46.0" y="424.0" width="540.0" height="52.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="316.0" y="455.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否为动态候选语义判断？</text>
+<path d="M586.0 450.0 L650.0 450.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m123O)"/>
+<text x="618.0" y="441.0" font-size="14" fill="#D96C37" font-weight="700" text-anchor="middle">是</text>
+<rect x="656.0" y="424.0" width="338.0" height="52.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="455.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">JEV / GEV / 零样本</text>
+<path d="M316.0 476.0 L316.0 498.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m123N)"/>
+<text x="332.0" y="492.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">否</text>
+<rect x="46.0" y="502.0" width="540.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="316.0" y="533.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">是否需要开放式生成推理？</text>
+<path d="M586.0 528.0 L650.0 528.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m123N)"/>
+<text x="618.0" y="519.0" font-size="14" fill="#172B3A" font-weight="700" text-anchor="middle">是</text>
+<rect x="656.0" y="502.0" width="338.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="825.0" y="533.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">LLM（大语言模型）</text>
+<path d="M316.0 554.0 L316.0 576.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1" marker-end="url(#m123N)"/>
+<text x="332.0" y="570.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="start">其他</text>
+<rect x="46.0" y="582.0" width="948.0" height="60.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="602.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">考虑专用算法、工具或混合架构</text>
+<text x="520.0" y="628.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">最终通过真实业务数据集实验确定技术路线 · 全链路增加规则、权限、风险及成本校验</text>
+<path d="M40 680 L1000 680" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="716" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">从业务目标与约束出发逐级初筛，全链路必须叠加规则、权限、风险及成本校验。</text>
+<text x="1000" y="716" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

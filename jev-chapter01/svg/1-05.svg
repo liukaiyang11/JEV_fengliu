@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="610" viewBox="0 0 1040 610" role="img" aria-label="类型化决策模型的通用逻辑结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>类型化决策模型的通用逻辑结构</title>
+<defs><marker id="m105O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m105N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m105G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="610" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">1–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">类型化决策模型的通用逻辑结构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">逻辑架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="104.0" width="463.0" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="277.5" y="134.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">State 状态</text>
+<text x="277.5" y="160.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">文本、图片、JSON、业务数据、会话记录</text>
+<rect x="531.0" y="104.0" width="463.0" height="80.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="762.5" y="134.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Question 问题</text>
+<text x="762.5" y="160.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">判断目标、候选选项、评分标准、约束</text>
+<rect x="46.0" y="218.0" width="948.0" height="80.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="248.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Backbone（主干网络）</text>
+<text x="520.0" y="274.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">上下文理解与语义表示</text>
+<path d="M277.5 184.0 V201.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M762.5 184.0 V201.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M277.5 201.0 L762.5 201.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M520.0 201.0 L520.0 215.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m105N)"/>
+<rect x="46.0" y="332.0" width="948.0" height="80.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="362.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Head（决策头）</text>
+<text x="520.0" y="388.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">候选选项评分与概率计算</text>
+<path d="M520.0 298.0 V315.0 H520.0 V329.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m105O)"/>
+<rect x="46.0" y="446.0" width="301.3" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="196.7" y="476.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Choice</text>
+<text x="196.7" y="502.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">类别选择</text>
+<rect x="369.3" y="446.0" width="301.3" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="476.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Score</text>
+<text x="520.0" y="502.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">等级评分</text>
+<rect x="692.7" y="446.0" width="301.3" height="80.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="843.3" y="476.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Noul</text>
+<text x="843.3" y="502.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">真假判断</text>
+<path d="M520.0 412.0 V429.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 429.0 L843.3 429.0" fill="none" stroke="#56616C" stroke-width="1.8" opacity="1"/>
+<path d="M196.7 429.0 L196.7 443.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m105O)"/>
+<path d="M520.0 429.0 L520.0 443.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m105O)"/>
+<path d="M843.3 429.0 L843.3 443.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m105O)"/>
+<path d="M40 550 L1000 550" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="586" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">状态与运行时定义的问题经由主干网络和决策头映射为 Choice、Score、Noul 三类结构化输出。</text>
+<text x="1000" y="586" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
