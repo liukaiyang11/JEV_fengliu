@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="450" viewBox="0 0 1040 450" role="img" aria-label="客户表达与候选动作之间的语义关联" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>客户表达与候选动作之间的语义关联</title>
+<defs><marker id="m203O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m203N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m203G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="450" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–03</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">客户表达与候选动作之间的语义关联</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">语义关联图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="114.0" width="260.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="194.0" y="150.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">「价格有点贵」</text>
+<rect x="64.0" y="206.0" width="260.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="194.0" y="242.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">「再考虑一下」</text>
+<rect x="64.0" y="298.0" width="260.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="194.0" y="334.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">「下周联系」</text>
+<rect x="716.0" y="114.0" width="260.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="846.0" y="150.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">提供优惠</text>
+<rect x="716.0" y="206.0" width="260.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="846.0" y="242.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">继续介绍</text>
+<rect x="716.0" y="298.0" width="260.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="846.0" y="334.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">创建跟进任务</text>
+<path d="M324 145 C500 145, 540 145, 716 145" fill="none" stroke="#56616C" stroke-width="4.5" opacity="0.55"/>
+<path d="M324 145 C500 145, 540 237, 716 237" fill="none" stroke="#56616C" stroke-width="2" opacity="0.28"/>
+<path d="M324 237 C500 237, 540 237, 716 237" fill="none" stroke="#56616C" stroke-width="3.8" opacity="0.55"/>
+<path d="M324 237 C500 237, 540 329, 716 329" fill="none" stroke="#56616C" stroke-width="3" opacity="0.55"/>
+<path d="M324 329 C500 329, 540 145, 716 145" fill="none" stroke="#56616C" stroke-width="1.2" opacity="0.28"/>
+<path d="M324 329 C500 329, 540 237, 716 237" fill="none" stroke="#56616C" stroke-width="1.2" opacity="0.28"/>
+<path d="M324 329 C500 329, 540 329, 716 329" fill="none" stroke="#D96C37" stroke-width="6.5" opacity="0.95"/>
+<path d="M40 390 L1000 390" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="426" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">自注意力机制在上下文词元与候选动作描述之间建立强弱不一的语义对齐（线宽为概念示意）。</text>
+<text x="1000" y="426" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

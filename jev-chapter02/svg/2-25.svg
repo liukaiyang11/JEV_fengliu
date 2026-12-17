@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-label="自适应快慢决策机制" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>自适应快慢决策机制</title>
+<defs><marker id="m225O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m225N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m225G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–25</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">自适应快慢决策机制</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">快慢路由架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="260.0" y="102.0" width="520.0" height="62.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="138.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">State + Question + Options</text>
+<path d="M520.0 164.0 L520.0 190.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m225N)"/>
+<rect x="260.0" y="194.0" width="520.0" height="64.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="216.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">System 1 快速决策</text>
+<text x="520.0" y="242.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">置信度 / 复杂度 / 风险判定</text>
+<path d="M520.0 258 V276 H277.5 V296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m225N)"/>
+<rect x="46.0" y="300.0" width="463.0" height="74.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="277.5" y="327.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">保留快速结果</text>
+<text x="277.5" y="353.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">满足置信度与低风险边界</text>
+<path d="M277.5 374 V394 H520.0 V412" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m225N)"/>
+<path d="M520.0 258 V276 H762.5 V296" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m225N)"/>
+<rect x="531.0" y="300.0" width="463.0" height="74.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="762.5" y="327.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">System 2 深度思考</text>
+<text x="762.5" y="353.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">低置信或高复杂度时重新评价</text>
+<path d="M762.5 374 V394 H520.0 V412" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m225N)"/>
+<rect x="210.0" y="416.0" width="620.0" height="62.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="437.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">统一类型化决策结果</text>
+<text x="520.0" y="463.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">融合策略或二次评估 + 独立业务校验</text>
+<path d="M40 480 L1000 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">System 1 满足置信度与风险边界时直接返回，否则触发 System 2 深度思考并融合策略输出。</text>
+<text x="1000" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

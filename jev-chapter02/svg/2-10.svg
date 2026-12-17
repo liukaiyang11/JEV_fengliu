@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="400" viewBox="0 0 1040 400" role="img" aria-label="LLM 与 JEV 推理时间轴" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>LLM 与 JEV 推理时间轴</title>
+<defs><marker id="m210O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m210N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m210G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="400" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–10</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">LLM 与 JEV 推理时间轴</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">计算路径时间轴</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="46.0" y="120.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">生成式 LLM（Prefill + 逐词元串行解码）</text>
+<rect x="46.0" y="134.0" width="240.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="166.0" y="166.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Prefill</text>
+<rect x="298.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="337.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T1</text>
+<rect x="385.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="424.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T2</text>
+<rect x="472.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="511.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T3</text>
+<rect x="559.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="598.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T4</text>
+<rect x="646.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="685.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T5</text>
+<rect x="733.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="772.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T6</text>
+<rect x="820.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="859.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T7</text>
+<rect x="907.0" y="134.0" width="78.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="5"/>
+<text x="946.0" y="166.1" font-size="15" fill="#172B3A" font-weight="650" text-anchor="middle">T8</text>
+<text x="46.0" y="236.0" font-size="16.5" fill="#D96C37" font-weight="700" text-anchor="start">直接决策 JEV（前向计算 + 决策头一次输出）</text>
+<rect x="46.0" y="250.0" width="240.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="166.0" y="282.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Backbone</text>
+<rect x="298.0" y="250.0" width="150.0" height="54.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="5"/>
+<text x="373.0" y="282.4" font-size="16" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Head</text>
+<path d="M448.0 277.0 L514.0 277.0" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m210O)"/>
+<rect x="522.0" y="250.0" width="240.0" height="54.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="642.0" y="282.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">直接输出概率分布</text>
+<path d="M40 340 L1000 340" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="376" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">直接决策减少逐 Token 串行解码阶段，但主干前向计算（Backbone / Prefill）开销仍然存在。</text>
+<text x="1000" y="376" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

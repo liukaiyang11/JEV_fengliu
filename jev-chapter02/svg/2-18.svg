@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="490" viewBox="0 0 1040 490" role="img" aria-label="相同分类损失，不同等级偏差" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>相同分类损失，不同等级偏差</title>
+<defs><marker id="m218O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m218N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m218G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="490" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–18</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">相同分类损失，不同等级偏差</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">损失指标对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="56.0" y="102.0" width="444.0" height="304.0" fill="#172B3A" fill-opacity="0.05" stroke="#56616C" stroke-width="1.4" rx="6"/>
+<text x="278.0" y="134.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">模型 A · 预测集中在邻近等级 3</text>
+<path d="M84.0 327.0 L472.0 327.0" fill="none" stroke="#172B3A" stroke-width="1.4" opacity="1"/>
+<rect x="96.9" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="116.3" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="116.3" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">0</text>
+<rect x="161.6" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="181.0" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="181.0" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">1</text>
+<rect x="226.3" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="245.7" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="245.7" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">2</text>
+<rect x="290.9" y="195.0" width="38.8" height="132.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="310.3" y="188.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">80%</text>
+<text x="310.3" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">3</text>
+<rect x="355.6" y="294.0" width="38.8" height="33.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="375.0" y="287.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">20%</text>
+<text x="375.0" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">4</text>
+<rect x="420.3" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="439.7" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="439.7" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">5</text>
+<text x="278.0" y="386.0" font-size="17" fill="#172B3A" font-weight="700" text-anchor="middle">CE = 1.609     RPS = 0.128</text>
+<rect x="540.0" y="102.0" width="444.0" height="304.0" fill="#D96C37" fill-opacity="0.05" stroke="#D96C37" stroke-width="1.4" rx="6"/>
+<text x="762.0" y="134.0" font-size="17" fill="#D96C37" font-weight="700" text-anchor="middle">模型 B · 预测偏离至最远等级 0</text>
+<path d="M568.0 327.0 L956.0 327.0" fill="none" stroke="#172B3A" stroke-width="1.4" opacity="1"/>
+<rect x="580.9" y="195.0" width="38.8" height="132.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="600.3" y="188.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">80%</text>
+<text x="600.3" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">0</text>
+<rect x="645.6" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="665.0" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="665.0" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">1</text>
+<rect x="710.3" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="729.7" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="729.7" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">2</text>
+<rect x="774.9" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="794.3" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="794.3" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">3</text>
+<rect x="839.6" y="294.0" width="38.8" height="33.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="859.0" y="287.0" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">20%</text>
+<text x="859.0" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">4</text>
+<rect x="904.3" y="324.0" width="38.8" height="3.0" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="923.7" y="317.0" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">0%</text>
+<text x="923.7" y="347.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">5</text>
+<text x="762.0" y="386.0" font-size="17" fill="#D96C37" font-weight="700" text-anchor="middle">CE = 1.609     RPS = 0.512</text>
+<path d="M40 430 L1000 430" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="466" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">真实等级为 4 时两模型交叉熵相同（1.609），但 RPS 能敏感惩罚偏离真实等级更远的预测。</text>
+<text x="1000" y="466" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

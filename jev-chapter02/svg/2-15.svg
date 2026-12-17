@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-label="教师模型与学生模型的知识蒸馏" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>教师模型与学生模型的知识蒸馏</title>
+<defs><marker id="m215O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m215N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m215G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="520" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–15</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">教师模型与学生模型的知识蒸馏</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">知识蒸馏架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="220.0" y="100.0" width="600.0" height="50.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="130.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">相同输入：State + Question + Options</text>
+<path d="M520 150 V168 H278 V184" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m215N)"/>
+<rect x="64.0" y="188.0" width="428.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="278.0" y="216.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Teacher Model（教师模型）</text>
+<rect x="64.0" y="246.0" width="428.0" height="128.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.3" rx="6"/>
+<path d="M92.0 344.0 L464.0 344.0" fill="none" stroke="#172B3A" stroke-width="1.4" opacity="1"/>
+<rect x="110.6" y="340.1" width="55.8" height="3.9" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="138.5" y="333.1" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">5%</text>
+<text x="138.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">A</text>
+<rect x="203.6" y="281.6" width="55.8" height="62.4" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="231.5" y="274.6" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">80%</text>
+<text x="231.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">B</text>
+<rect x="296.6" y="336.2" width="55.8" height="7.8" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="324.5" y="329.2" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">10%</text>
+<text x="324.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">C</text>
+<rect x="389.6" y="340.1" width="55.8" height="3.9" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="417.5" y="333.1" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">5%</text>
+<text x="417.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">D</text>
+<path d="M278 374 V392 H520 V406" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m215N)"/>
+<path d="M520 150 V168 H762 V184" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m215O)"/>
+<rect x="548.0" y="188.0" width="428.0" height="46.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="762.0" y="216.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Student Model（学生模型）</text>
+<rect x="548.0" y="246.0" width="428.0" height="128.0" fill="#172B3A" fill-opacity="0.04" stroke="#56616C" stroke-width="1" stroke-opacity="0.3" rx="6"/>
+<path d="M576.0 344.0 L948.0 344.0" fill="none" stroke="#172B3A" stroke-width="1.4" opacity="1"/>
+<rect x="594.6" y="328.4" width="55.8" height="15.6" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="622.5" y="321.4" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">20%</text>
+<text x="622.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">A</text>
+<rect x="687.6" y="308.9" width="55.8" height="35.1" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="715.5" y="301.9" font-size="13" fill="#D96C37" font-weight="700" text-anchor="middle">45%</text>
+<text x="715.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">B</text>
+<rect x="780.6" y="324.5" width="55.8" height="19.5" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="808.5" y="317.5" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">25%</text>
+<text x="808.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">C</text>
+<rect x="873.6" y="336.2" width="55.8" height="7.8" fill="#172B3A" fill-opacity="0.72" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="901.5" y="329.2" font-size="13" fill="#172B3A" font-weight="700" text-anchor="middle">10%</text>
+<text x="901.5" y="364.0" font-size="13.5" fill="#56616C" font-weight="600" text-anchor="middle">D</text>
+<path d="M762 374 V392 H520 V406" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m215O)"/>
+<rect x="220.0" y="410.0" width="600.0" height="48.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="439.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">KL 散度损失 → 反向传播更新学生参数</text>
+<path d="M40 460 L1000 460" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="496" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">学生模型通过最小化 KL 散度拟合教师完整概率分布；但教师自身的正确性仍须独立验证。</text>
+<text x="1000" y="496" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

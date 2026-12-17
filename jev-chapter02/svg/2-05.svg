@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="690" viewBox="0 0 1040 690" role="img" aria-label="决策请求的完整转换链路" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>决策请求的完整转换链路</title>
+<defs><marker id="m205O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m205N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m205G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="690" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–05</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">决策请求的完整转换链路</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">协议转换流程图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="150.0" y="104.0" width="740.0" height="64.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="126.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">业务层 JSON</text>
+<text x="520.0" y="152.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">State + Questions</text>
+<path d="M520.0 168.0 L520.0 189.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m205N)"/>
+<rect x="150.0" y="192.0" width="740.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="214.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Schema</text>
+<text x="520.0" y="240.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">验证类型、候选项与评分标准</text>
+<path d="M520.0 256.0 L520.0 277.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m205N)"/>
+<rect x="150.0" y="280.0" width="740.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="302.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Decision Template</text>
+<text x="520.0" y="328.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">将结构化任务序列化</text>
+<path d="M520.0 344.0 L520.0 365.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m205N)"/>
+<rect x="150.0" y="368.0" width="740.0" height="64.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="390.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Tokenizer</text>
+<text x="520.0" y="416.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">Token IDs、Mask、读取位置</text>
+<path d="M520.0 432.0 L520.0 453.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m205N)"/>
+<rect x="150.0" y="456.0" width="740.0" height="64.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="478.4" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">模型计算</text>
+<text x="520.0" y="504.9" font-size="14" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">隐藏状态 + 决策头</text>
+<path d="M520.0 520.0 L520.0 541.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m205O)"/>
+<rect x="150.0" y="544.0" width="740.0" height="64.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="566.4" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">Answer Parser</text>
+<text x="520.0" y="592.9" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">恢复业务字段、选项与概率</text>
+<path d="M40 630 L1000 630" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="666" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">业务 JSON 经 Schema 校验、Template 序列化与 Tokenizer 编码后进入模型，再由 Parser 还原字段与概率。</text>
+<text x="1000" y="666" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

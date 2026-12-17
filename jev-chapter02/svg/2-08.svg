@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="400" viewBox="0 0 1040 400" role="img" aria-label="24 个决策槽位的分区结构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>24 个决策槽位的分区结构</title>
+<defs><marker id="m208O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m208N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m208G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="400" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–08</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">24 个决策槽位的分区结构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">槽位分区图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="46.0" y="143.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">Noul（2 槽）</text>
+<rect x="216.0" y="114.0" width="42.0" height="42.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="237.0" y="141.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">0</text>
+<rect x="264.0" y="114.0" width="42.0" height="42.0" fill="#172B3A" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="285.0" y="141.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">1</text>
+<text x="46.0" y="217.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">Score（6 槽）</text>
+<rect x="216.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="237.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">2</text>
+<rect x="264.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="285.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">3</text>
+<rect x="312.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="333.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">4</text>
+<rect x="360.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="381.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">5</text>
+<rect x="408.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="429.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">6</text>
+<rect x="456.0" y="188.0" width="42.0" height="42.0" fill="#56616C" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="477.0" y="215.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">7</text>
+<text x="46.0" y="291.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="start">Choice（16 槽）</text>
+<rect x="216.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="237.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">8</text>
+<rect x="264.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="285.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">9</text>
+<rect x="312.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="333.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">10</text>
+<rect x="360.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="381.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">11</text>
+<rect x="408.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="429.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">12</text>
+<rect x="456.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="477.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">13</text>
+<rect x="504.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="525.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">14</text>
+<rect x="552.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="573.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">15</text>
+<rect x="600.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="621.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">16</text>
+<rect x="648.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="669.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">17</text>
+<rect x="696.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="717.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">18</text>
+<rect x="744.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="765.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">19</text>
+<rect x="792.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="813.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">20</text>
+<rect x="840.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="861.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">21</text>
+<rect x="888.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="909.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">22</text>
+<rect x="936.0" y="262.0" width="42.0" height="42.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="5"/>
+<text x="957.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="700" text-anchor="middle">23</text>
+<path d="M40 340 L1000 340" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="376" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">同一 24 槽位决策头按任务类型划分区间，仅对当前任务的有效槽位（Active Slots）做归一化。</text>
+<text x="1000" y="376" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

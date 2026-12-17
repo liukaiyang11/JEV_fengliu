@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img" aria-label="固定类别与动态候选槽位" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>固定类别与动态候选槽位</title>
+<defs><marker id="m209O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m209N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m209G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="460" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–09</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">固定类别与动态候选槽位</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">机制对比图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<text x="46.0" y="120.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">固定分类器（训练时写死语义）</text>
+<rect x="46.0" y="130.0" width="300.0" height="50.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="160.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">0 · 销售</text>
+<rect x="370.0" y="130.0" width="300.0" height="50.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="160.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">1 · 财务</text>
+<rect x="694.0" y="130.0" width="300.0" height="50.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="844.0" y="160.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">2 · 技术</text>
+<text x="46.0" y="218.0" font-size="15" fill="#172B3A" font-weight="700" text-anchor="start">请求一：部门路由（运行时定义）</text>
+<rect x="46.0" y="228.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="196.0" y="258.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">A · 销售</text>
+<rect x="370.0" y="228.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="520.0" y="258.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">B · 财务</text>
+<rect x="694.0" y="228.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="844.0" y="258.6" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">C · 技术</text>
+<text x="46.0" y="316.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="start">请求二：工具选择（运行时重定义）</text>
+<rect x="46.0" y="326.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="196.0" y="356.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">A · 创建订单</text>
+<rect x="370.0" y="326.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="356.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">B · 查询库存</text>
+<rect x="694.0" y="326.0" width="300.0" height="50.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="844.0" y="356.6" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">C · 申请退款</text>
+<path d="M40 400 L1000 400" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="436" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">动态槽位不绑定永久业务标签，同一 A / B / C 槽位在不同请求中可映射为完全不同的业务含义。</text>
+<text x="1000" y="436" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

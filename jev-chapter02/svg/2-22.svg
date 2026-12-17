@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-label="多模态决策模型的通用架构" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多模态决策模型的通用架构</title>
+<defs><marker id="m222O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m222N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m222G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–22</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">多模态决策模型的通用架构</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">多模态架构图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="100.0" width="420.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="274.0" y="117.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">文本输入</text>
+<text x="274.0" y="144.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">任务描述、候选动作、约束</text>
+<rect x="556.0" y="100.0" width="420.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="766.0" y="117.8" font-size="17" fill="#172B3A" font-weight="650" text-anchor="middle">图像输入</text>
+<text x="766.0" y="144.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">网页截图、界面与环境信息</text>
+<path d="M274.0 154.0 L274.0 178.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m222N)"/>
+<path d="M766.0 154.0 L766.0 178.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m222N)"/>
+<rect x="64.0" y="182.0" width="420.0" height="50.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="274.0" y="212.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Text Tokenizer（文本分词）</text>
+<rect x="556.0" y="182.0" width="420.0" height="50.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="766.0" y="212.4" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">Vision Encoder（视觉编码器）</text>
+<path d="M274 232 V252 H520 V268" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m222N)"/>
+<path d="M766 232 V252 H520 V268" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m222N)"/>
+<rect x="200.0" y="272.0" width="640.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="304.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Multimodal Backbone（多模态语义融合）</text>
+<path d="M520.0 326.0 L520.0 350.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m222O)"/>
+<rect x="260.0" y="354.0" width="520.0" height="48.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="383.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">Decision Head（类型化决策输出头）</text>
+<path d="M520 402 V418 H204 V432" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m222O)"/>
+<rect x="64.0" y="436.0" width="280.0" height="42.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="204.0" y="462.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">界面状态判断</text>
+<path d="M520 402 V418 H520 V432" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m222O)"/>
+<rect x="380.0" y="436.0" width="280.0" height="42.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="520.0" y="462.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">候选动作选择</text>
+<path d="M520 402 V418 H836 V432" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m222O)"/>
+<rect x="696.0" y="436.0" width="280.0" height="42.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="5"/>
+<text x="836.0" y="462.3" font-size="15.5" fill="#172B3A" font-weight="650" text-anchor="middle">执行结果验证</text>
+<path d="M40 480 L1000 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">文本与视觉信号经融合主干后统一送入 Decision Head，输出受约束的界面状态与动作判断。</text>
+<text x="1000" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

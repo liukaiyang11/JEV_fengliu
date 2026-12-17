@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-label="正确类别概率与交叉熵损失的关系" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>正确类别概率与交叉熵损失的关系</title>
+<defs><marker id="m217O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m217N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m217G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="540" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–17</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">正确类别概率与交叉熵损失的关系</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">损失曲线图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M118.0 428.0 L958.0 428.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="433.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="end">0</text>
+<path d="M118.0 350.5 L958.0 350.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="355.5" font-size="14" fill="#56616C" font-weight="500" text-anchor="end">1</text>
+<path d="M118.0 273.0 L958.0 273.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="278.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="end">2</text>
+<path d="M118.0 195.5 L958.0 195.5" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="200.5" font-size="14" fill="#56616C" font-weight="500" text-anchor="end">3</text>
+<path d="M118.0 118.0 L958.0 118.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="123.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="end">4</text>
+<path d="M118 118 V428 H958" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<path d="M134.8 124.8 L143.2 156.2 L151.6 178.5 L160.0 195.8 L168.4 210.0 L176.8 221.9 L185.2 232.3 L193.6 241.4 L202.0 249.5 L210.4 256.9 L218.8 263.7 L227.2 269.9 L235.6 275.6 L244.0 281.0 L252.4 286.0 L260.8 290.7 L269.2 295.1 L277.6 299.3 L286.0 303.3 L294.4 307.0 L302.8 310.7 L311.2 314.1 L319.6 317.4 L328.0 320.6 L336.4 323.6 L344.8 326.5 L353.2 329.3 L361.6 332.1 L370.0 334.7 L378.4 337.2 L386.8 339.7 L395.2 342.1 L403.6 344.4 L412.0 346.6 L420.4 348.8 L428.8 350.9 L437.2 353.0 L445.6 355.0 L454.0 357.0 L462.4 358.9 L470.8 360.8 L479.2 362.6 L487.6 364.4 L496.0 366.1 L504.4 367.8 L512.8 369.5 L521.2 371.1 L529.6 372.7 L538.0 374.3 L546.4 375.8 L554.8 377.3 L563.2 378.8 L571.6 380.2 L580.0 381.7 L588.4 383.1 L596.8 384.4 L605.2 385.8 L613.6 387.1 L622.0 388.4 L630.4 389.7 L638.8 391.0 L647.2 392.2 L655.6 393.4 L664.0 394.6 L672.4 395.8 L680.8 397.0 L689.2 398.1 L697.6 399.2 L706.0 400.4 L714.4 401.5 L722.8 402.5 L731.2 403.6 L739.6 404.7 L748.0 405.7 L756.4 406.7 L764.8 407.7 L773.2 408.7 L781.6 409.7 L790.0 410.7 L798.4 411.7 L806.8 412.6 L815.2 413.6 L823.6 414.5 L832.0 415.4 L840.4 416.3 L848.8 417.2 L857.2 418.1 L865.6 419.0 L874.0 419.8 L882.4 420.7 L890.8 421.5 L899.2 422.4 L907.6 423.2 L916.0 424.0 L924.4 424.8 L932.8 425.6 L941.2 426.4 L949.6 427.2 L958.0 428.0" fill="none" stroke="#172B3A" stroke-width="3.2" opacity="1"/>
+<circle cx="496.0" cy="366.1" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.8"/>
+<text x="508.0" y="350.1" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="start">p = 0.45  ·  L = 0.799</text>
+<circle cx="874.0" cy="419.8" r="6.5" fill="#D96C37" fill-opacity="1" stroke="#F5F4EF" stroke-width="1.8"/>
+<text x="864.0" y="395.8" font-size="14.5" fill="#D96C37" font-weight="700" text-anchor="end">p = 0.90  ·  L = 0.105</text>
+<text x="118.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">0.0</text>
+<text x="286.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">0.2</text>
+<text x="454.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">0.4</text>
+<text x="622.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">0.6</text>
+<text x="790.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">0.8</text>
+<text x="958.0" y="452.0" font-size="14" fill="#56616C" font-weight="500" text-anchor="middle">1.0</text>
+<text x="538.0" y="480.0" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">正确类别的预测概率 p</text>
+<text transform="translate(56 273.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="650" fill="#172B3A">交叉熵损失 L = −log(p)</text>
+<path d="M40 480 L1000 480" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="516" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">L = −log(p)：正确类别预测概率越低，惩罚呈指数级陡增；p = 0.90 时损失仅 0.105。</text>
+<text x="1000" y="516" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

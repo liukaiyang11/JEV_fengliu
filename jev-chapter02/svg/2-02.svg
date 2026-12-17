@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500" role="img" aria-label="自然语言如何变成隐藏状态矩阵" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>自然语言如何变成隐藏状态矩阵</title>
+<defs><marker id="m202O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m202N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m202G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="500" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–02</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">自然语言如何变成隐藏状态矩阵</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">表示计算图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="104.0" width="152.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="140.0" y="132.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">课程</text>
+<path d="M140.0 150.0 L140.0 172.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="76.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="92.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="108.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="124.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="140.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="156.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="172.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="188.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M140.0 208.0 L140.0 236.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="252.0" y="104.0" width="152.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="328.0" y="132.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">价格</text>
+<path d="M328.0 150.0 L328.0 172.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="264.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="280.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="296.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="312.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="328.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="344.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="360.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="376.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M328.0 208.0 L328.0 236.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="440.0" y="104.0" width="152.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="516.0" y="132.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">有点贵</text>
+<path d="M516.0 150.0 L516.0 172.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="452.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="468.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="484.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="500.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="516.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="532.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="548.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="564.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M516.0 208.0 L516.0 236.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="628.0" y="104.0" width="152.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="704.0" y="132.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">下周</text>
+<path d="M704.0 150.0 L704.0 172.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="640.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="656.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="672.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="688.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="704.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="720.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="736.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="752.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M704.0 208.0 L704.0 236.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="816.0" y="104.0" width="152.0" height="46.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="5"/>
+<text x="892.0" y="132.8" font-size="17" fill="#F5F4EF" font-weight="650" text-anchor="middle">联系</text>
+<path d="M892.0 150.0 L892.0 172.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="828.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="844.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="860.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="876.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="892.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="908.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="924.0" y="176.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="940.0" y="176.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<path d="M892.0 208.0 L892.0 236.0" fill="none" stroke="#172B3A" stroke-width="1.8" opacity="1" marker-end="url(#m202N)"/>
+<rect x="64.0" y="240.0" width="904.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="516.0" y="261.3" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">Transformer 主干网络</text>
+<text x="516.0" y="289.0" font-size="14.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Attention（自注意力机制） + FFN（前馈神经网络）</text>
+<path d="M140.0 302.0 L140.0 330.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m202O)"/>
+<rect x="76.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="92.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="108.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="124.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="140.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="156.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="172.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="188.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="140.0" y="388.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">h1</text>
+<path d="M328.0 302.0 L328.0 330.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m202O)"/>
+<rect x="264.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="280.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="296.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="312.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="328.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="344.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="360.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="376.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="328.0" y="388.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">h2</text>
+<path d="M516.0 302.0 L516.0 330.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m202O)"/>
+<rect x="452.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="468.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="484.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="500.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="516.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="532.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="548.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="564.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="516.0" y="388.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">h3</text>
+<path d="M704.0 302.0 L704.0 330.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m202O)"/>
+<rect x="640.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="656.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="672.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="688.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="704.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="720.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="736.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="752.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="704.0" y="388.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">h4</text>
+<path d="M892.0 302.0 L892.0 330.0" fill="none" stroke="#D96C37" stroke-width="1.8" opacity="1" marker-end="url(#m202O)"/>
+<rect x="828.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="844.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="860.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="876.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="892.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.22" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="908.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.52" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="924.0" y="334.0" width="13.0" height="30.0" fill="#D96C37" fill-opacity="1.0" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="940.0" y="334.0" width="13.0" height="30.0" fill="#172B3A" fill-opacity="0.35" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="892.0" y="388.0" font-size="15.5" fill="#172B3A" font-weight="700" text-anchor="middle">h5</text>
+<text x="520.0" y="418.0" font-size="15" fill="#D96C37" font-weight="700" text-anchor="middle">H：上下文化隐藏状态矩阵（L × d）· 词元与维度为教学简化示意</text>
+<path d="M40 440 L1000 440" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="476" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">输入词元经嵌入层与 Transformer 主干变换后，输出 L × d 上下文化隐藏状态矩阵 H。</text>
+<text x="1000" y="476" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

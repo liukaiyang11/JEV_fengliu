@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="可靠性图与置信度校准" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>可靠性图与置信度校准</title>
+<defs><marker id="m219O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m219N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m219G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="560" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–19</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">可靠性图与置信度校准</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">校准可靠性图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<path d="M118.0 440.0 L948.0 440.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="445.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">0%</text>
+<text x="118.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">0%</text>
+<path d="M118.0 374.8 L948.0 374.8" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="379.8" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">20%</text>
+<text x="284.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">20%</text>
+<path d="M118.0 309.6 L948.0 309.6" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="314.6" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">40%</text>
+<text x="450.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">40%</text>
+<path d="M118.0 244.4 L948.0 244.4" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="249.4" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">60%</text>
+<text x="616.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">60%</text>
+<path d="M118.0 179.2 L948.0 179.2" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="184.2" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">80%</text>
+<text x="782.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">80%</text>
+<path d="M118.0 114.0 L948.0 114.0" fill="none" stroke="#56616C" stroke-width="1" opacity="0.22"/>
+<text x="104.0" y="119.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="end">100%</text>
+<text x="948.0" y="464.0" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">100%</text>
+<path d="M118 114 V440 H948" fill="none" stroke="#172B3A" stroke-width="2" opacity="1"/>
+<path d="M118.0 440.0 L948.0 114.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="6 5"/>
+<rect x="552.5" y="277.0" width="44.0" height="163.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="552.5" y="260.7" width="44.0" height="16.3" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="635.5" y="244.4" width="44.0" height="195.6" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="635.5" y="228.1" width="44.0" height="16.3" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="718.5" y="224.8" width="44.0" height="215.2" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="718.5" y="195.5" width="44.0" height="29.3" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="801.5" y="202.0" width="44.0" height="238.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="801.5" y="162.9" width="44.0" height="39.1" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="884.5" y="166.2" width="44.0" height="273.8" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<rect x="884.5" y="130.3" width="44.0" height="35.9" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="533.0" y="492.0" font-size="16" fill="#172B3A" font-weight="650" text-anchor="middle">平均预测置信度</text>
+<text transform="translate(56 277.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="650" fill="#172B3A">实际正确率</text>
+<rect x="180.0" y="130.0" width="16.0" height="16.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="204.0" y="144.0" font-size="14" fill="#172B3A" font-weight="600" text-anchor="start">实际正确率</text>
+<rect x="320.0" y="130.0" width="16.0" height="16.0" fill="#D96C37" fill-opacity="0.85" stroke="none" stroke-width="1.5" rx="2"/>
+<text x="344.0" y="144.0" font-size="14" fill="#D96C37" font-weight="600" text-anchor="start">校准偏差（Gap）</text>
+<path d="M490.0 138.0 L524.0 138.0" fill="none" stroke="#56616C" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<text x="532.0" y="144.0" font-size="14" fill="#56616C" font-weight="600" text-anchor="start">理想对角线</text>
+<path d="M40 500 L1000 500" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="536" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">人工构造 1000 条样本（ECE = 9.7%）：橙色缺口直观显示模型在各置信区间的过度自信偏差。</text>
+<text x="1000" y="536" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

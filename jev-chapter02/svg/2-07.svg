@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440" role="img" aria-label="隐藏状态到候选动作概率的计算" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>隐藏状态到候选动作概率的计算</title>
+<defs><marker id="m207O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m207N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m207G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="440" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–07</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">隐藏状态到候选动作概率的计算</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">矩阵计算示意图</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="64.0" y="114.0" width="148.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="138.0" y="146.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">0.8</text>
+<rect x="64.0" y="196.0" width="148.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="138.0" y="228.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">0.6</text>
+<rect x="64.0" y="278.0" width="148.0" height="52.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="138.0" y="310.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">0.9</text>
+<rect x="442.0" y="114.0" width="148.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="516.0" y="146.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">0.35</text>
+<rect x="442.0" y="196.0" width="148.0" height="52.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="516.0" y="228.1" font-size="18" fill="#F5F4EF" font-weight="650" text-anchor="middle">1.52</text>
+<rect x="442.0" y="278.0" width="148.0" height="52.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="516.0" y="310.1" font-size="18" fill="#172B3A" font-weight="650" text-anchor="middle">-0.05</text>
+<path d="M212.0 140.0 L442.0 140.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M212.0 140.0 L442.0 222.0" fill="none" stroke="#D96C37" stroke-width="1.4" opacity="0.65"/>
+<path d="M212.0 140.0 L442.0 304.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M212.0 222.0 L442.0 140.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M212.0 222.0 L442.0 222.0" fill="none" stroke="#D96C37" stroke-width="1.4" opacity="0.65"/>
+<path d="M212.0 222.0 L442.0 304.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M212.0 304.0 L442.0 140.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M212.0 304.0 L442.0 222.0" fill="none" stroke="#D96C37" stroke-width="1.4" opacity="0.65"/>
+<path d="M212.0 304.0 L442.0 304.0" fill="none" stroke="#56616C" stroke-width="1.1" opacity="0.35"/>
+<path d="M590.0 140.0 L672.0 140.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m207N)"/>
+<rect x="684.0" y="128.0" width="230.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="684.0" y="128.0" width="47.0" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="978.0" y="146.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">20.4%</text>
+<path d="M590.0 222.0 L672.0 222.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m207O)"/>
+<rect x="684.0" y="210.0" width="230.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="684.0" y="210.0" width="151.5" height="24.0" fill="#D96C37" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="978.0" y="228.0" font-size="16" fill="#D96C37" font-weight="700" text-anchor="end">65.9%</text>
+<path d="M590.0 304.0 L672.0 304.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m207N)"/>
+<rect x="684.0" y="292.0" width="230.0" height="24.0" fill="#172B3A" fill-opacity="0.07" stroke="none" stroke-width="1.5" rx="4"/>
+<rect x="684.0" y="292.0" width="31.5" height="24.0" fill="#172B3A" fill-opacity="1" stroke="none" stroke-width="1.5" rx="4"/>
+<text x="978.0" y="310.0" font-size="16" fill="#172B3A" font-weight="700" text-anchor="end">13.7%</text>
+<text x="138.0" y="366.0" font-size="15" fill="#56616C" font-weight="650" text-anchor="middle">Hidden State（隐藏状态）</text>
+<text x="516.0" y="366.0" font-size="15" fill="#56616C" font-weight="650" text-anchor="middle">Logits（线性评分）</text>
+<text x="810.0" y="366.0" font-size="15" fill="#56616C" font-weight="650" text-anchor="middle">Softmax（归一化概率）</text>
+<path d="M40 380 L1000 380" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="416" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">三维教学示例：隐藏状态经线性投影得 Logits，再经 Softmax 归一化为候选动作概率分布。</text>
+<text x="1000" y="416" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="820" viewBox="0 0 1060 820" role="img" aria-label="JEV 类决策模型完整技术全景图" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>JEV 类决策模型完整技术全景图</title>
+<defs><marker id="m226O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m226N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m226G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1060" height="820" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–26</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">JEV 类决策模型完整技术全景图</text>
+<text x="1020" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">技术全景架构图</text>
+<path d="M40 80 L1020 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="130.0" y="100.0" width="800.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="117.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">01 · 业务输入层</text>
+<text x="530.0" y="143.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">State + Questions + Criteria</text>
+<path d="M530.0 154.0 L530.0 172.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="174.0" width="800.0" height="54.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="191.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">02 · 输入协议层</text>
+<text x="530.0" y="217.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Schema / Template / Tokenizer</text>
+<path d="M530.0 228.0 L530.0 246.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="248.0" width="800.0" height="54.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="265.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">03 · 模型主干层</text>
+<text x="530.0" y="291.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">Pretrained Transformer / Dense / MoE + LoRA</text>
+<path d="M530 302 V318 H320 V332" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m226O)"/>
+<path d="M530 302 V318 H740 V332" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="336.0" width="380.0" height="62.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="320.0" y="357.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">04A · Decision Head</text>
+<text x="320.0" y="383.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">直接决策 / Softcap / Softmax</text>
+<rect x="550.0" y="336.0" width="380.0" height="62.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="740.0" y="357.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">04B · LM Head</text>
+<text x="740.0" y="383.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">自回归推理 / 复杂任务</text>
+<path d="M320 398 V414 H530 V428" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m226O)"/>
+<path d="M740 398 V414 H530 V428" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="432.0" width="800.0" height="58.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="451.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">05 · 概率与策略层</text>
+<text x="530.0" y="477.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Calibration / Threshold / Risk</text>
+<path d="M530.0 490.0 L530.0 510.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="512.0" width="800.0" height="58.0" fill="#172B3A" fill-opacity="0.06" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="531.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">06 · 类型化输出</text>
+<text x="530.0" y="557.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Choice / Score / Noul / 可选 Locate</text>
+<path d="M530.0 570.0 L530.0 590.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="592.0" width="800.0" height="58.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="611.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">07 · Agent Harness</text>
+<text x="530.0" y="637.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">工具、权限、执行、审计、反馈</text>
+<path d="M530.0 650.0 L530.0 670.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m226N)"/>
+<rect x="130.0" y="672.0" width="800.0" height="58.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="530.0" y="691.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">08 · 训练迭代闭环</text>
+<text x="530.0" y="717.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">真实业务数据 + Teacher + CE / KL / RPS</text>
+<path d="M130 701 H56 V275 H126" fill="none" stroke="#D96C37" stroke-width="2.4" opacity="1" marker-end="url(#m226O)"/>
+<text transform="translate(42 488) rotate(-90)" text-anchor="middle" font-size="14.5" font-weight="700" fill="#D96C37">反馈数据持续更新主干适配器及决策头</text>
+<path d="M40 760 L1020 760" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="796" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">研究参考架构：双模式、MoE、多模态及 Locate 均为可选能力，由业务数据形成训练闭环。</text>
+<text x="1020" y="796" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>

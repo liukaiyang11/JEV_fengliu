@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" role="img" aria-label="多问题决策的三种计算策略" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>多问题决策的三种计算策略</title>
+<defs><marker id="m212O" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#D96C37"/></marker><marker id="m212N" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#172B3A"/></marker><marker id="m212G" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L11 6L0 11Z" fill="#56616C"/></marker></defs>
+<rect x="0" y="0" width="1040" height="470" fill="#F5F4EF"/>
+<rect x="40" y="28" width="7" height="31" fill="#D96C37"/>
+<text x="60" y="52" font-size="23" fill="#172B3A" font-weight="700" text-anchor="start">2–12</text>
+<text x="142" y="53" font-size="25" fill="#172B3A" font-weight="650" text-anchor="start">多问题决策的三种计算策略</text>
+<text x="1000" y="50" font-size="16" fill="#56616C" font-weight="500" text-anchor="end">计算策略对比</text>
+<path d="M40 80 L1000 80" fill="none" stroke="#172B3A" stroke-width="1.5" opacity="0.42"/>
+<rect x="46.0" y="96.0" width="298.7" height="34.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.2" rx="4"/>
+<text x="195.3" y="118.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="middle">A · 串行（多次前向）</text>
+<rect x="46.0" y="142.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="195.3" y="165.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">State + Q1</text>
+<text x="195.3" y="191.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Forward 1</text>
+<path d="M195.3 208.0 L195.3 229.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m212N)"/>
+<rect x="46.0" y="232.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="195.3" y="255.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">State + Q2</text>
+<text x="195.3" y="281.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Forward 2</text>
+<path d="M195.3 298.0 L195.3 319.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m212N)"/>
+<rect x="46.0" y="322.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="195.3" y="345.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">State + Q3</text>
+<text x="195.3" y="371.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Forward 3</text>
+<rect x="370.7" y="96.0" width="298.7" height="34.0" fill="#172B3A" fill-opacity="0.07" stroke="#172B3A" stroke-width="1.2" rx="4"/>
+<text x="520.0" y="118.0" font-size="16.5" fill="#172B3A" font-weight="700" text-anchor="middle">B · 批量（Batch 并行）</text>
+<rect x="370.7" y="142.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="165.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">3 个独立序列</text>
+<text x="520.0" y="191.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">State + Q1 / Q2 / Q3</text>
+<path d="M520.0 208.0 L520.0 229.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m212N)"/>
+<rect x="370.7" y="232.0" width="298.7" height="66.0" fill="#172B3A" fill-opacity="1" stroke="#172B3A" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="255.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Batch Forward</text>
+<text x="520.0" y="281.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">批次并行计算</text>
+<path d="M520.0 298.0 L520.0 319.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m212N)"/>
+<rect x="370.7" y="322.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="520.0" y="345.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">3 组结果</text>
+<text x="520.0" y="371.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">分别恢复业务输出</text>
+<rect x="695.3" y="96.0" width="298.7" height="34.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.2" rx="4"/>
+<text x="844.7" y="118.0" font-size="16.5" fill="#D96C37" font-weight="700" text-anchor="middle">C · 联合（共享序列）</text>
+<rect x="695.3" y="142.0" width="298.7" height="66.0" fill="#F5F4EF" fill-opacity="1" stroke="#56616C" stroke-width="1.5" rx="6"/>
+<text x="844.7" y="165.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">1 条共享序列</text>
+<text x="844.7" y="191.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">State + Q1 + Q2 + Q3</text>
+<path d="M844.7 208.0 L844.7 229.0" fill="none" stroke="#172B3A" stroke-width="2" opacity="1" marker-end="url(#m212N)"/>
+<rect x="695.3" y="232.0" width="298.7" height="66.0" fill="#D96C37" fill-opacity="1" stroke="#D96C37" stroke-width="1.5" rx="6"/>
+<text x="844.7" y="255.7" font-size="16.5" fill="#F5F4EF" font-weight="650" text-anchor="middle">Joint Forward</text>
+<text x="844.7" y="281.5" font-size="13.5" fill="#F5F4EF" font-weight="500" text-anchor="middle" opacity="0.92">单次联合前向传播</text>
+<path d="M844.7 298.0 L844.7 319.0" fill="none" stroke="#D96C37" stroke-width="2" opacity="1" marker-end="url(#m212O)"/>
+<rect x="695.3" y="322.0" width="298.7" height="66.0" fill="#D96C37" fill-opacity="0.1" stroke="#D96C37" stroke-width="1.8" rx="6"/>
+<text x="844.7" y="345.7" font-size="16.5" fill="#172B3A" font-weight="650" text-anchor="middle">多个读取位置</text>
+<text x="844.7" y="371.5" font-size="13.5" fill="#56616C" font-weight="500" text-anchor="middle">Answer 1 / 2 / 3</text>
+<path d="M40 410 L1000 410" fill="none" stroke="#172B3A" stroke-width="1" opacity="0.30"/>
+<text x="40" y="446" font-size="15.5" fill="#56616C" font-weight="500" text-anchor="start">单次 API 请求多问题 ≠ 单批次并行 ≠ 单次联合前向传播；联合序列还需防范问题间干扰。</text>
+<text x="1000" y="446" font-size="15.5" fill="#172B3A" font-weight="600" text-anchor="end">风柳骑士  /  AI 决策模型深度研究</text>
+</svg>
