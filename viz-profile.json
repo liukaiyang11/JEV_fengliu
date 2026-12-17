@@ -12,6 +12,11 @@
     "quiz": true,
     "lab": true
   },
+  "analytics": {
+    "vercount": true,
+    "goatcounter_code": "",
+    "cloudflare_beacon_token": ""
+  },
   "chapters": [
     { "num": "01", "label": "认知" },
     { "num": "02", "label": "原理" },

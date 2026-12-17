@@ -813,6 +813,18 @@ function initFromHash(){
     }
     book_ld_json = json.dumps(book_ld, ensure_ascii=False).replace("</", "<\\/")
 
+    analytics_cfg = PROFILE.get("analytics") or {}
+    analytics_scripts = []
+    if analytics_cfg.get("vercount", True):
+        analytics_scripts.append('<script defer src="https://events.vercount.one/js"></script>')
+    if analytics_cfg.get("goatcounter_code"):
+        gc = E(analytics_cfg["goatcounter_code"].strip())
+        analytics_scripts.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
+    if analytics_cfg.get("cloudflare_beacon_token"):
+        cf = E(analytics_cfg["cloudflare_beacon_token"].strip())
+        analytics_scripts.append(f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{cf}"}}\'></script>')
+    analytics_head_html = "\n".join(analytics_scripts)
+
     footer_ch_lis = "\n".join(
         f'        <li><a href="{ch["dir"]}/">{ch["num"]} {E(ch["short"])}</a></li>' for ch in CHAPTERS
     )
@@ -843,6 +855,7 @@ function initFromHash(){
 <meta name="twitter:description" content="{E(site_desc)}">
 <meta name="twitter:image" content="{SITE_URL}/og-cover.svg">
 <script type="application/ld+json">{book_ld_json}</script>
+{analytics_head_html}
 <script>
 try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch{{}}
 </script>
@@ -935,7 +948,7 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
   </div>
   <div class="footer-bottom">
     <span>© 2026 风柳骑士 · Knowledge Visualization · 完全开放知识可视化项目</span>
-    <span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
+    <span><span id="busuanzi_container_site_uv" style="display:none">访客 <b id="busuanzi_value_site_uv">-</b> · 阅读 <b id="busuanzi_value_site_pv">-</b> · </span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
   </div>
 </footer>
 
@@ -988,7 +1001,7 @@ initFromHash();
 
     # === SEO & GEO Artifacts + Standalone Chapter Enhancements ===
     generate_seo_geo_artifacts(today, site_desc)
-    enhance_standalone_chapters(today, base_css)
+    enhance_standalone_chapters(today, base_css, analytics_scripts)
 
 
 def generate_seo_geo_artifacts(today: str, site_desc: str):
@@ -1121,8 +1134,8 @@ Sitemap: {SITE_URL}/sitemap.xml
     print(f"Generated SEO & GEO files: og-cover.svg, robots.txt, sitemap.xml ({len(urls)} URLs), llms.txt, llms-full.txt ({len(llms_full)/1024:.1f} KB)")
 
 
-def enhance_standalone_chapters(today: str, base_css: str):
-    """Idempotently inject SEO/GEO head tags, JSON-LD (TechArticle + FAQPage), dark theme, and home link into standalone chapter HTMLs."""
+def enhance_standalone_chapters(today: str, base_css: str, analytics_scripts=None):
+    """Idempotently inject SEO/GEO head tags, JSON-LD (TechArticle + FAQPage), dark theme, analytics, and home link into standalone chapter HTMLs."""
     # Extract dark theme rules from base_css
     dark_css_lines = [line for line in base_css.splitlines() if line.startswith('html[data-theme="dark"]') or line.startswith('body,header,aside')]
     dark_css = "\n".join(dark_css_lines) + """
@@ -1250,6 +1263,7 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
 <meta data-seo-geo="1" name="twitter:description" content="{E(ch['desc'])}">
 <meta data-seo-geo="1" name="twitter:image" content="{SITE_URL}/og-cover.svg">
 <script data-seo-geo="1" type="application/ld+json">{ld_json}</script>
+{chr(10).join(s.replace("<script ", '<script data-seo-geo="1" ', 1) for s in (analytics_scripts or []))}
 <script data-seo-geo="1">{theme_init_js}</script>
 <style data-seo-geo="1">{dark_css}</style>
 """
