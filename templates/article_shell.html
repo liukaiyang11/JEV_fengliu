@@ -12,11 +12,17 @@ html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dar
 html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
 html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
 html[data-theme="dark"] p code,html[data-theme="dark"] li code,html[data-theme="dark"] td code{background:rgba(232,230,223,.09);color:#F3C6A5}
-html[data-theme="dark"] .code-dark{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
-html[data-theme="dark"] .code-dark .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
-html[data-theme="dark"] .code-dark .copy-btn{background:rgba(232,230,223,.09);color:#E8E6DF}
-html[data-theme="dark"] .code-dark .copy-btn:hover{background:var(--o);color:#0F141B}
+html[data-theme="dark"] .code-dark,html[data-theme="dark"] .code-box{background:#090D12;color:#E2E8F0;border:1px solid var(--line)}
+html[data-theme="dark"] .code-dark .code-head,html[data-theme="dark"] .code-box .code-head{background:#121923;border-bottom:1px solid var(--line);color:#98A4B3}
+html[data-theme="dark"] .code-box .code-lang{color:#0F141B}
+html[data-theme="dark"] .code-box .code-title{color:#E8E6DF}
+html[data-theme="dark"] .code-dark .copy-btn,html[data-theme="dark"] .code-box .code-copy{background:rgba(232,230,223,.09);color:#E8E6DF;border-color:rgba(232,230,223,.18)}
+html[data-theme="dark"] .code-dark .copy-btn:hover,html[data-theme="dark"] .code-box .code-copy:hover{background:var(--o);color:#0F141B;border-color:var(--o)}
 html[data-theme="dark"] .code-dark pre{color:#E2E8F0}
+html[data-theme="dark"] .code-box .code-ln{color:rgba(232,230,223,.38)}
+html[data-theme="dark"] .code-box .tk-ty{color:#F2F0E9;text-decoration-color:rgba(232,130,77,.55)}
+html[data-theme="dark"] .code-box .tk-str{color:rgba(232,230,223,.82)}
+html[data-theme="dark"] .code-box .tk-cmt{color:rgba(152,164,179,.75)}
 html[data-theme="dark"] .prompt-head{background:#1B2533;color:#F2F0E9;border-bottom:1px solid var(--line)}
 html[data-theme="dark"] .prompt-head span{color:#0F141B}
 html[data-theme="dark"] .decision{background:#16202C;color:#E8E6DF;border:1px solid var(--line);border-left:6px solid var(--o)}
@@ -104,17 +110,32 @@ th,td{text-align:left;border-bottom:1px solid var(--line);padding:12px 11px;word
 th{background:var(--n);color:var(--p);font-weight:550;white-space:nowrap}
 td:first-child{font-weight:600;min-width:108px}
 tr:nth-child(even){background:var(--wash)}
-/* Inline & Dark Code Blocks with Copy Button */
+/* Inline Code, Prompt Box, Scheme A (.code-box), and Legacy Dark Code (.code-dark) */
 p code,li code,td code{background:var(--wash);padding:2px 6px;border-radius:3px;font:14.5px ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--n)}
-.code-box,.prompt-box{border:1px solid var(--line);margin:24px 0 30px;background:var(--wash)}
+.prompt-box{border:1px solid var(--line);margin:24px 0 30px;background:var(--wash)}
+.prompt-head{display:flex;align-items:center;gap:12px;background:var(--n);color:var(--p);padding:10px 18px;font-size:15px}
+.prompt-head span{background:var(--o);padding:2px 8px;font-size:12.5px;font-weight:700;border-radius:3px}
+.prompt-box pre{margin:0;padding:18px 20px;overflow:auto;font:14px/1.72 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;color:var(--n)}
+.code-box{border:1px solid var(--n);border-radius:6px;overflow:hidden;margin:24px 0 30px;background:var(--n);color:var(--p)}
+.code-box .code-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px;background:var(--n);border-bottom:1px solid #F5F4EF26;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.code-meta{display:flex;align-items:center;gap:10px;min-width:0}
+.code-lang{background:var(--o);color:var(--p);padding:2px 8px;font:700 11.5px Arial;letter-spacing:1px;border-radius:3px;flex:none}
+.code-title{font-size:13.5px;font-weight:600;color:var(--p);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.code-copy{font:600 12.5px "PingFang SC","Microsoft YaHei",sans-serif;padding:4px 10px;border-radius:3px;background:#F5F4EF14;color:var(--p);border:1px solid #F5F4EF33;flex:none}
+.code-copy:hover{background:var(--o);border-color:var(--o)}
+.code-body{padding:12px 0;overflow:auto;font:13.5px/1.68 ui-monospace,"SF Mono",Menlo,Consolas,monospace;scrollbar-width:thin}
+.code-line{display:grid;grid-template-columns:42px minmax(0,1fr);padding:0 16px 0 0}
+.code-ln{text-align:right;padding-right:14px;user-select:none;font-size:12px;color:#F5F4EF66}
+.code-lc{white-space:pre}
+.code-box .tk-kw{color:var(--o);font-weight:700}
+.code-box .tk-ty{color:var(--p);font-weight:700;text-decoration:underline;text-decoration-color:#D96C3788;text-underline-offset:3px}
+.code-box .tk-str{color:#F5F4EFCC}
+.code-box .tk-cmt{color:#F5F4EF80;font-style:italic}
 .code-dark{position:relative;margin:24px 0 30px;background:var(--n);color:var(--p);border-radius:4px;overflow:hidden}
 .code-dark .code-head{display:flex;align-items:center;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #f5f4ef24;font:12px Arial;letter-spacing:1px;color:#f5f4efbb}
 .code-dark .copy-btn{background:#f5f4ef1a;color:var(--p);padding:3px 10px;border-radius:3px;font-size:12.5px}
 .code-dark .copy-btn:hover{background:var(--o)}
 .code-dark pre{margin:0;padding:16px 18px;overflow:auto;font:13.5px/1.68 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre;color:var(--p)}
-.prompt-head{display:flex;align-items:center;gap:12px;background:var(--n);color:var(--p);padding:10px 18px;font-size:15px}
-.prompt-head span{background:var(--o);padding:2px 8px;font-size:12.5px;font-weight:700;border-radius:3px}
-.prompt-box pre,.code-box pre{margin:0;padding:18px 20px;overflow:auto;font:14px/1.72 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;color:var(--n)}
 /* Math & MathML */
 .eq{display:flex;align-items:center;justify-content:center;gap:.55em;font-size:20px;line-height:1.5;background:var(--wash);padding:18px 12px;margin:18px 0;border-left:3px solid var(--n)}
 .fraction{display:inline-grid;text-align:center}
@@ -207,10 +228,10 @@ footer a{float:right;font-weight:600;border:0}
   .eq{font-size:16px}
 }
 @media print{
-  header,aside,.zoom,button:not(.view),.tbl:before,.copy-btn{display:none!important}
+  header,aside,.zoom,button:not(.view),.tbl:before,.copy-btn,.code-copy{display:none!important}
   .layout{display:block;width:100%}
   main{font-size:11pt}
-  .tool,.lab,.quiz{break-inside:avoid}
+  .tool,.lab,.quiz,.code-box{break-inside:avoid}
   h2,h3,h4{break-after:avoid}
   *{print-color-adjust:exact}
   table{min-width:0;font-size:10pt}
@@ -277,11 +298,32 @@ $('fit').onclick=()=>fit(false);
 $('actual').onclick=()=>fit(true);
 $('close').onclick=()=>light.close();
 
-// Dark Code Block Copy Buttons
-all('.code-dark .copy-btn').forEach(btn=>btn.onclick=async()=>{
-  const code=btn.closest('.code-dark').querySelector('pre').textContent;
-  try{await navigator.clipboard.writeText(code);btn.textContent='已复制';setTimeout(()=>btn.textContent='复制',1500)}
-  catch{btn.textContent='请手动复制';setTimeout(()=>btn.textContent='复制',1800)}
+// Copy helper with fallback
+async function copyText(raw,btn,okLabel){
+  const orig=btn.textContent;
+  try{
+    await navigator.clipboard.writeText(raw);
+    btn.textContent=okLabel;
+  }catch{
+    const ta=document.createElement('textarea');
+    ta.value=raw;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');ta.remove();
+    btn.textContent=okLabel;
+  }
+  setTimeout(()=>{btn.textContent=orig},1600);
+}
+
+// Scheme A (.code-box) Copy Buttons
+all('.code-copy').forEach(btn=>btn.onclick=()=>{
+  const raw=[...btn.closest('.code-box').querySelectorAll('.code-lc')].map(n=>n.textContent).join('\n');
+  copyText(raw,btn,'已复制 ✓');
+});
+
+// Legacy Dark Code Block (.code-dark) Copy Buttons
+all('.code-dark .copy-btn').forEach(btn=>btn.onclick=()=>{
+  const raw=btn.closest('.code-dark').querySelector('pre').textContent;
+  copyText(raw,btn,'已复制');
 });
 
 // Mobile TOC & 1-level / 2-level Reading Progress Tracking

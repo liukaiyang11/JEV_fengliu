@@ -306,9 +306,6 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-1">5.11.1 目标架构</a>
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-2">5.11.2 自主开发边界</a>
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-4">5.11.4 单元测试</a>
-<a href="#sec-5-12"><span>5.12</span>研究债务与实施计划</a>
-<a class="sub" data-parent="sec-5-12" href="#sec-5-12-1">5.12.1 历史债务更新</a>
-<a class="sub" data-parent="sec-5-12" href="#sec-5-12-2">5.12.2 新增债务</a>
 <a href="#sec-5-13"><span>5.13</span>本章工程全景</a>
 <a href="#sec-5-14"><span>5.14</span>十二条核心结论</a>
 <a href="#app-a"><span>附A</span>项目资产库</a>
@@ -1023,161 +1020,10 @@ def validate_choice(options, probabilities):
         raise ValueError('invalid sum')
     return max(options,key=probabilities.get)</code></pre></div>
 <h3 id="sec-5-11-4">5.11.4 单元测试</h3>
-原章 11 项离线测试；本包重建并重新执行同类测试。见 <a href="labs/test_contract.py">实验源码</a> 和 <a href="labs/results.txt">本次日志</a>。不代表真实模型运行或 DSH 编译。
+原章 11 项离线测试；本包重建并重新执行同类测试。见  和 。不代表真实模型运行或 DSH 编译。
 ### 5.11.5 策略模拟
 <div class="experiment" id="policy">
 </div>
-<h2 id="sec-5-12">5.12 研究债务与实施计划</h2>
-<h3 id="sec-5-12-1">5.12.1 历史债务更新</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th>编号</th>
-<th>问题</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D10</td>
-<td>决策头计算</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D11</td>
-<td>动态候选泛化</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D12</td>
-<td>优化 LLM 对照</td>
-<td>AnyJev 入口明确</td>
-</tr>
-<tr>
-<td>D13</td>
-<td>共享状态</td>
-<td>源码路径明确</td>
-</tr>
-<tr>
-<td>D14</td>
-<td>多问题干扰</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D15</td>
-<td>Head-only / LoRA</td>
-<td>待训练</td>
-</tr>
-<tr>
-<td>D16</td>
-<td>蒸馏与校准</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D19</td>
-<td>Mac 部署</td>
-<td>待设备实测</td>
-</tr>
-<tr>
-<td>D20</td>
-<td>真实模型调用</td>
-<td>待运行</td>
-</tr>
-<tr>
-<td>D21</td>
-<td>中文外呼</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D23</td>
-<td>GEO 质检</td>
-<td>待业务验证</td>
-</tr>
-<tr>
-<td>D25</td>
-<td>合法接口</td>
-<td>未全部关闭</td>
-</tr>
-<tr>
-<td>D26</td>
-<td>DSH 扩展点</td>
-<td>文档层验证</td>
-</tr>
-<tr>
-<td>D27</td>
-<td>上下文成本</td>
-<td>待系统实测</td>
-</tr>
-<tr>
-<td>D28</td>
-<td>统一协议</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D29</td>
-<td>客户付费</td>
-<td>待验证</td>
-</tr>
-<tr>
-<td>D30</td>
-<td>现金流</td>
-<td>待验证</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="sec-5-12-2">5.12.2 新增债务</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th>编号</th>
-<th>问题</th>
-<th>验收</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D31</td>
-<td>协议兼容</td>
-<td>多适配器同请求</td>
-</tr>
-<tr>
-<td>D32</td>
-<td>Locate 区间</td>
-<td>中文英文 Emoji</td>
-</tr>
-<tr>
-<td>D33</td>
-<td>版本依赖</td>
-<td>可重复构建</td>
-</tr>
-<tr>
-<td>D34</td>
-<td>Bundle 安装</td>
-<td>独立 Profile</td>
-</tr>
-<tr>
-<td>D35</td>
-<td>异常降级</td>
-<td>超时与故障</td>
-</tr>
-<tr>
-<td>D36</td>
-<td>权限分离</td>
-<td>不可绕过</td>
-</tr>
-<tr>
-<td>D37</td>
-<td>许可证及供应链</td>
-<td>依赖清单</td>
-</tr>
-<tr>
-<td>D38</td>
-<td>运行追踪</td>
-<td>版本、延迟、结果</td>
-</tr>
-</tbody>
-</table></div>
-<figure id="fig-5-25"><button aria-label="放大查看 图 5-25 第六章实施路线" class="view" type="button"><img alt="图 5-25：第六章实施路线" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDQwIiBoZWlnaHQ9IjU3MiIgdmlld0JveD0iMCAwIDEwNDAgNTcyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuesrOWFreeroOWunuaWvei3r+e6vyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+56ys5YWt56ug5a6e5pa96Lev57q/PC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0ibTUyNU8iIG1hcmtlcldpZHRoPSIxMiIgbWFya2VySGVpZ2h0PSIxMiIgcmVmWD0iMTAiIHJlZlk9IjYiIG9yaWVudD0iYXV0byIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMCAxTDExIDZMMCAxMVoiIGZpbGw9IiNEOTZDMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtNTI1TiIgbWFya2VyV2lkdGg9IjEyIiBtYXJrZXJIZWlnaHQ9IjEyIiByZWZYPSIxMCIgcmVmWT0iNiIgb3JpZW50PSJhdXRvIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDFMMTEgNkwwIDExWiIgZmlsbD0iIzE3MkIzQSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im01MjVHIiBtYXJrZXJXaWR0aD0iMTIiIG1hcmtlckhlaWdodD0iMTIiIHJlZlg9IjEwIiByZWZZPSI2IiBvcmllbnQ9ImF1dG8iIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMUwxMSA2TDAgMTFaIiBmaWxsPSIjNTY2MTZDIi8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTA0MCIgaGVpZ2h0PSI1NzIiIGZpbGw9IiNGNUY0RUYiLz4KPHJlY3QgeD0iNDAiIHk9IjI4IiB3aWR0aD0iNyIgaGVpZ2h0PSIzMSIgZmlsbD0iI0Q5NkMzNyIvPgo8dGV4dCB4PSI2MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+NeKAkzI1PC90ZXh0Pgo8dGV4dCB4PSIxNDIiIHk9IjUzIiBmb250LXNpemU9IjI1IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuesrOWFreeroOWunuaWvei3r+e6vzwvdGV4dD4KPHRleHQgeD0iMTAwMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPui/reS7o+i3r+e6v+WbvjwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDAwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxyZWN0IHg9IjExMC4wIiB5PSIxMDIuMCIgd2lkdGg9IjgyMC4wIiBoZWlnaHQ9IjYwLjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjYiLz4KPHRleHQgeD0iNTIwLjAiIHk9IjEyMi43IiBmb250LXNpemU9IjE2LjUiIGZpbGw9IiNGNUY0RUYiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNwcmludCAxPC90ZXh0Pgo8dGV4dCB4PSI1MjAuMCIgeT0iMTQ4LjUiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iI0Y1RjRFRiIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgb3BhY2l0eT0iMC45MiI+55yf5a6e5qih5Z6L6L+Q6KGMPC90ZXh0Pgo8cGF0aCBkPSJNNTIwLjAgMTYyLjAgTDUyMC4wIDE4MS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMSIgbWFya2VyLWVuZD0idXJsKCNtNTI1TikiLz4KPHJlY3QgeD0iMTEwLjAiIHk9IjE4NC4wIiB3aWR0aD0iODIwLjAiIGhlaWdodD0iNjAuMCIgZmlsbD0iI0Y1RjRFRiIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iNiIvPgo8dGV4dCB4PSI1MjAuMCIgeT0iMjA0LjciIGZvbnQtc2l6ZT0iMTYuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3ByaW50IDI8L3RleHQ+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIyMzAuNSIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjNTY2MTZDIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7nu5/kuIDlhrPnrZbmnI3liqE8L3RleHQ+CjxwYXRoIGQ9Ik01MjAuMCAyNDQuMCBMNTIwLjAgMjYzLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIxIiBtYXJrZXItZW5kPSJ1cmwoI201MjVOKSIvPgo8cmVjdCB4PSIxMTAuMCIgeT0iMjY2LjAiIHdpZHRoPSI4MjAuMCIgaGVpZ2h0PSI2MC4wIiBmaWxsPSIjRjVGNEVGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHJ4PSI2Ii8+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIyODYuNyIgZm9udC1zaXplPSIxNi41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcHJpbnQgMzwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjMxMi41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRTSCDmj5Lku7bpm4bmiJA8L3RleHQ+CjxwYXRoIGQ9Ik01MjAuMCAzMjYuMCBMNTIwLjAgMzQ1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIxIiBtYXJrZXItZW5kPSJ1cmwoI201MjVOKSIvPgo8cmVjdCB4PSIxMTAuMCIgeT0iMzQ4LjAiIHdpZHRoPSI4MjAuMCIgaGVpZ2h0PSI2MC4wIiBmaWxsPSIjRjVGNEVGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHJ4PSI2Ii8+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIzNjguNyIgZm9udC1zaXplPSIxNi41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcHJpbnQgNDwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjM5NC41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdFTyDotKjmo4AgTVZQPC90ZXh0Pgo8cGF0aCBkPSJNNTIwLjAgNDA4LjAgTDUyMC4wIDQyNy4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMSIgbWFya2VyLWVuZD0idXJsKCNtNTI1TikiLz4KPHJlY3QgeD0iMTEwLjAiIHk9IjQzMC4wIiB3aWR0aD0iODIwLjAiIGhlaWdodD0iNjAuMCIgZmlsbD0iI0Q5NkMzNyIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiNEOTZDMzciIHN0cm9rZS13aWR0aD0iMS41IiByeD0iNiIvPgo8dGV4dCB4PSI1MjAuMCIgeT0iNDUwLjciIGZvbnQtc2l6ZT0iMTYuNSIgZmlsbD0iI0Y1RjRFRiIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3ByaW50IDU8L3RleHQ+Cjx0ZXh0IHg9IjUyMC4wIiB5PSI0NzYuNSIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjRjVGNEVGIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjkyIj7mgKfog73kuI7lj6/pnaDmgKfor4TmtYs8L3RleHQ+CjxwYXRoIGQ9Ik00MCA1MTIgTDEwMDAgNTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zMCIvPgo8dGV4dCB4PSI0MCIgeT0iNTQ4IiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5YiG5LqU5LiqIFNwcmludCDkvp3mrKHmiZPpgJrnnJ/lrp7mqKHlnovov5DooYzjgIHnu5/kuIDnvZHlhbPjgIFEU0gg5o+S5Lu244CBR0VPIE1WUCDkuI7lj6/pnaDmgKfor4TmtYvjgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMDAiIHk9IjU0OCIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEFJIOWGs+etluaooeWei+a3seW6pueglOeptjwvdGV4dD4KPC9zdmc+"/></button><figcaption><span><span class="cap-title">图 5-25　第六章实施路线</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <h2 id="sec-5-13">5.13 本章工程全景</h2>
 <figure id="fig-5-26"><button aria-label="放大查看 图 5-26 开源生态到自主工程资产" class="view" type="button"><img alt="图 5-26：开源生态到自主工程资产" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDQwIiBoZWlnaHQ9IjczNiIgdmlld0JveD0iMCAwIDEwNDAgNzM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuW8gOa6kOeUn+aAgeWIsOiHquS4u+W3peeoi+i1hOS6pyIgZm9udC1mYW1pbHk9IkFyaWFsLCBQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBOb3RvIFNhbnMgQ0pLIFNDLCBzYW5zLXNlcmlmIj48dGl0bGU+5byA5rqQ55Sf5oCB5Yiw6Ieq5Li75bel56iL6LWE5LqnPC90aXRsZT4KPGRlZnM+PG1hcmtlciBpZD0ibTUyNk8iIG1hcmtlcldpZHRoPSIxMiIgbWFya2VySGVpZ2h0PSIxMiIgcmVmWD0iMTAiIHJlZlk9IjYiIG9yaWVudD0iYXV0byIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMCAxTDExIDZMMCAxMVoiIGZpbGw9IiNEOTZDMzciLz48L21hcmtlcj48bWFya2VyIGlkPSJtNTI2TiIgbWFya2VyV2lkdGg9IjEyIiBtYXJrZXJIZWlnaHQ9IjEyIiByZWZYPSIxMCIgcmVmWT0iNiIgb3JpZW50PSJhdXRvIiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxwYXRoIGQ9Ik0wIDFMMTEgNkwwIDExWiIgZmlsbD0iIzE3MkIzQSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9Im01MjZHIiBtYXJrZXJXaWR0aD0iMTIiIG1hcmtlckhlaWdodD0iMTIiIHJlZlg9IjEwIiByZWZZPSI2IiBvcmllbnQ9ImF1dG8iIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMUwxMSA2TDAgMTFaIiBmaWxsPSIjNTY2MTZDIi8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTA0MCIgaGVpZ2h0PSI3MzYiIGZpbGw9IiNGNUY0RUYiLz4KPHJlY3QgeD0iNDAiIHk9IjI4IiB3aWR0aD0iNyIgaGVpZ2h0PSIzMSIgZmlsbD0iI0Q5NkMzNyIvPgo8dGV4dCB4PSI2MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+NeKAkzI2PC90ZXh0Pgo8dGV4dCB4PSIxNDIiIHk9IjUzIiBmb250LXNpemU9IjI1IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPuW8gOa6kOeUn+aAgeWIsOiHquS4u+W3peeoi+i1hOS6pzwvdGV4dD4KPHRleHQgeD0iMTAwMCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJlbmQiPui1hOS6p+i9rOWMluWFqOaZrzwvdGV4dD4KPHBhdGggZD0iTTQwIDgwIEwxMDAwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQyIi8+CjxyZWN0IHg9IjExMC4wIiB5PSIxMDIuMCIgd2lkdGg9IjgyMC4wIiBoZWlnaHQ9IjYwLjAiIGZpbGw9IiMxNzJCM0EiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjYiLz4KPHRleHQgeD0iNTIwLjAiIHk9IjEyMi43IiBmb250LXNpemU9IjE2LjUiIGZpbGw9IiNGNUY0RUYiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPui1hOa6kDwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjE0OC41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiNGNUY0RUYiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuOTIiPkp1bGlh44CBU3RyYW5kc+OAgUdFVuOAgURlY2lkZXLjgIFDbGVm44CBQW55SmV2PC90ZXh0Pgo8cGF0aCBkPSJNNTIwLjAgMTYyLjAgTDUyMC4wIDE4MS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMSIgbWFya2VyLWVuZD0idXJsKCNtNTI2TikiLz4KPHJlY3QgeD0iMTEwLjAiIHk9IjE4NC4wIiB3aWR0aD0iODIwLjAiIGhlaWdodD0iNjAuMCIgZmlsbD0iI0Y1RjRFRiIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2U9IiM1NjYxNkMiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iNiIvPgo8dGV4dCB4PSI1MjAuMCIgeT0iMjA0LjciIGZvbnQtc2l6ZT0iMTYuNSIgZmlsbD0iIzE3MkIzQSIgZm9udC13ZWlnaHQ9IjY1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+5o6o55CGPC90ZXh0Pgo8dGV4dCB4PSI1MjAuMCIgeT0iMjMwLjUiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q1BV44CBUHlUb3JjaOOAgU1MWOOAgXZMTE3jgIFBUEk8L3RleHQ+CjxwYXRoIGQ9Ik01MjAuMCAyNDQuMCBMNTIwLjAgMjYzLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MkIzQSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIxIiBtYXJrZXItZW5kPSJ1cmwoI201MjZOKSIvPgo8cmVjdCB4PSIxMTAuMCIgeT0iMjY2LjAiIHdpZHRoPSI4MjAuMCIgaGVpZ2h0PSI2MC4wIiBmaWxsPSIjRDk2QzM3IiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHJ4PSI2Ii8+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIyODYuNyIgZm9udC1zaXplPSIxNi41IiBmaWxsPSIjRjVGNEVGIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7oh6rkuLvmoLjlv4M8L3RleHQ+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIzMTIuNSIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjRjVGNEVGIiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjkyIj5VbmlmaWVkIERlY2lzaW9uIEdhdGV3YXk8L3RleHQ+CjxwYXRoIGQ9Ik01MjAuMCAzMjYuMCBMNTIwLjAgMzQ1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q5NkMzNyIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIxIiBtYXJrZXItZW5kPSJ1cmwoI201MjZPKSIvPgo8cmVjdCB4PSIxMTAuMCIgeT0iMzQ4LjAiIHdpZHRoPSI4MjAuMCIgaGVpZ2h0PSI2MC4wIiBmaWxsPSIjRjVGNEVGIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZT0iIzU2NjE2QyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHJ4PSI2Ii8+Cjx0ZXh0IHg9IjUyMC4wIiB5PSIzNjguNyIgZm9udC1zaXplPSIxNi41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IYXJuZXNzPC90ZXh0Pgo8dGV4dCB4PSI1MjAuMCIgeT0iMzk0LjUiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iIzU2NjE2QyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q29yZGlzIFNlcnZpY2XjgIFUb29s44CBSG9va+OAgUJ1bmRsZTwvdGV4dD4KPHBhdGggZD0iTTUyMC4wIDQwOC4wIEw1MjAuMCA0MjcuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjEiIG1hcmtlci1lbmQ9InVybCgjbTUyNk4pIi8+CjxyZWN0IHg9IjExMC4wIiB5PSI0MzAuMCIgd2lkdGg9IjgyMC4wIiBoZWlnaHQ9IjYwLjAiIGZpbGw9IiNGNUY0RUYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjYiLz4KPHRleHQgeD0iNTIwLjAiIHk9IjQ1MC43IiBmb250LXNpemU9IjE2LjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuihjOS4mjwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjQ3Ni41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdFT+OAgVNhbGVzIFFB44CBUkFH44CBUm91dGluZzwvdGV4dD4KPHBhdGggZD0iTTUyMC4wIDQ5MC4wIEw1MjAuMCA1MDkuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjEiIG1hcmtlci1lbmQ9InVybCgjbTUyNk4pIi8+CjxyZWN0IHg9IjExMC4wIiB5PSI1MTIuMCIgd2lkdGg9IjgyMC4wIiBoZWlnaHQ9IjYwLjAiIGZpbGw9IiNGNUY0RUYiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjNTY2MTZDIiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjYiLz4KPHRleHQgeD0iNTIwLjAiIHk9IjUzMi43IiBmb250LXNpemU9IjE2LjUiIGZpbGw9IiMxNzJCM0EiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuS4muWKoTwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjU1OC41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuivu+WPluOAgeWIpOaWreOAgeWuoeaguOOAgeaJp+ihjOOAgeWPjemmiDwvdGV4dD4KPHBhdGggZD0iTTUyMC4wIDU3Mi4wIEw1MjAuMCA1OTEuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTcyQjNBIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjEiIG1hcmtlci1lbmQ9InVybCgjbTUyNk4pIi8+CjxyZWN0IHg9IjExMC4wIiB5PSI1OTQuMCIgd2lkdGg9IjgyMC4wIiBoZWlnaHQ9IjYwLjAiIGZpbGw9IiNEOTZDMzciIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlPSIjRDk2QzM3IiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjYiLz4KPHRleHQgeD0iNTIwLjAiIHk9IjYxNC43IiBmb250LXNpemU9IjE2LjUiIGZpbGw9IiNGNUY0RUYiIGZvbnQtd2VpZ2h0PSI2NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuaMgee7reS8mOWMljwvdGV4dD4KPHRleHQgeD0iNTIwLjAiIHk9IjY0MC41IiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiNGNUY0RUYiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuOTIiPlRyYWNlIOKGkiBCYWQgQ2FzZSDihpIgQmVuY2htYXJrIOKGkiBQb2xpY3kg4oaSIFJlbGVhc2U8L3RleHQ+CjxwYXRoIGQ9Ik00MCA2NzYgTDEwMDAgNjc2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzJCM0EiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zMCIvPgo8dGV4dCB4PSI0MCIgeT0iNzEyIiBmb250LXNpemU9IjE1LjUiIGZpbGw9IiM1NjYxNkMiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+5YCf5Yqb5YWo55CD5byA5rqQ5qih5Z6L5LiO5o6o55CG5byV5pOO77yM5rKJ5reA6Ieq5pyJ572R5YWz44CBSGFybmVzcyDmj5Lku7bkuI7mjIHnu63kvJjljJbmlbDmja7pl63njq/jgII8L3RleHQ+Cjx0ZXh0IHg9IjEwMDAiIHk9IjcxMiIgZm9udC1zaXplPSIxNS41IiBmaWxsPSIjMTcyQjNBIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj7po47mn7PpqpHlo6sgIC8gIEFJIOWGs+etluaooeWei+a3seW6pueglOeptjwvdGV4dD4KPC9zdmc+"/></button><figcaption><span><span class="cap-title">图 5-26　开源生态到自主工程资产</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <h2 id="sec-5-14">5.14 十二条核心结论</h2>
@@ -1211,7 +1057,7 @@ def validate_choice(options, probabilities):
   labs/chapter-05/  diagrams/chapter-05/  book/</code></pre></div>
 <h3 id="sub-43">AGENTS.md 建议</h3>
 <p>区分模拟与实测；不把开放权重当完整开源；固定 revision；未验证指标
-null；优先适配器而非改核心；所有结果校验；概率不可绕过权限；新增功能附测试；维护研究债务、来源和勘误；HTML
+null；优先适配器而非改核心；所有结果校验；概率不可绕过权限；新增功能附测试；维护证据来源和勘误；HTML
 验证图表、公式及交互。</p>
 <h2 id="app-c">C 核心术语</h2>
 <div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>

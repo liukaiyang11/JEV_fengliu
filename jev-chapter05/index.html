@@ -306,9 +306,6 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-1">5.11.1 目标架构</a>
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-2">5.11.2 自主开发边界</a>
 <a class="sub" data-parent="sec-5-11" href="#sec-5-11-4">5.11.4 单元测试</a>
-<a href="#sec-5-12"><span>5.12</span>研究债务与实施计划</a>
-<a class="sub" data-parent="sec-5-12" href="#sec-5-12-1">5.12.1 历史债务更新</a>
-<a class="sub" data-parent="sec-5-12" href="#sec-5-12-2">5.12.2 新增债务</a>
 <a href="#sec-5-13"><span>5.13</span>本章工程全景</a>
 <a href="#sec-5-14"><span>5.14</span>十二条核心结论</a>
 <a href="#app-a"><span>附A</span>项目资产库</a>
@@ -1023,161 +1020,10 @@ def validate_choice(options, probabilities):
         raise ValueError('invalid sum')
     return max(options,key=probabilities.get)</code></pre></div>
 <h3 id="sec-5-11-4">5.11.4 单元测试</h3>
-原章 11 项离线测试；本包重建并重新执行同类测试。见 <a href="labs/test_contract.py">实验源码</a> 和 <a href="labs/results.txt">本次日志</a>。不代表真实模型运行或 DSH 编译。
+原章 11 项离线测试；本包重建并重新执行同类测试。见  和 。不代表真实模型运行或 DSH 编译。
 ### 5.11.5 策略模拟
 <div class="experiment" id="policy">
 </div>
-<h2 id="sec-5-12">5.12 研究债务与实施计划</h2>
-<h3 id="sec-5-12-1">5.12.1 历史债务更新</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th>编号</th>
-<th>问题</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D10</td>
-<td>决策头计算</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D11</td>
-<td>动态候选泛化</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D12</td>
-<td>优化 LLM 对照</td>
-<td>AnyJev 入口明确</td>
-</tr>
-<tr>
-<td>D13</td>
-<td>共享状态</td>
-<td>源码路径明确</td>
-</tr>
-<tr>
-<td>D14</td>
-<td>多问题干扰</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D15</td>
-<td>Head-only / LoRA</td>
-<td>待训练</td>
-</tr>
-<tr>
-<td>D16</td>
-<td>蒸馏与校准</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D19</td>
-<td>Mac 部署</td>
-<td>待设备实测</td>
-</tr>
-<tr>
-<td>D20</td>
-<td>真实模型调用</td>
-<td>待运行</td>
-</tr>
-<tr>
-<td>D21</td>
-<td>中文外呼</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D23</td>
-<td>GEO 质检</td>
-<td>待业务验证</td>
-</tr>
-<tr>
-<td>D25</td>
-<td>合法接口</td>
-<td>未全部关闭</td>
-</tr>
-<tr>
-<td>D26</td>
-<td>DSH 扩展点</td>
-<td>文档层验证</td>
-</tr>
-<tr>
-<td>D27</td>
-<td>上下文成本</td>
-<td>待系统实测</td>
-</tr>
-<tr>
-<td>D28</td>
-<td>统一协议</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D29</td>
-<td>客户付费</td>
-<td>待验证</td>
-</tr>
-<tr>
-<td>D30</td>
-<td>现金流</td>
-<td>待验证</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="sec-5-12-2">5.12.2 新增债务</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th>编号</th>
-<th>问题</th>
-<th>验收</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D31</td>
-<td>协议兼容</td>
-<td>多适配器同请求</td>
-</tr>
-<tr>
-<td>D32</td>
-<td>Locate 区间</td>
-<td>中文英文 Emoji</td>
-</tr>
-<tr>
-<td>D33</td>
-<td>版本依赖</td>
-<td>可重复构建</td>
-</tr>
-<tr>
-<td>D34</td>
-<td>Bundle 安装</td>
-<td>独立 Profile</td>
-</tr>
-<tr>
-<td>D35</td>
-<td>异常降级</td>
-<td>超时与故障</td>
-</tr>
-<tr>
-<td>D36</td>
-<td>权限分离</td>
-<td>不可绕过</td>
-</tr>
-<tr>
-<td>D37</td>
-<td>许可证及供应链</td>
-<td>依赖清单</td>
-</tr>
-<tr>
-<td>D38</td>
-<td>运行追踪</td>
-<td>版本、延迟、结果</td>
-</tr>
-</tbody>
-</table></div>
-<figure id="fig-5-25"><button aria-label="放大查看 图 5-25 第六章实施路线" class="view" type="button"><img alt="图 5-25：第六章实施路线" decoding="async" loading="lazy" src="svg/5-25.svg"/></button><figcaption><span><span class="cap-title">图 5-25　第六章实施路线</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <h2 id="sec-5-13">5.13 本章工程全景</h2>
 <figure id="fig-5-26"><button aria-label="放大查看 图 5-26 开源生态到自主工程资产" class="view" type="button"><img alt="图 5-26：开源生态到自主工程资产" decoding="async" loading="lazy" src="svg/5-26.svg"/></button><figcaption><span><span class="cap-title">图 5-26　开源生态到自主工程资产</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <h2 id="sec-5-14">5.14 十二条核心结论</h2>
@@ -1211,7 +1057,7 @@ def validate_choice(options, probabilities):
   labs/chapter-05/  diagrams/chapter-05/  book/</code></pre></div>
 <h3 id="sub-43">AGENTS.md 建议</h3>
 <p>区分模拟与实测；不把开放权重当完整开源；固定 revision；未验证指标
-null；优先适配器而非改核心；所有结果校验；概率不可绕过权限；新增功能附测试；维护研究债务、来源和勘误；HTML
+null；优先适配器而非改核心；所有结果校验；概率不可绕过权限；新增功能附测试；维护证据来源和勘误；HTML
 验证图表、公式及交互。</p>
 <h2 id="app-c">C 核心术语</h2>
 <div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>

@@ -311,10 +311,6 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
 <a class="sub" data-parent="sec-3-10" href="#sec-3-10-3">3.10.3 针对我们实际业务方向的选型分析</a>
 <a class="sub" data-parent="sec-3-10" href="#sec-3-10-4">3.10.4 个人电脑学习路线</a>
 <a class="sub" data-parent="sec-3-10" href="#sec-3-10-5">3.10.5 从模型选型沉淀为 Model Registry</a>
-<a href="#sec-3-11"><span>3.11</span>研究债务验收与前两章修订</a>
-<a class="sub" data-parent="sec-3-11" href="#sec-3-11-1">3.11.1 第一章研究债务验收</a>
-<a class="sub" data-parent="sec-3-11" href="#sec-3-11-2">3.11.2 第二章研究债务验收</a>
-<a class="sub" data-parent="sec-3-11" href="#sec-3-11-3">3.11.3 前两章勘误记录</a>
 <a href="#sec-3-12"><span>3.12</span>本章最终技术全景</a>
 <a href="#sec-3-13"><span>3.13</span>本章十大核心结论</a>
 <a href="#sec-appendix"><span>附录</span>本章附录</a>
@@ -325,7 +321,7 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
 <a href="#sec-next"><span>预告</span>从第三章进入第四章</a>
 <a class="sub" data-parent="sec-next" href="#sub-55">第四章预告：决策模型的行业应用与商业价值</a>
 <div class="navtitle">实战工具</div>
-<div class="quick"><a href="#lab-1">实验 3-1</a><a href="#lab-2">实验 3-2</a><a href="#lab-3">实验 3-3</a><a href="#lab-4">实验 3-4</a><a href="#lab-5">实验 3-5</a><a href="#lab-6">实验 3-6</a><a href="#sec-3-11">研究债务</a><a href="#quiz">自测 14 题</a></div>
+<div class="quick"><a href="#lab-1">实验 3-1</a><a href="#lab-2">实验 3-2</a><a href="#lab-3">实验 3-3</a><a href="#lab-4">实验 3-4</a><a href="#lab-5">实验 3-5</a><a href="#lab-6">实验 3-6</a><a href="#quiz">自测 14 题</a></div>
 </nav>
 </aside>
 <main>
@@ -1311,7 +1307,7 @@ ms。<a class="ref" href="#ref-R3-03">[R3-03]</a></p>
 多问题联合计算能够节省多少开销？</h3>
 <p>Perplexity Decider v1.3
 的公开技术报告明确介绍了多问题共享输入计算、单次前向传播的实现方式。<a class="ref" href="#ref-R3-09">[R3-09]</a></p>
-<p>这直接承接了第二章的一个研究债务。</p>
+<p>这直接承接了第二章提出的核心待验证问题。</p>
 <p>假设共享业务状态需要 1000 个 Token，每个决策问题需要 100 个
 Token。</p>
 <p>如果有十个问题，分别调用模型时的总输入量为：</p>
@@ -1647,7 +1643,7 @@ Backbone、相同输入长度和相同硬件，比较完整词表投影、候选
 <p>为方便后续在 Codex 或自己的 MacBook Air
 中继续运行，我保留了本次三个实验的完整脚本和
 JSON（结构化数据）运行结果。</p>
-<div class="filelinks"><a download="" href="labs/benchmark.py">实验源码 benchmark.py</a><a download="" href="labs/results.json">原章报告数据 results.json</a><a download="" href="labs/rerun-results.json">复跑记录 rerun-results.json</a></div><p class="packnote">工程交付说明：原始实验源码与数据资产保存在 <code>labs/</code>、<code>model-registry/</code> 与 <code>research/</code> 目录下，原文报告数值完整保留。</p>
+<div class="filelinks"></div><p class="packnote">工程交付说明：原始实验源码与数据资产保存在 <code>labs/</code>、<code>model-registry/</code> 与 <code>research/</code> 目录下，原文报告数值完整保留。</p>
 <p>其中，输出头实验会分配一个约 2.46 GB 的 FP32 权重矩阵。在内存较小的
 Mac 上运行时，建议先将脚本中的词表大小从 150000 调整为
 32000；脚本末尾的结果保存路径也需要改成本地目录。</p>
@@ -2057,263 +2053,6 @@ Registry</h3>
 <p>这里将公开资料与自主评测结果分开存储。没有经过实际业务评测的指标保留为
 <code>null</code>，而不是填入其他排行榜上的数据。</p>
 <p>这将成为未来 Harness 中的重要基础设施。</p>
-<h2 id="sec-3-11">3.11 研究债务验收与前两章修订</h2>
-<p>这是第三章新增的一项研究规范，也是整本六章研究手册持续演进的重要机制。</p>
-<p>在进入第三章之前，我们共识别了 20 项研究债务。</p>
-<p>现在逐项进行验收。</p>
-<h3 id="sec-3-11-1">3.11.1 第一章研究债务验收</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr>
-<th>编号</th>
-<th>研究问题</th>
-<th>当前结论</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D01</td>
-<td>当前有哪些决策模型？</td>
-<td>已建立代表性模型清单，生态远超 JEV</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D02</td>
-<td>参数量是多少？</td>
-<td>已核实主要模型量级，原版 Jev 未公开</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D03</td>
-<td>是否比 LLM 更快？</td>
-<td>部分快速决策模式具备优势，公平对照待完成</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D04</td>
-<td>与传统 ML 相比如何？</td>
-<td>已完成轻量计算基线，真实语义任务待测</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D05</td>
-<td>概率是否可信？</td>
-<td>已验证公开模型校准差异，业务数据待测</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D06</td>
-<td>快慢系统是否节省成本？</td>
-<td>已建立数学模型，收益具有明确条件</td>
-<td>理论完成</td>
-</tr>
-<tr>
-<td>D07</td>
-<td>五类技术谁更适合销售？</td>
-<td>已完成统一评测设计</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D08</td>
-<td>小模型能否优于大模型？</td>
-<td>公开评测支持特定任务下可能成立</td>
-<td>公开证据支持</td>
-</tr>
-<tr>
-<td>D09</td>
-<td>原模型选型方法是否合理？</td>
-<td>已升级为多级决策与质量准入体系</td>
-<td>设计完成</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="sec-3-11-2">3.11.2 第二章研究债务验收</h3>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr>
-<th>编号</th>
-<th>研究问题</th>
-<th>当前结论</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>D10</td>
-<td>小型决策头能快多少？</td>
-<td>已实测孤立线性层开销</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D11</td>
-<td>动态候选项是否真正泛化？</td>
-<td>数学实验支持重排等变，语义泛化待测</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D12</td>
-<td>与单 Token LLM 的差距？</td>
-<td>已定义公平对照，未完成真实模型测试</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D13</td>
-<td>联合问题如何节省计算？</td>
-<td>已核实部分模型支持，建立输入量公式</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D14</td>
-<td>多问题是否相互干扰？</td>
-<td>已建立扰动测试规范</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D15</td>
-<td>Head-only 与 LoRA 效果差距？</td>
-<td>尚缺完整受控训练实验</td>
-<td>待实测</td>
-</tr>
-<tr>
-<td>D16</td>
-<td>知识蒸馏与校准是否有效？</td>
-<td>已复核蒸馏实验，真实校准收益待验证</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D17</td>
-<td>MoE 能否带来速度优势？</td>
-<td>部分公开实验支持，不能普遍外推</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D18</td>
-<td>自动思考阈值如何选择？</td>
-<td>已建立风险覆盖率及计算预算方法</td>
-<td>理论完成</td>
-</tr>
-<tr>
-<td>D19</td>
-<td>Mac 可以运行哪些模型？</td>
-<td>已发现轻量资源并完成内存初筛</td>
-<td>部分完成</td>
-</tr>
-<tr>
-<td>D20</td>
-<td>真实 JEV / GEV 能否跑通？</td>
-<td>已核实公开接口，尚未下载实际权重</td>
-<td>待实测</td>
-</tr>
-</tbody>
-</table></div>
-<figure id="fig-3-34"><button aria-label="放大查看 图 3-34 20 项研究债务当前状态" class="view" type="button"><img alt="图 3-34：20 项研究债务当前状态" decoding="async" loading="lazy" src="svg/3-34.svg"/></button><figcaption><span><span class="cap-title">图 3-34　20 项研究债务当前状态</span><span class="cap-desc">阶段性完成不等于全部技术假设通过生产级验证。</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
-<p>我不建议为了追求形式上的研究完成率，就把这些问题全部标记为已验证。</p>
-<p>真正的研究应该允许部分问题保持开放，并明确后续采用什么方式解决。</p>
-<h3 id="sec-3-11-3">3.11.3 前两章勘误记录</h3>
-<p>在技术范围和证据边界之外，对前两章中的若干数学示例也做了复核与修正说明。</p>
-<div aria-label="数据表格，可横向滚动" class="tbl" role="region" tabindex="0"><table>
-<colgroup>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-<col style="width: 25%"/>
-</colgroup>
-<thead>
-<tr>
-<th>编号</th>
-<th>位置</th>
-<th>原始内容</th>
-<th>修正内容</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>E01</td>
-<td>第一章 1.3.5</td>
-<td>Score 期望值为 2.96</td>
-<td>正确值为 2.96，复核无误</td>
-</tr>
-<tr>
-<td>E02</td>
-<td>第二章 2.3.4</td>
-<td>三维向量线性投影中的第二项为 1.52</td>
-<td>正确值应为 1.52，复核无误</td>
-</tr>
-<tr>
-<td>E03</td>
-<td>第二章 2.3.4</td>
-<td>Softmax 结果为 20.5%、65.8%、13.7%</td>
-<td>应约为 20.4%、65.9%、13.7%</td>
-</tr>
-<tr>
-<td>E04</td>
-<td>第二章 2.7.5</td>
-<td>示例 ECE 为 9.7%</td>
-<td>正确值为 9.7%，复核无误</td>
-</tr>
-<tr>
-<td>E05</td>
-<td>第一章及第二章</td>
-<td>主要集中在 9B—35B 模型</td>
-<td>增加 144M、0.8B 等轻量模型</td>
-</tr>
-<tr>
-<td>E06</td>
-<td>第一章 1.4.6</td>
-<td>快速决策与生成式 LLM 的速度比较</td>
-<td>必须加入单 Token 与候选词表投影对照</td>
-</tr>
-<tr>
-<td>E07</td>
-<td>第一章 Harness 架构</td>
-<td>主要采用 JEV + LLM 两级计算</td>
-<td>升级为规则/ML、决策模型、LLM、人工四级路径</td>
-</tr>
-<tr>
-<td>E08</td>
-<td>第二章快慢决策</td>
-<td>深度思考可能提升正确率</td>
-<td>增加公开反例：部分分类任务开启思考后性能下降</td>
-</tr>
-<tr>
-<td>E09</td>
-<td>第二章部署分析</td>
-<td>理论权重大小作为资源依据</td>
-<td>增加框架兼容性、运行内存与量化校准要求</td>
-</tr>
-<tr>
-<td>E10</td>
-<td>第二章 Lab 02</td>
-<td>蒸馏实验运行结果</td>
-<td>本次重新运行，补充源码及实际 JSON 结果</td>
-</tr>
-</tbody>
-</table></div>
-<p>其中，E01、E02、E04 是数学复核确认项，并非勘误错误；E03
-属于数值修正，其他条目属于知识扩展或研究结论升级。</p>
-<p>为了确保后续计算准确，我们再对几个数学示例进行独立复核：</p>
-<p>第一章 Score 期望值：</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>×</mo><mn>0.01</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.16</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.62</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>0.15</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>0.03</mn><mo>=</mo><mn>2.96</mn></mrow><annotation encoding="application/x-tex">0\times0.01+1\times0.03+2\times0.16+3\times0.62+4\times0.15+5\times0.03=2.96</annotation></semantics></math></p>
-<p>第二章隐藏状态投影：</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>×</mo><mn>0.8</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>0.6</mn><mo>+</mo><mn>1.2</mn><mo>×</mo><mn>0.9</mn><mo>=</mo><mn>1.52</mn></mrow><annotation encoding="application/x-tex">0.4\times0.8+0.2\times0.6+1.2\times0.9=1.52</annotation></semantics></math></p>
-<p>第二章 ECE：</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>×</mo><mn>0.05</mn><mo>+</mo><mn>0.1</mn><mo>×</mo><mn>0.05</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>0.09</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>0.12</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>0.11</mn><mo>=</mo><mn>0.097</mn></mrow><annotation encoding="application/x-tex">0.1\times0.05+0.1\times0.05+0.2\times0.09+0.3\times0.12+0.3\times0.11=0.097</annotation></semantics></math></p>
-<p>这也是我们未来合订版本应具备的特征：不只是统一排版，还要统一核实公式、来源和实验结果。</p>
-<p>本轮已经完成上述关键公开资料的抽样核查与数学复核，但还没有完成第一章、第二章所有历史引用的逐条版本审计，也没有直接修改原章节的
-HTML 文件。</p>
 <h2 id="sec-3-12">3.12 本章最终技术全景</h2>
 <figure id="fig-3-35"><button aria-label="放大查看 图 3-35 企业决策模型评测与选型全景图" class="view" type="button"><img alt="图 3-35：企业决策模型评测与选型全景图" decoding="async" loading="lazy" src="svg/3-35.svg"/></button><figcaption><span><span class="cap-title">图 3-35　企业决策模型评测与选型全景图</span><span class="cap-desc">前三章知识整合形成的工程参考架构。</span></span><button class="zoom" type="button">放大查看 ↗</button></figcaption></figure>
 <p>这张图应该成为第三章最核心的知识资产。</p>
@@ -2729,7 +2468,7 @@ ONNX</a></td>
 </table></div>
 <p>第四章尤其需要避免一个问题：不能因为一个模型理论上可以进行决策，就认为它已经在某个行业产生了真实商业价值。</p>
 <p>我们需要寻找真实产品、真实业务案例、实际使用规模以及可核实的效果指标。</p>
-<div class="filelinks"><a download="" href="labs/benchmark.py">实验源码 benchmark.py</a><a download="" href="labs/results.json">原章报告数据 results.json</a><a download="" href="labs/rerun-results.json">复跑记录 rerun-results.json</a></div><p class="packnote">工程交付说明：原始实验源码与数据资产保存在 <code>labs/</code>、<code>model-registry/</code> 与 <code>research/</code> 目录下，原文报告数值完整保留。</p>
+<div class="filelinks"></div><p class="packnote">工程交付说明：原始实验源码与数据资产保存在 <code>labs/</code>、<code>model-registry/</code> 与 <code>research/</code> 目录下，原文报告数值完整保留。</p>
 <p><strong>第一章建立认知，第二章理解原理，第三章建立选型能力。第四章则需要将这些技术能力转化为真正的行业洞察。</strong></p>
 </article>
 <footer>
