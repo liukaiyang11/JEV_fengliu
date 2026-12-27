@@ -60,22 +60,42 @@
 
 ---
 
-## 3. 自动化构建与发布契约
+## 3. GEO v2 深度内容与架构优化（四大升级项）
 
-每次推送到 `main` 分支后，`.github/workflows/deploy.yml` 自动执行：
-1. `python3 build_handbook.py`：
-   - 重新生成 `index.html`、`JEV-Handbook.html`；
-   - 同步增强 6 个独立章节页的 SEO/GEO `<head>`、JSON-LD 与亮/暗双主题；
-   - 自动生成 `robots.txt`、`sitemap.xml`、`llms.txt`、`llms-full.txt`、`og-cover.svg`。
-2. 打包 `_site/` 静态产物（包含上述所有根目录文件及 `jev-chapter01..06/*.html`、`jev-chapter01..06/jev-chapter0*.md`）并部署至 GitHub Pages。
+在完成外围基建（`llms.txt` / `sitemap.xml` / 基础 JSON-LD）后，针对「认知、原理、性能、业务、生态、工程」六大主题页实施第二阶段 GEO 内容与抓取信号升级：
+
+1. **渐进增强的真实 `<a href>` 顶栏六章导航**
+   - 首页顶栏 `01 认知` ～ `06 工程` 改为真实 `<a href="jev-chapter01/" data-switch="01">` 语义超链接（JS 拦截普通点击继续保持零刷新 SPA 切换，右键/中键或爬虫抓取直达独立章节页）；
+   - 6 个独立章节页顶栏同步注入统一导航体验，主导航权重直接流向 6 大独立主题 URL。
+2. **线上网页 SVG 外链瘦身（离线合订本保持单文件内嵌）**
+   - 线上部署的 `index.html` 与 `jev-chapter01..06/index.html` 将 158 张内联 base64 SVG 替换为 `<img src="jev-chapter0X/svg/X-YY.svg" loading="lazy" alt="...">`（独立章节页使用 `svg/X-YY.svg`），并在 `.github/workflows/deploy.yml` 中同步发布 `jev-chapter0*/svg/*.svg`；
+   - `index.html` 体积由 ~2.19 MB 降至 ~400–500 KB，单章页面由 ~317 KB 降至 ~60–90 KB，正文信噪比提升 4 倍以上，消除 AI 爬虫截断风险并支持图片/多模态搜索索引；
+   - `JEV-Handbook.html`（离线下载版）与 `jev-chapter0X/jev-chapter0X.html` 源文件依然保留完整 base64 内嵌，确保离线单文件 100% 独立可用。
+3. **六章顶部「TL;DR 核心结论卡（Key Takeaways）」**
+   - 在每章（认知 / 原理 / 性能 / 业务 / 生态 / 工程）导读与正文前，注入结构化的 `<section class="tldr-box" aria-label="本章核心结论">`，包含一句话定义与 4 条自带数据/工程判断的独立结论句，便于人类速览与 AI 检索直接摘录引用。
+4. **实体权威性（E-E-A-T）与独立术语词典页 `/glossary/`**
+   - **作者身份绑定（`sameAs`）**：全站 JSON-LD 中 `author: 风柳骑士` 绑定 GitHub 主页（`https://github.com/liukaiyang11`）与知乎主页（`https://www.zhihu.com/people/pi-pi-kai-9-84`）；
+   - **文献引用链（`citation`）**：自动从各章正文中提取权威外部参考链接（arXiv、Hugging Face、Strands、DSH 等）注入 `TechArticle` JSON-LD 的 `citation` 数组；
+   - **独立核心术语定义页 `/glossary/index.html`**：自动汇总全书核心术语并生成带 `DefinedTermSet` JSON-LD、亮/暗双主题与锚点直达的轻量术语词典页，同步纳入 `sitemap.xml` 与 `llms.txt`。
 
 ---
 
-## 4. 验收清单
+## 4. 自动化构建与发布契约
 
-- [ ] `https://liukaiyang11.github.io/JEV_fengliu/robots.txt` 返回 `HTTP 200`
-- [ ] `https://liukaiyang11.github.io/JEV_fengliu/sitemap.xml` 返回 `HTTP 200` 且包含全部 15 个核心 URL
-- [ ] `https://liukaiyang11.github.io/JEV_fengliu/llms.txt` 与 `/llms-full.txt` 返回 `HTTP 200` 且无 base64 噪音
-- [ ] 首页与 6 个单章页均包含合法 JSON-LD（`Book` / `TechArticle` / `FAQPage`）、`canonical` 与 `og:*` 标签
-- [ ] 6 个独立章节页支持亮/暗双主题切换及返回合订本首页
-- [ ] GitHub 仓库 About 已配置站点地址与 Topics
+每次推送到 `main` 分支后，`.github/workflows/deploy.yml` 自动执行：
+1. `python3 build_handbook.py`：
+   - 重新生成轻量外链 SVG 线上入口 `index.html` 与 100% 离线单文件合订本 `JEV-Handbook.html`；
+   - 同步增强 6 个独立章节页 `jev-chapter01..06/index.html`（外链 SVG 瘦身、SEO/GEO `<head>`、`sameAs` + `citation` + `FAQPage` JSON-LD、顶部 TL;DR 结论卡、亮/暗双主题）；
+   - 自动生成 `glossary/index.html`、`robots.txt`、`sitemap.xml`、`llms.txt`、`llms-full.txt`、`og-cover.svg`。
+2. 打包 `_site/` 静态产物（包含根目录文件、`glossary/`、`jev-chapter01..06/*.html`、`jev-chapter01..06/jev-chapter0*.md`、`jev-chapter01..06/svg/*.svg`）并部署至 GitHub Pages。
+
+---
+
+## 5. 验收清单
+
+- [ ] `https://liukaiyang11.github.io/JEV_fengliu/` 顶栏 6 章为真实 `<a href="jev-chapter01/">` 链接，且 `index.html` 体积 < 700 KB（外链 SVG 生效）
+- [ ] `https://liukaiyang11.github.io/JEV_fengliu/JEV-Handbook.html` 仍保留完整离线单文件 base64 SVG
+- [ ] `https://liukaiyang11.github.io/JEV_fengliu/glossary/` 返回 `HTTP 200` 且包含合法 `DefinedTermSet` JSON-LD
+- [ ] `https://liukaiyang11.github.io/JEV_fengliu/jev-chapter01/svg/1-01.svg` 等静态 SVG 返回 `HTTP 200`
+- [ ] 6 个独立章节页均含顶部 TL;DR 核心结论卡、`author.sameAs`、`citation` 与 `FAQPage` JSON-LD
+- [ ] `robots.txt`、`sitemap.xml`、`llms.txt`、`llms-full.txt` 均返回 `HTTP 200` 且收录 `/glossary/`

@@ -6,7 +6,7 @@
 - Repository: https://github.com/liukaiyang11/JEV_fengliu
 - Author / Brand: 风柳骑士 · Knowledge Visualization
 - License / Access: Completely open-access technical handbook & engineering code
-- Updated: 2026-12-17
+- Updated: 2026-12-27
 
 ## Core Topics
 - Typed Decision Models (JEV / GEV / TypeSafe Jev / AutoTrust JEV & GEV / Perplexity Decider / AWS Strands Decider / Cloudflare Clef)
@@ -22,5 +22,6 @@
 - [第五章：开源生态与真实项目深度拆解](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter05/jev-chapter05.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter05/)): 全景梳理全球决策模型开源生态，拆解 TypeSafe Jev、AutoTrust JEV/GEV、Perplexity Decider、AWS Strands Decider、Cloudflare Clef、Julia 1 与 DeepSeek Harness 扩展机制。
 - [第六章：从零构建 Decision Harness](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter06/jev-chapter06.md) ([交互网页版](https://liukaiyang11.github.io/JEV_fengliu/jev-chapter06/)): 以工程优先方式从零构建可运行的 Decision Harness：Unified Decision Schema、Decision Gateway、Model Adapter/Registry、Policy 策略治理、DSH 插件装配、GEO 质检 MVP 与 Trace 评测闭环。
 
-## Full Corpus
-- [全书六章完整纯文本合集（llms-full.txt）](https://liukaiyang11.github.io/JEV_fengliu/llms-full.txt): Complete clean Markdown of all 6 chapters (~300 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.
+## Glossary & Full Corpus
+- [核心术语定义词典（Glossary）](https://liukaiyang11.github.io/JEV_fengliu/glossary/): Structured definitions of JEV, GEV, Decision Head, Choice/Score/Noul, Calibration (ECE), System 1/2, Decision Harness, and 100+ terms across all 6 chapters (`DefinedTermSet` schema).
+- [全书六章完整纯文本合集（llms-full.txt）](https://liukaiyang11.github.io/JEV_fengliu/llms-full.txt): Complete clean Markdown of all 6 chapters (~171 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.

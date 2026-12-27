@@ -37,11 +37,17 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html JEV-Handbook.html robots.txt sitemap.xml llms.txt llms-full.txt og-cover.svg _site/
+          if [ -d "glossary" ]; then
+            cp -r glossary _site/
+          fi
           for dir in jev-chapter*; do
             if [ -d "$dir" ]; then
               mkdir -p "_site/$dir"
               cp "$dir"/*.html "_site/$dir/" 2>/dev/null || true
               cp "$dir"/jev-chapter*.md "_site/$dir/" 2>/dev/null || true
+              if [ -d "$dir/svg" ]; then
+                cp -r "$dir/svg" "_site/$dir/"
+              fi
             fi
           done
           touch _site/.nojekyll

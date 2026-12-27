@@ -5,6 +5,8 @@ JEV-Handbook.html (and synced root index.html), preserving 100% of content, 137 
 MathML formulas, 30 interactive labs, 30-scene library, 23-repo registry, and 68 quiz items.
 """
 
+import base64
+import hashlib
 import json
 import re
 import shutil
@@ -18,7 +20,14 @@ SHELL_PATH = ROOT / "templates" / "article_shell.html"
 PROFILE = json.loads((ROOT / "viz-profile.json").read_text(encoding="utf-8"))
 SITE_URL = "https://liukaiyang11.github.io/JEV_fengliu"
 REPO_URL = "https://github.com/liukaiyang11/JEV_fengliu"
+GITHUB_PROFILE_URL = "https://github.com/liukaiyang11"
 ZHIHU_URL = "https://www.zhihu.com/people/pi-pi-kai-9-84"
+AUTHOR_SCHEMA = {
+    "@type": "Person",
+    "name": "风柳骑士",
+    "url": ZHIHU_URL,
+    "sameAs": [GITHUB_PROFILE_URL, ZHIHU_URL, REPO_URL],
+}
 FAVICON_DATA_URI = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E"
     "%3Crect width='40' height='40' rx='8' fill='%23172B3A'/%3E"
@@ -38,6 +47,14 @@ CHAPTERS = [
         "file": "jev-chapter01.html",
         "md": "jev-chapter01.md",
         "quiz_total": 10,
+        "tldr": {
+            "def": "JEV / GEV 等类型化决策模型不是独立于深度学习之外的新算法，而是面向高频语义判断、单次前向计算与结构化概率输出的专用模型路线。",
+            "points": [
+                "决策与生成分离：通过 Choice / Score / Noul 类型化接口直接输出校准概率，避免 LLM 逐 Token 自回归的高延迟与格式漂移。",
+                "System 1 + System 2 协同：决策模型承担 80%+ 高频快速筛选与路由（System 1），仅把低置信度或复杂推理升级给 LLM（System 2）。",
+                "并非万能替代：确定性规则仍用代码/规则引擎，高维表格预测仍用 GBDT/XGBoost，语义判断与动态候选项评估才是 JEV 的主战场。",
+            ],
+        },
     },
     {
         "num": "02",
@@ -50,6 +67,14 @@ CHAPTERS = [
         "file": "jev-chapter02.html",
         "md": "jev-chapter02.md",
         "quiz_total": 12,
+        "tldr": {
+            "def": "开放权重 JEV 决策模型通常复用预训练 Transformer 主干，仅通过 Decision Template 序列化、轻量级 Decision Head（或受限词元投影）与校准训练实现低延迟决策。",
+            "points": [
+                "单次前向传播：把状态、判断标准与动态候选项编码进序列，在指定读取位抽取隐藏状态并映射到有限槽位（如 24 槽位），省去多步解码。",
+                "复合优化目标：离散选择用交叉熵 / KL 散度蒸馏教师分布，有序打分（Score）结合 RPS 损失，并以温度缩放降低 ECE 校准误差。",
+                "工程低门槛复用：通过共享主干 + LoRA 决策适配器或 vLLM 受限词元预测，可在同一服务中兼容普通生成与类型化决策双模式。",
+            ],
+        },
     },
     {
         "num": "03",
@@ -62,6 +87,14 @@ CHAPTERS = [
         "file": "jev-chapter03.html",
         "md": "jev-chapter03.md",
         "quiz_total": 14,
+        "tldr": {
+            "def": "决策模型选型不能只看标称参数量或单一准确率，必须综合激活参数计算量、显存带宽瓶颈、P95 延迟、ECE 概率校准与规模化 TCO 成本。",
+            "points": [
+                "MoE 显存陷阱：如 GEV-26B-A4B 虽仅激活 4B 参数，但部署仍需承载完整 26B 专家权重与运行时内存开销。",
+                "校准决定治理上限：高准确率不等于概率可信，未经校准的置信度无法安全驱动自动放行、拒答与人工复核阈值。",
+                "快慢分流收益公式：当 System 1 拦截率与延迟比满足 r < 1 - T1/T2 时，分层架构可在不牺牲质量的前提下显著压低单次决策成本。",
+            ],
+        },
     },
     {
         "num": "04",
@@ -74,6 +107,14 @@ CHAPTERS = [
         "file": "jev-chapter04.html",
         "md": "jev-chapter04.md",
         "quiz_total": 15,
+        "tldr": {
+            "def": "决策模型的商业落地对象不是笼统的“行业”，而是企业流程中高频、语义密集、可审计且对成本与延迟敏感的具体业务决策节点。",
+            "points": [
+                "四类高 ROI 场景：智能客服路由与质检、金融合规与风控初筛、内容安全与 GEO 质量审核、Agent 工具调用前的动作守卫（Guardrail）。",
+                "价值衡量框架：围绕单次调用成本降幅、人工复核率下降、误判损失控制与回本周期（Payback Period）量化 ROI。",
+                "从单点模型到决策单元：单独售卖模型 API 难以形成壁垒，必须沉淀为带策略阈值、证据留痕与反馈闭环的业务决策单元。",
+            ],
+        },
     },
     {
         "num": "05",
@@ -86,6 +127,14 @@ CHAPTERS = [
         "file": "jev-chapter05.html",
         "md": "jev-chapter05.md",
         "quiz_total": 17,
+        "tldr": {
+            "def": "全球决策模型生态已形成协议层、开放权重模型层、推理框架层与 Agent Harness 扩展层四层分工，工程落地应优先复用成熟开源资产而非从零造轮子。",
+            "points": [
+                "开放权重 ≠ 完全开源：选型前必须核验许可证、固定模型 revision，区分商业闭源 API（如 TypeSafe Jev）与开放权重实现（AutoTrust / Strands / Julia 1）。",
+                "本地验证优选轻量路线：个人 Mac 或单卡环境优先用 Julia 1 或 AWS Strands Decider 跑通统一协议与评测闭环。",
+                "插件化接入 Harness：以 DeepSeek Harness（Cordis）为例，通过 Tool / Service / Hook 三层扩展接入决策网关，避免侵入核心框架。",
+            ],
+        },
         "fallback_faq": [
             ("开源生态中哪些决策模型适合在个人 Mac 本地运行验证？", "轻量级模型如 Julia 1 与 AWS Strands Decider（含基于 Gemma 4 的 E2B 路线）适合在本地低显存或 Apple Silicon 环境下完成协议与接口验证。"),
             ("开源权重模型和完整开源项目有什么区别？", "开放权重（Open-Weights）通常仅公开推理权重与部分推理代码，不等同于公开完整训练数据、训练脚本与宽松商用许可证；工程选型前需核验具体 License 与 revision。"),
@@ -103,8 +152,61 @@ CHAPTERS = [
         "file": "jev-chapter06.html",
         "md": "jev-chapter06.md",
         "quiz_total": 15,
+        "tldr": {
+            "def": "Decision Harness 是把模型、统一协议、路由策略、权限治理、评测基准与 Trace 闭环组装为可运行软件系统的决策子系统工程。",
+            "points": [
+                "最小可运行闭环优先（V0.1）：先跑通 Unified Decision Schema → Decision Gateway → Model Adapter/Registry → Policy → 自动化测试，再逐步替换真实本地模型。",
+                "概率不能绕过权限：任何模型置信度都必须经过确定性 Policy 策略层校验，高风险动作强制走复核或阻断。",
+                "垂直业务 MVP 驱动演进：以 GEO 内容质检工作台作为首个端到端业务验证场景，用 Trace 与 Bad Case 持续驱动迭代。",
+            ],
+        },
     },
 ]
+
+
+def render_tldr_html(ch, seo_attr=""):
+    """Render a GEO-friendly Key Takeaways (TL;DR) summary card right below each chapter hero."""
+    tldr = ch.get("tldr")
+    if not tldr:
+        return ""
+    lis = "".join(f"<li>{E(pt)}</li>" for pt in tldr["points"])
+    attr = f' {seo_attr}' if seo_attr else ""
+    return (
+        f'<section class="tldr-box"{attr} aria-label="本章核心结论">'
+        f'<div class="tldr-kicker">TL;DR · 本章核心结论（第 {ch["num"]} 章 · {E(ch["short"])}）</div>'
+        f'<p class="tldr-def">{E(tldr["def"])}</p>'
+        f'<ul>{lis}</ul>'
+        f'</section>'
+    )
+
+
+def build_svg_hash_map(ch_dir: Path):
+    """Map SHA256 digest of each SVG file in jev-chapterXX/svg/ to its filename."""
+    out = {}
+    svg_dir = ch_dir / "svg"
+    if svg_dir.exists():
+        for sp in svg_dir.glob("*.svg"):
+            out[hashlib.sha256(sp.read_bytes()).hexdigest()] = sp.name
+    return out
+
+
+def externalize_svgs_in_soup(soup, svg_map: dict, rel_prefix: str):
+    """Replace inline base64 SVG data URIs with external static SVG paths + lazy loading (exact SHA256 match)."""
+    replaced = 0
+    for im in soup.select("figure img"):
+        src = im.get("src", "")
+        if src.startswith("data:image/svg+xml;base64,"):
+            try:
+                raw = base64.b64decode(src.split("base64,", 1)[1])
+                fname = svg_map.get(hashlib.sha256(raw).hexdigest())
+                if fname:
+                    im["src"] = f"{rel_prefix}{fname}"
+                    im["loading"] = "lazy"
+                    im["decoding"] = "async"
+                    replaced += 1
+            except Exception:
+                pass
+    return replaced
 
 
 def extract_chapter(ch):
@@ -116,6 +218,9 @@ def extract_chapter(ch):
 
     # Extract article inner contents
     article = soup.find("article")
+    # Clean any previously injected SEO/GEO nodes inside article (for idempotency)
+    for old in article.select('[data-seo-geo="1"]'):
+        old.decompose()
     # Pull out inline <style> inside article (EXTRA_CSS)
     extra_css_parts = []
     for st in list(article.find_all("style")):
@@ -137,6 +242,12 @@ def extract_chapter(ch):
     # Remove chapter-bar inside each chapter pane (since global top tab bar replaces it cleanly)
     for cb in list(article.select(".chapter-bar")):
         cb.decompose()
+
+    # Inject TL;DR Key Takeaways card right after .hero
+    hero_el = article.select_one(".hero")
+    tldr_html = render_tldr_html(ch)
+    if hero_el and tldr_html:
+        hero_el.insert_after(BeautifulSoup(tldr_html, "html.parser"))
 
     # Extract nav links & quick links from <nav>, prefixing href and data-parent
     nav = soup.find("nav")
@@ -331,9 +442,17 @@ def extract_chapter(ch):
                 prefixed = ", ".join(f"#pane-{num} {s.strip()}" for s in sels.split(","))
                 scoped_css_lines.append(f"{prefixed}{{{body}}}")
 
+    # Create both offline (base64 inline) and online (externalized SVG) article HTML
+    article_html_offline = article.decode_contents()
+    svg_map = build_svg_hash_map(ROOT / ch["dir"])
+    ext_cnt = externalize_svgs_in_soup(article, svg_map, f'{ch["dir"]}/svg/')
+    article_html_online = article.decode_contents()
+
     return {
         "num": num,
-        "article_html": article.decode_contents(),
+        "article_html": article_html_offline,
+        "article_html_online": article_html_online,
+        "svg_ext_cnt": ext_cnt,
         "nav_html": "\n".join(nav_links),
         "quick_html": "\n".join(quick_links),
         "css": "\n".join(scoped_css_lines),
@@ -345,18 +464,19 @@ def extract_chapter(ch):
 def build():
     extracted = [extract_chapter(ch) for ch in CHAPTERS]
 
-    # Build top centered 6-chapter pill tabs
+    # Build top centered 6-chapter pill tabs (real semantic <a href> links for GEO/SEO, progressive SPA in JS)
     tab_btns = []
     for i, ch in enumerate(CHAPTERS):
         active = " active" if i == 0 else ""
         tab_btns.append(
-            f'<button type="button" class="ch-pill{active}" data-switch="{ch["num"]}" '
-            f'aria-selected="{"true" if i == 0 else "false"}" title="{ch["num"]} {E(ch["short"])}">'
-            f'<b>{ch["num"]}</b><span>{E(ch["label"])}</span></button>'
+            f'<a class="ch-pill{active}" href="{ch["dir"]}/" data-switch="{ch["num"]}" '
+            f'aria-current="{"page" if i == 0 else "false"}" title="{ch["num"]} {E(ch["short"])}">'
+            f'<b>{ch["num"]}</b><span>{E(ch["label"])}</span></a>'
         )
 
-    # Build chapter panes with end-of-chapter open-source CTA & prev/next navigation
-    panes_html = []
+    # Build chapter panes (offline base64 + online externalized SVG) with end-of-chapter open-source CTA & prev/next navigation
+    panes_html_offline = []
+    panes_html_online = []
     nav_groups_html = []
     quick_groups_html = []
     all_search = []
@@ -386,9 +506,16 @@ def build():
             f'<button type="button" class="pager-btn primary" data-switch="{CHAPTERS[i+1]["num"]}">下一章：{CHAPTERS[i+1]["num"]} {E(CHAPTERS[i+1]["label"])} →</button>'
             if i < len(CHAPTERS) - 1 else '<span class="hint">🎉 全书六章（01–06）已全部完结</span>'
         )
-        panes_html.append(
+        panes_html_offline.append(
             f'<section class="ch-pane{active}" id="pane-{num}" data-ch="{num}">'
             f'{data["article_html"]}'
+            f'{oss_cta_html}'
+            f'<div class="chapter-pager">{prev_btn}{next_btn}</div>'
+            f'</section>'
+        )
+        panes_html_online.append(
+            f'<section class="ch-pane{active}" id="pane-{num}" data-ch="{num}">'
+            f'{data["article_html_online"]}'
             f'{oss_cta_html}'
             f'<div class="chapter-pager">{prev_btn}{next_btn}</div>'
             f'</section>'
@@ -446,6 +573,13 @@ nav a span{width:36px}
 html[data-theme="dark"] .global-prog{background:#141B24}
 .flash-hit{outline:2.5px solid var(--o);outline-offset:4px;border-radius:4px;animation:pulseHit 1.6s ease}
 @keyframes pulseHit{0%{background:var(--o-wash)}100%{background:transparent}}
+/* GEO TL;DR Key Takeaways Card */
+.tldr-box{margin:0 0 32px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--o);border-radius:6px;background:var(--wash)}
+.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o);text-transform:uppercase;margin-bottom:8px}
+.tldr-def{margin:0 0 10px!important;font-size:16px;font-weight:650;line-height:1.72;color:var(--n)}
+.tldr-box ul{margin:0!important;padding-left:1.3em;font-size:15px;line-height:1.75;color:var(--g)}
+.tldr-box li{margin:.3em 0}
+html[data-theme="dark"] .tldr-box{background:#141B24}
 /* End-of-chapter Open-Source Star Banner */
 .oss-cta{margin:46px 0 22px;padding:20px 24px;border:1px solid var(--line);border-radius:8px;background:var(--wash);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .oss-cta-text h3{margin:0 0 4px;font-size:17px;color:var(--n)}
@@ -552,7 +686,7 @@ function switchChapter(ch, targetId=null, pushHash=true){
   all('.ch-pill[data-switch]').forEach(b => {
     const on = b.dataset.switch === ch;
     b.classList.toggle('active', on);
-    b.setAttribute('aria-selected', String(on));
+    b.setAttribute('aria-current', on ? 'page' : 'false');
   });
   put('nav-ch-label', `章节目录（${ch}）`);
   menu(false);
@@ -571,7 +705,11 @@ function switchChapter(ch, targetId=null, pushHash=true){
   track();
 }
 
-all('[data-switch]').forEach(btn => btn.addEventListener('click', () => switchChapter(btn.dataset.switch)));
+all('[data-switch]').forEach(btn => btn.addEventListener('click', e => {
+  if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1) return;
+  e.preventDefault();
+  switchChapter(btn.dataset.switch);
+}));
 
 // Cross-chapter link interception
 document.addEventListener('click', e => {
@@ -794,8 +932,8 @@ function initFromHash(){
                 "inLanguage": "zh-CN",
                 "isAccessibleForFree": True,
                 "dateModified": today,
-                "author": {"@type": "Person", "name": "风柳骑士"},
-                "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization"},
+                "author": AUTHOR_SCHEMA,
+                "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization", "url": f"{SITE_URL}/"},
                 "image": f"{SITE_URL}/og-cover.svg",
                 "keywords": site_keywords,
                 "hasPart": [
@@ -908,7 +1046,7 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
   </aside>
   <main>
     <article>
-      {"".join(panes_html)}
+      __PANES_PLACEHOLDER__
     </article>
   </main>
 </div>
@@ -939,6 +1077,7 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
       <ul class="f-links">
         <li><a href="{REPO_URL}" target="_blank" rel="noopener">⭐ 给项目点个 Star</a></li>
         <li><a href="{REPO_URL}/issues" target="_blank" rel="noopener">🐛 提交勘误与建议（Issues）</a></li>
+        <li><a href="glossary/">📖 核心术语词典（Glossary）</a></li>
         <li><a href="JEV-Handbook.html">📥 离线单文件合订本 HTML</a></li>
         <li><a href="llms.txt">🤖 llms.txt（AI 站点索引）</a></li>
         <li><a href="llms-full.txt">📄 llms-full.txt（全书纯文本）</a></li>
@@ -995,12 +1134,19 @@ initFromHash();
 
     out_main = ROOT / "JEV-Handbook.html"
     out_idx = ROOT / "index.html"
-    out_main.write_text(full_html, encoding="utf-8")
-    out_idx.write_text(full_html, encoding="utf-8")
-    print(f"Built JEV-Handbook.html & index.html ({len(full_html):,} chars, {len(full_html)/1024/1024:.2f} MB, {len(all_search)} searchable headings)")
+    full_html_offline = full_html.replace("__PANES_PLACEHOLDER__", "".join(panes_html_offline))
+    full_html_online = full_html.replace("__PANES_PLACEHOLDER__", "".join(panes_html_online))
+    out_main.write_text(full_html_offline, encoding="utf-8")
+    out_idx.write_text(full_html_online, encoding="utf-8")
+    ext_total = sum(d["svg_ext_cnt"] for d in extracted)
+    print(
+        f"Built JEV-Handbook.html ({len(full_html_offline)/1024/1024:.2f} MB offline) "
+        f"& index.html ({len(full_html_online)/1024:.1f} KB online, {ext_total} externalized SVGs, {len(all_search)} search entries)"
+    )
 
-    # === SEO & GEO Artifacts + Standalone Chapter Enhancements ===
+    # === SEO & GEO Artifacts + Glossary + Standalone Chapter Enhancements ===
     generate_seo_geo_artifacts(today, site_desc)
+    generate_glossary_page(today, base_css, analytics_head_html)
     enhance_standalone_chapters(today, base_css, analytics_scripts)
 
 
@@ -1067,6 +1213,7 @@ Sitemap: {SITE_URL}/sitemap.xml
     # 3. sitemap.xml
     urls = [
         (f"{SITE_URL}/", "weekly", "1.0"),
+        (f"{SITE_URL}/glossary/", "weekly", "0.85"),
         (f"{SITE_URL}/llms.txt", "weekly", "0.8"),
         (f"{SITE_URL}/llms-full.txt", "weekly", "0.8"),
     ]
@@ -1111,8 +1258,9 @@ Sitemap: {SITE_URL}/sitemap.xml
 ## Chapters (Clean Markdown & Interactive HTML)
 {chr(10).join(ch_lines)}
 
-## Full Corpus
-- [全书六章完整纯文本合集（llms-full.txt）]({SITE_URL}/llms-full.txt): Complete clean Markdown of all 6 chapters (~300 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.
+## Glossary & Full Corpus
+- [核心术语定义词典（Glossary）]({SITE_URL}/glossary/): Structured definitions of JEV, GEV, Decision Head, Choice/Score/Noul, Calibration (ECE), System 1/2, Decision Harness, and 100+ terms across all 6 chapters (`DefinedTermSet` schema).
+- [全书六章完整纯文本合集（llms-full.txt）]({SITE_URL}/llms-full.txt): Complete clean Markdown of all 6 chapters (~171 KB, zero base64 SVG bloat), ideal for LLM ingestion and citation.
 """
     (ROOT / "llms.txt").write_text(llms_txt, encoding="utf-8")
 
@@ -1134,8 +1282,211 @@ Sitemap: {SITE_URL}/sitemap.xml
     print(f"Generated SEO & GEO files: og-cover.svg, robots.txt, sitemap.xml ({len(urls)} URLs), llms.txt, llms-full.txt ({len(llms_full)/1024:.1f} KB)")
 
 
+def generate_glossary_page(today: str, base_css: str, analytics_head_html: str):
+    """Extract glossary terms from all chapters and generate /glossary/index.html with DefinedTermSet JSON-LD."""
+    terms = []
+    seen = set()
+    for ch in CHAPTERS:
+        md_path = ROOT / ch["dir"] / ch["md"]
+        if not md_path.exists():
+            continue
+        txt = md_path.read_text(encoding="utf-8")
+        m = re.search(r"##\s+(?:[A-Z]\.|附录\s*A|C\s+)[^\n]*术语[^\n]*\n([\s\S]*?)(?:\n##\s+|\Z)", txt)
+        if not m:
+            continue
+        rows = [
+            l.strip()
+            for l in m.group(1).splitlines()
+            if l.strip().startswith("|") and not re.match(r"^\|\s*[-:]+", l.strip())
+        ]
+        for row in rows[1:]:
+            cols = [c.strip() for c in row.strip("|").split("|")]
+            if len(cols) < 2:
+                continue
+            raw_term = re.sub(r"\*\*|`", "", cols[0]).strip()
+            if not raw_term or raw_term.lower() in ("术语", "英文", "term", "缩写"):
+                continue
+            if len(cols) >= 3 and cols[2]:
+                cn_name = re.sub(r"\*\*|`", "", cols[1]).strip()
+                defn = re.sub(r"\*\*|`", "", cols[2]).strip()
+                display = f"{raw_term}（{cn_name}）" if cn_name and cn_name != raw_term else raw_term
+            else:
+                defn = re.sub(r"\*\*|`", "", cols[1]).strip()
+                display = raw_term
+            key = raw_term.lower()
+            if key in seen or not defn:
+                continue
+            seen.add(key)
+            slug = re.sub(r"[^a-z0-9]+", "-", key).strip("-") or f"term-{len(terms)+1}"
+            terms.append({
+                "id": slug,
+                "name": display,
+                "raw": raw_term,
+                "desc": defn,
+                "ch": ch["num"],
+                "ch_label": f'{ch["num"]} {ch["label"]}',
+                "ch_dir": ch["dir"],
+            })
+
+    glossary_url = f"{SITE_URL}/glossary/"
+    page_title = "核心术语词典（Glossary） · AI 决策模型深度研究 · 风柳骑士"
+    page_desc = (
+        f"AI 决策模型深度研究（JEV / GEV Handbook）全书 {len(terms)} 个核心术语标准定义词典："
+        "涵盖 Decision Model、Decision Head、Choice/Score/Noul、ECE 概率校准、System 1/2、Strands Decider 与 Decision Harness。"
+    )
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "AI 决策模型深度研究（合订本）", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": "核心术语词典", "item": glossary_url},
+                ],
+            },
+            {
+                "@type": "DefinedTermSet",
+                "@id": f"{glossary_url}#termset",
+                "name": "AI 决策模型深度研究核心术语词典（JEV / GEV Glossary）",
+                "description": page_desc,
+                "url": glossary_url,
+                "inLanguage": "zh-CN",
+                "dateModified": today,
+                "author": AUTHOR_SCHEMA,
+                "hasDefinedTerm": [
+                    {
+                        "@type": "DefinedTerm",
+                        "name": t["name"],
+                        "description": t["desc"],
+                        "url": f"{glossary_url}#{t['id']}",
+                        "inDefinedTermSet": f"{glossary_url}#termset",
+                    }
+                    for t in terms
+                ],
+            },
+        ],
+    }
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+
+    cards_html = "\n".join(
+        f'<article class="g-card" id="{E(t["id"])}" data-kw="{E((t["name"] + " " + t["desc"] + " " + t["ch_label"]).lower())}">'
+        f'<div class="g-head"><h2>{E(t["name"])}</h2>'
+        f'<a class="g-ch" href="../{t["ch_dir"]}/">第 {t["ch"]} 章 · {E(t["ch_label"].split()[-1])} ↗</a></div>'
+        f'<p>{E(t["desc"])}</p>'
+        f'</article>'
+        for t in terms
+    )
+
+    ch_nav_links = "".join(
+        f'<a class="ch-pill" href="../{ch["dir"]}/" title="{ch["num"]} {E(ch["short"])}"><b>{ch["num"]}</b><span>{E(ch["label"])}</span></a>'
+        for ch in CHAPTERS
+    )
+
+    glossary_html = f"""<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{page_title}</title>
+<meta name="description" content="{E(page_desc)}">
+<meta name="author" content="风柳骑士">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="{glossary_url}">
+<link rel="icon" type="image/svg+xml" href="{FAVICON_DATA_URI}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{E(page_title)}">
+<meta property="og:description" content="{E(page_desc)}">
+<meta property="og:url" content="{glossary_url}">
+<meta property="og:image" content="{SITE_URL}/og-cover.svg">
+<script type="application/ld+json">{ld_json}</script>
+{analytics_head_html}
+<script>
+try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch{{}}
+</script>
+<style>
+{base_css}
+:root{{--surface:#FFFFFF;--pill-bg:#EAE8E0}}
+html[data-theme="dark"]{{--surface:#161E28;--pill-bg:#161E28}}
+header{{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--p) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}}
+header>div{{height:auto;width:auto}}
+.header-inner{{width:min(1160px,94%);margin:auto;height:58px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}}
+.logo{{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:18px;white-space:nowrap}}
+.ch-center{{display:flex;justify-content:center;min-width:0;overflow-x:auto;scrollbar-width:none}}
+.ch-pills{{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--pill-bg);border:1px solid var(--line);border-radius:8px}}
+.ch-pill{{display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border-radius:6px;font-size:13px;font-weight:600;color:var(--g);white-space:nowrap}}
+.ch-pill:hover{{color:var(--n);background:var(--wash)}}
+.ch-pill b{{font:700 11.5px Arial}}
+.h-btn{{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 11px;border:1px solid var(--line);background:var(--wash);border-radius:6px;font-size:13px;font-weight:600;color:var(--n);white-space:nowrap}}
+.h-btn:hover{{border-color:var(--o);color:var(--o)}}
+.wrap{{width:min(1040px,92%);margin:36px auto 64px}}
+.g-hero{{padding-bottom:22px;border-bottom:2px solid var(--n);margin-bottom:24px}}
+.g-hero h1{{margin:10px 0 10px;font-size:clamp(28px,3.2vw,40px)}}
+.g-filter{{display:flex;align-items:center;gap:12px;margin:20px 0 24px}}
+.g-filter input{{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--n);font-size:15px}}
+.g-filter span{{font-size:13.5px;color:var(--g);white-space:nowrap}}
+.g-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}}
+.g-card{{padding:16px 18px;border:1px solid var(--line);border-top:3px solid var(--n);border-radius:6px;background:var(--surface)}}
+.g-card:hover{{border-top-color:var(--o)}}
+.g-head{{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}}
+.g-card h2{{margin:0;padding:0;border:0;font-size:16.5px;line-height:1.4;color:var(--n)}}
+.g-card h2:before{{display:none}}
+.g-ch{{font-size:11.5px;font-weight:650;padding:2px 7px;border-radius:4px;background:var(--o-wash);color:var(--o);white-space:nowrap;border:0}}
+.g-card p{{margin:0;font-size:14.5px;line-height:1.7;color:var(--g)}}
+html[data-theme="dark"] .g-card{{background:#141B24}}
+@media(max-width:760px){{.header-inner{{height:auto;padding:8px 0;grid-template-columns:1fr auto;row-gap:8px}}.ch-center{{grid-column:1/-1;justify-content:flex-start}}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="../" class="logo">
+      <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
+      <span>风柳骑士</span>
+    </a>
+    <div class="ch-center"><div class="ch-pills">{ch_nav_links}</div></div>
+    <div style="display:inline-flex;gap:8px">
+      <a class="h-btn" href="../">← 合订本</a>
+      <button type="button" id="g-theme" class="h-btn" aria-label="切换主题">🌙</button>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="g-hero">
+    <div class="series">AI 决策模型深度研究 · GLOSSARY</div>
+    <h1>核心术语定义词典（{len(terms)} 条）</h1>
+    <p class="sub">汇总《AI 决策模型深度研究（JEV / GEV Handbook）》全书六章核心概念与工程术语，支持关键词筛选与章节直达。</p>
+  </div>
+  <div class="g-filter">
+    <input id="g-q" type="search" placeholder="筛选术语（如 JEV / Decision Head / ECE / LoRA / Strands / Harness）…">
+    <span id="g-cnt">共 {len(terms)} 条术语</span>
+  </div>
+  <div class="g-grid" id="g-grid">
+{cards_html}
+  </div>
+</div>
+<script>
+const tBtn=document.getElementById('g-theme');
+function setT(m,s){{const d=m==='dark';document.documentElement.setAttribute('data-theme',d?'dark':'light');tBtn.textContent=d?'☀️':'🌙';if(s)try{{localStorage.setItem('jev-theme',d?'dark':'light')}}catch{{}}}}
+setT(document.documentElement.getAttribute('data-theme')||'light',false);
+tBtn.onclick=()=>setT(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark',true);
+const q=document.getElementById('g-q'), cards=[...document.querySelectorAll('.g-card')], cnt=document.getElementById('g-cnt');
+q.oninput=()=>{{
+  const kw=q.value.trim().toLowerCase();
+  let n=0;
+  cards.forEach(c=>{{const ok=!kw||c.dataset.kw.includes(kw);c.style.display=ok?'':'none';if(ok)n++;}});
+  cnt.textContent=`显示 ${{n}} / ${{cards.length}} 条术语`;
+}};
+</script>
+</body>
+</html>"""
+    g_dir = ROOT / "glossary"
+    g_dir.mkdir(exist_ok=True)
+    (g_dir / "index.html").write_text(glossary_html, encoding="utf-8")
+    print(f"Generated glossary/index.html ({len(terms)} DefinedTerm items, {len(glossary_html)/1024:.1f} KB)")
+
+
 def enhance_standalone_chapters(today: str, base_css: str, analytics_scripts=None):
-    """Idempotently inject SEO/GEO head tags, JSON-LD (TechArticle + FAQPage), dark theme, analytics, and home link into standalone chapter HTMLs."""
+    """Idempotently inject SEO/GEO head tags, JSON-LD (TechArticle + citation + FAQPage), TL;DR card, dark theme, analytics, and home link into standalone chapter HTMLs, and write SVG-externalized index.html."""
     # Extract dark theme rules from base_css
     dark_css_lines = [line for line in base_css.splitlines() if line.startswith('html[data-theme="dark"]') or line.startswith('body,header,aside')]
     dark_css = "\n".join(dark_css_lines) + """
@@ -1143,6 +1494,12 @@ math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Apple Symbo
 math annotation{display:none!important}
 math[display="block"]{display:block math!important;font-size:1.15em}
 math[display="inline"]{display:inline math!important}
+.tldr-box{margin:0 0 32px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--o);border-radius:6px;background:var(--wash)}
+.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o);text-transform:uppercase;margin-bottom:8px}
+.tldr-def{margin:0 0 10px!important;font-size:16px;font-weight:650;line-height:1.72;color:var(--n)}
+.tldr-box ul{margin:0!important;padding-left:1.3em;font-size:15px;line-height:1.75;color:var(--g)}
+.tldr-box li{margin:.3em 0}
+html[data-theme="dark"] .tldr-box{background:#141B24}
 .ch-util-bar{display:inline-flex;align-items:center;gap:8px}
 .ch-home-link,.ch-theme-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);background:var(--wash);border-radius:3px;font-size:13px;font-weight:600;color:var(--n);min-height:34px;white-space:nowrap}
 .ch-home-link:hover,.ch-theme-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
@@ -1194,9 +1551,44 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
             faqs = list(ch["fallback_faq"])
         total_faqs += len(faqs)
 
+        # Extract authoritative external citation URLs from article
+        citations = []
+        seen_cit = set()
+        for a in soup.select("article a[href^='http']"):
+            u = (a.get("href") or "").strip()
+            if not u or u in seen_cit or "liukaiyang11" in u or "zhihu.com/people/pi-pi-kai" in u:
+                continue
+            seen_cit.add(u)
+            citations.append(u)
+            if len(citations) >= 15:
+                break
+
+        # Inject TL;DR Key Takeaways card right after .hero
+        hero_el = soup.select_one("article .hero")
+        tldr_html = render_tldr_html(ch, seo_attr='data-seo-geo="1"')
+        if hero_el and tldr_html:
+            hero_el.insert_after(BeautifulSoup(tldr_html, "html.parser"))
+
         ch_url = f"{SITE_URL}/{ch['dir']}/"
         md_url = f"{SITE_URL}/{ch['dir']}/{ch['md']}"
         page_title = f"{ch['title']} · AI 决策模型深度研究 · 风柳骑士"
+
+        tech_article = {
+            "@type": "TechArticle",
+            "headline": ch["title"],
+            "description": ch["desc"],
+            "keywords": ch["keywords"],
+            "url": ch_url,
+            "inLanguage": "zh-CN",
+            "isAccessibleForFree": True,
+            "dateModified": today,
+            "author": AUTHOR_SCHEMA,
+            "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization", "url": f"{SITE_URL}/"},
+            "image": f"{SITE_URL}/og-cover.svg",
+            "isPartOf": {"@type": "Book", "name": "AI 决策模型深度研究（JEV / GEV Handbook）", "url": f"{SITE_URL}/"},
+        }
+        if citations:
+            tech_article["citation"] = citations
 
         graph = [
             {
@@ -1206,20 +1598,7 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
                     {"@type": "ListItem", "position": 2, "name": ch["title"], "item": ch_url},
                 ],
             },
-            {
-                "@type": "TechArticle",
-                "headline": ch["title"],
-                "description": ch["desc"],
-                "keywords": ch["keywords"],
-                "url": ch_url,
-                "inLanguage": "zh-CN",
-                "isAccessibleForFree": True,
-                "dateModified": today,
-                "author": {"@type": "Person", "name": "风柳骑士"},
-                "publisher": {"@type": "Organization", "name": "风柳骑士 · Knowledge Visualization"},
-                "image": f"{SITE_URL}/og-cover.svg",
-                "isPartOf": {"@type": "Book", "name": "AI 决策模型深度研究（JEV / GEV Handbook）", "url": f"{SITE_URL}/"},
-            },
+            tech_article,
         ]
         if faqs:
             graph.append(
@@ -1302,9 +1681,13 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
             sc.string = theme_toggle_js
             body.append(sc)
 
+        # Write offline single-file source (base64 intact) to jev-chapter0X.html
         ch_path.write_text(str(soup), encoding="utf-8")
-        shutil.copyfile(ch_path, ch_path.parent / "index.html")
-    print(f"Enhanced all 6 standalone chapter HTMLs (SEO/GEO meta, dark theme, {total_faqs} FAQPage items)")
+        # Write online SVG-externalized slim page to index.html
+        svg_map = build_svg_hash_map(ch_path.parent)
+        externalize_svgs_in_soup(soup, svg_map, "svg/")
+        (ch_path.parent / "index.html").write_text(str(soup), encoding="utf-8")
+    print(f"Enhanced all 6 standalone chapter HTMLs (SEO/GEO meta, TL;DR, citations, dark theme, slim index.html, {total_faqs} FAQPage items)")
 
 
 if __name__ == "__main__":
