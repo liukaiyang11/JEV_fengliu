@@ -1002,6 +1002,7 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
 {handbook_css}
 {chapter_css}
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 <header>
@@ -1435,6 +1436,7 @@ header>div{{height:auto;width:auto}}
 html[data-theme="dark"] .g-card{{background:#141B24}}
 @media(max-width:760px){{.header-inner{{height:auto;padding:8px 0;grid-template-columns:1fr auto;row-gap:8px}}.ch-center{{grid-column:1/-1;justify-content:flex-start}}}}
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body>
 <header>
