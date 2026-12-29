@@ -954,7 +954,7 @@ function initFromHash(){
     analytics_cfg = PROFILE.get("analytics") or {}
     analytics_scripts = []
     if analytics_cfg.get("vercount", True):
-        analytics_scripts.append('<script defer src="https://events.vercount.one/js"></script>')
+        analytics_scripts.append('<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>')
     if analytics_cfg.get("goatcounter_code"):
         gc = E(analytics_cfg["goatcounter_code"].strip())
         analytics_scripts.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
@@ -1088,7 +1088,7 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
   </div>
   <div class="footer-bottom">
     <span>© 2026 风柳骑士 · Knowledge Visualization · 完全开放知识可视化项目</span>
-    <span><span id="busuanzi_container_site_uv" style="display:none">访客 <b id="busuanzi_value_site_uv">-</b> · 阅读 <b id="busuanzi_value_site_pv">-</b> · </span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
+    <span><span id="busuanzi_container_site_uv" style="display:none">全站访客 <b id="busuanzi_value_site_uv">-</b> · 累计阅读 <b id="busuanzi_value_site_pv">-</b> · </span>最近更新：{today} · <a href="#top">返回顶部 ↑</a></span>
   </div>
 </footer>
 
