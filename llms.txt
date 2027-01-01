@@ -6,7 +6,7 @@
 - Repository: https://github.com/liukaiyang11/JEV_fengliu
 - Author / Brand: 风柳骑士 · Knowledge Visualization
 - License / Access: Completely open-access technical handbook & engineering code
-- Updated: 2026-12-27
+- Updated: 2027-01-01
 
 ## Core Topics
 - Typed Decision Models (JEV / GEV / TypeSafe Jev / AutoTrust JEV & GEV / Perplexity Decider / AWS Strands Decider / Cloudflare Clef)

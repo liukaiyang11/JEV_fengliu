@@ -5,6 +5,7 @@ JEV-Handbook.html (and synced root index.html), preserving 100% of content, 137 
 MathML formulas, 30 interactive labs, 30-scene library, 23-repo registry, and 68 quiz items.
 """
 
+import argparse
 import base64
 import hashlib
 import json
@@ -537,7 +538,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--p) 92
 header>div{height:auto;width:auto}
 .header-inner{width:min(1260px,95%);margin:auto;height:58px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px}
 .logo{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:18px;white-space:nowrap}
-.logo .badge{font:700 11px/1 Arial,"PingFang SC",sans-serif;letter-spacing:.6px;padding:4px 7px;border-radius:4px;background:var(--o-wash);color:var(--o);border:1px solid color-mix(in srgb,var(--o) 30%,transparent)}
+.logo .badge{font:700 11px/1 Arial,"PingFang SC",sans-serif;letter-spacing:.6px;padding:4px 7px;border-radius:4px;background:var(--o-wash);color:var(--o-text);border:1px solid color-mix(in srgb,var(--o) 30%,transparent)}
 .ch-center{display:flex;justify-content:center;min-width:0;overflow-x:auto;scrollbar-width:none}
 .ch-center::-webkit-scrollbar{display:none}
 .ch-pills{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--pill-bg);border:1px solid var(--line);border-radius:8px}
@@ -546,7 +547,7 @@ header>div{height:auto;width:auto}
 .ch-pill:hover{color:var(--n);background:var(--wash)}
 .ch-pill.active{background:var(--surface);color:var(--n);box-shadow:0 1px 3px rgba(23,43,58,.12);font-weight:700}
 html[data-theme="dark"] .ch-pill.active{background:#222D3C;box-shadow:0 1px 4px rgba(0,0,0,.45)}
-.ch-pill.active b{color:var(--o);opacity:1}
+.ch-pill.active b{color:var(--o-text);opacity:1}
 .header-actions{display:inline-flex;align-items:center;gap:8px}
 .h-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--line);background:var(--wash);border-radius:6px;font-size:13px;font-weight:600;color:var(--n);white-space:nowrap;transition:all .16s ease}
 .h-btn:hover{border-color:var(--o);color:var(--o);background:var(--o-wash)}
@@ -575,7 +576,7 @@ html[data-theme="dark"] .global-prog{background:#141B24}
 @keyframes pulseHit{0%{background:var(--o-wash)}100%{background:transparent}}
 /* GEO TL;DR Key Takeaways Card */
 .tldr-box{margin:0 0 32px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--o);border-radius:6px;background:var(--wash)}
-.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o);text-transform:uppercase;margin-bottom:8px}
+.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o-text);text-transform:uppercase;margin-bottom:8px}
 .tldr-def{margin:0 0 10px!important;font-size:16px;font-weight:650;line-height:1.72;color:var(--n)}
 .tldr-box ul{margin:0!important;padding-left:1.3em;font-size:15px;line-height:1.75;color:var(--g)}
 .tldr-box li{margin:.3em 0}
@@ -608,7 +609,7 @@ html[data-theme="dark"] .pager-btn.primary:hover{background:var(--o);border-colo
 .f-social{display:flex;gap:10px;flex-wrap:wrap}
 .f-social a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:5px;border:1px solid var(--line);background:var(--p);color:var(--n);float:none}
 .f-social a:hover{border-color:var(--o);color:var(--o)}
-.f-col h4{margin:0 0 12px;font-size:13.5px;letter-spacing:1.2px;color:var(--n)}
+.f-col-title{margin:0 0 12px;font-size:13.5px;font-weight:700;letter-spacing:1.2px;color:var(--n)}
 .f-links{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px;color:var(--g)}
 .f-links a{float:none;font-weight:500;border:0}
 .f-links a:hover{color:var(--o)}
@@ -633,7 +634,7 @@ html[data-theme="dark"] .sf-tab.active{background:var(--o);color:#0F141B}
 .search-item{display:block;width:100%;text-align:left;padding:11px 16px;border-bottom:1px solid var(--line);transition:background .12s}
 .search-item:hover,.search-item.kb-active{background:var(--o-wash)}
 .si-top{display:flex;align-items:center;gap:8px;margin-bottom:3px}
-.si-ch{font:700 11.5px Arial,"PingFang SC";color:var(--o)}
+.si-ch{font:700 11.5px Arial,"PingFang SC";color:var(--o-text)}
 .si-type{font-size:11px;font-weight:650;padding:1px 6px;border-radius:3px;background:var(--wash);border:1px solid var(--line);color:var(--g)}
 .si-title{font-size:14.5px;font-weight:650;color:var(--n);line-height:1.45}
 .si-snippet{font-size:13px;color:var(--g);line-height:1.55;margin-top:2px}
@@ -843,7 +844,7 @@ function updateKbHighlight(){
     if(i === kbIdx) el.scrollIntoView({block:'nearest'});
   });
 }
-function openSearch(){ renderSearch(); searchDlg.showModal(); searchInp.focus(); }
+function openSearch(){ renderSearch(); searchDlg.showModal(); searchInp.focus(); trackEvent('search_open', { page: 'handbook', ch: currentCh }); }
 $('open-search').onclick = openSearch;
 $('close-search').onclick = () => searchDlg.close();
 searchDlg.addEventListener('click', e => { if(e.target === searchDlg) searchDlg.close(); });
@@ -892,6 +893,32 @@ if(themeBtn){
     applyTheme(cur === 'dark' ? 'light' : 'dark', true);
   });
 }
+
+// Umami Custom Event Telemetry (silent no-op when offline or blocked)
+function trackEvent(name, data){
+  try{
+    if(window.umami && typeof window.umami.track === 'function'){
+      window.umami.track(name, data || {});
+    }
+  }catch{}
+}
+const _trackedTools = new WeakSet();
+document.addEventListener('input', e => {
+  const box = e.target.closest && e.target.closest('.tool, .lab, .quiz, .experiment');
+  if(box && !_trackedTools.has(box)){
+    _trackedTools.add(box);
+    trackEvent('interactive_tool_use', { page: 'handbook', ch: currentCh, tool: box.id || box.className });
+  }
+}, {passive:true});
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href^="http"]');
+  if(a){
+    try{
+      const host = new URL(a.href).host;
+      if(host !== location.host) trackEvent('outbound_click', { host, page: 'handbook', ch: currentCh });
+    }catch{}
+  }
+});
 
 // Restore initial chapter from URL hash (#ch02 or #c03-lab-4)
 function initFromHash(){
@@ -958,6 +985,9 @@ function initFromHash(){
     if analytics_cfg.get("goatcounter_code"):
         gc = E(analytics_cfg["goatcounter_code"].strip())
         analytics_scripts.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
+    if analytics_cfg.get("umami_website_id"):
+        um = E(analytics_cfg["umami_website_id"].strip())
+        analytics_scripts.append(f'<script defer src="https://cloud.umami.is/script.js" data-website-id="{um}"></script>')
     if analytics_cfg.get("cloudflare_beacon_token"):
         cf = E(analytics_cfg["cloudflare_beacon_token"].strip())
         analytics_scripts.append(f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{cf}"}}\'></script>')
@@ -1002,7 +1032,6 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
 {handbook_css}
 {chapter_css}
 </style>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body id="top">
 <header>
@@ -1013,9 +1042,9 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
       <span class="badge">JEV 手册</span>
     </a>
     <div class="ch-center">
-      <div class="ch-pills" role="tablist" aria-label="六章切换">
+      <nav class="ch-pills" aria-label="六章切换">
         {"".join(tab_btns)}
-      </div>
+      </nav>
     </div>
     <div class="header-actions">
       <button type="button" id="open-search" class="h-btn" aria-label="全书全文检索"><span aria-hidden="true">🔍</span><span class="lbl">全书检索</span><kbd>⌘K</kbd></button>
@@ -1068,13 +1097,13 @@ try{{const t=localStorage.getItem('jev-theme');if(t==='dark'||t==='light')docume
       </div>
     </div>
     <div class="f-col">
-      <h4>全书独立章节</h4>
+      <div class="f-col-title">全书独立章节</div>
       <ul class="f-links">
 {footer_ch_lis}
       </ul>
     </div>
     <div class="f-col">
-      <h4>开源社区与 AI 索引</h4>
+      <div class="f-col-title">开源社区与 AI 索引</div>
       <ul class="f-links">
         <li><a href="{REPO_URL}" target="_blank" rel="noopener">⭐ 给项目点个 Star</a></li>
         <li><a href="{REPO_URL}/issues" target="_blank" rel="noopener">🐛 提交勘误与建议（Issues）</a></li>
@@ -1292,7 +1321,7 @@ def generate_glossary_page(today: str, base_css: str, analytics_head_html: str):
         if not md_path.exists():
             continue
         txt = md_path.read_text(encoding="utf-8")
-        m = re.search(r"##\s+(?:[A-Z]\.|附录\s*A|C\s+)[^\n]*术语[^\n]*\n([\s\S]*?)(?:\n##\s+|\Z)", txt)
+        m = re.search(r"##\s+(?:[A-Z]\.|附录\s*A|C\s+)[^\n]*术语[^\n]*\n([\s\S]*?)(?:\n###?\s+|\Z)", txt)
         if not m:
             continue
         rows = [
@@ -1306,6 +1335,8 @@ def generate_glossary_page(today: str, base_css: str, analytics_head_html: str):
                 continue
             raw_term = re.sub(r"\*\*|`", "", cols[0]).strip()
             if not raw_term or raw_term.lower() in ("术语", "英文", "term", "缩写"):
+                continue
+            if re.match(r"^R\d+-", raw_term) or "http://" in row or "https://" in row:
                 continue
             if len(cols) >= 3 and cols[2]:
                 cn_name = re.sub(r"\*\*|`", "", cols[1]).strip()
@@ -1422,21 +1453,20 @@ header>div{{height:auto;width:auto}}
 .wrap{{width:min(1040px,92%);margin:36px auto 64px}}
 .g-hero{{padding-bottom:22px;border-bottom:2px solid var(--n);margin-bottom:24px}}
 .g-hero h1{{margin:10px 0 10px;font-size:clamp(28px,3.2vw,40px)}}
-.g-filter{{display:flex;align-items:center;gap:12px;margin:20px 0 24px}}
-.g-filter input{{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--n);font-size:15px}}
+.g-filter{{display:flex;align-items:center;gap:12px;margin:20px 0 24px;flex-wrap:wrap}}
+.g-filter input{{flex:1;min-width:200px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--n);font-size:15px}}
 .g-filter span{{font-size:13.5px;color:var(--g);white-space:nowrap}}
-.g-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}}
-.g-card{{padding:16px 18px;border:1px solid var(--line);border-top:3px solid var(--n);border-radius:6px;background:var(--surface)}}
+.g-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}}
+.g-card{{min-width:0;overflow-wrap:anywhere;padding:16px 18px;border:1px solid var(--line);border-top:3px solid var(--n);border-radius:6px;background:var(--surface)}}
 .g-card:hover{{border-top-color:var(--o)}}
-.g-head{{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}}
-.g-card h2{{margin:0;padding:0;border:0;font-size:16.5px;line-height:1.4;color:var(--n)}}
+.g-head{{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px;flex-wrap:wrap}}
+.g-card h2{{margin:0;padding:0;border:0;font-size:16.5px;line-height:1.4;color:var(--n);min-width:0;overflow-wrap:anywhere}}
 .g-card h2:before{{display:none}}
-.g-ch{{font-size:11.5px;font-weight:650;padding:2px 7px;border-radius:4px;background:var(--o-wash);color:var(--o);white-space:nowrap;border:0}}
+.g-ch{{font-size:11.5px;font-weight:650;padding:2px 7px;border-radius:4px;background:var(--o-wash);color:var(--o-text);white-space:nowrap;border:0}}
 .g-card p{{margin:0;font-size:14.5px;line-height:1.7;color:var(--g)}}
 html[data-theme="dark"] .g-card{{background:#141B24}}
-@media(max-width:760px){{.header-inner{{height:auto;padding:8px 0;grid-template-columns:1fr auto;row-gap:8px}}.ch-center{{grid-column:1/-1;justify-content:flex-start}}}}
+@media(max-width:760px){{.header-inner{{height:auto;padding:8px 0;grid-template-columns:1fr auto;row-gap:8px}}.ch-center{{grid-column:1/-1;justify-content:flex-start;max-width:100%}}.g-grid{{grid-template-columns:1fr}}}}
 </style>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="4739bb56-d008-425f-abae-aae7c1d1e5f0"></script>
 </head>
 <body>
 <header>
@@ -1445,14 +1475,14 @@ html[data-theme="dark"] .g-card{{background:#141B24}}
       <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z"/><path fill="var(--o)" d="M17 28H32L24 38Z"/></svg>
       <span>风柳骑士</span>
     </a>
-    <div class="ch-center"><div class="ch-pills">{ch_nav_links}</div></div>
+    <div class="ch-center"><nav class="ch-pills" aria-label="六章切换">{ch_nav_links}</nav></div>
     <div style="display:inline-flex;gap:8px">
       <a class="h-btn" href="../">← 合订本</a>
       <button type="button" id="g-theme" class="h-btn" aria-label="切换主题">🌙</button>
     </div>
   </div>
 </header>
-<div class="wrap">
+<main class="wrap">
   <div class="g-hero">
     <div class="series">AI 决策模型深度研究 · GLOSSARY</div>
     <h1>核心术语定义词典（{len(terms)} 条）</h1>
@@ -1465,7 +1495,7 @@ html[data-theme="dark"] .g-card{{background:#141B24}}
   <div class="g-grid" id="g-grid">
 {cards_html}
   </div>
-</div>
+</main>
 <script>
 const tBtn=document.getElementById('g-theme');
 function setT(m,s){{const d=m==='dark';document.documentElement.setAttribute('data-theme',d?'dark':'light');tBtn.textContent=d?'☀️':'🌙';if(s)try{{localStorage.setItem('jev-theme',d?'dark':'light')}}catch{{}}}}
@@ -1497,7 +1527,7 @@ math annotation{display:none!important}
 math[display="block"]{display:block math!important;font-size:1.15em}
 math[display="inline"]{display:inline math!important}
 .tldr-box{margin:0 0 32px;padding:18px 22px;border:1px solid var(--line);border-left:5px solid var(--o);border-radius:6px;background:var(--wash)}
-.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o);text-transform:uppercase;margin-bottom:8px}
+.tldr-kicker{font-size:12.5px;font-weight:700;letter-spacing:.8px;color:var(--o-text);text-transform:uppercase;margin-bottom:8px}
 .tldr-def{margin:0 0 10px!important;font-size:16px;font-weight:650;line-height:1.72;color:var(--n)}
 .tldr-box ul{margin:0!important;padding-left:1.3em;font-size:15px;line-height:1.75;color:var(--g)}
 .tldr-box li{margin:.3em 0}
@@ -1692,5 +1722,55 @@ html[data-theme="dark"] .ch-home-link,html[data-theme="dark"] .ch-theme-btn{back
     print(f"Enhanced all 6 standalone chapter HTMLs (SEO/GEO meta, TL;DR, citations, dark theme, slim index.html, {total_faqs} FAQPage items)")
 
 
+def generate_edge_headers():
+    """Generate Cloudflare Pages _headers (ignored by GitHub Pages, active on Cloudflare Pages edge)."""
+    headers_txt = """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/*/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/*/*/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+"""
+    (ROOT / "_headers").write_text(headers_txt, encoding="utf-8")
+
+
+def assemble_site(out_dir: Path):
+    """Assemble clean static deployment bundle (for GitHub Pages _site/ or Cloudflare Pages dist/)."""
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for fname in ["index.html", "JEV-Handbook.html", "robots.txt", "sitemap.xml", "llms.txt", "llms-full.txt", "og-cover.svg", "_headers"]:
+        src = ROOT / fname
+        if src.exists():
+            shutil.copyfile(src, out_dir / fname)
+    if (ROOT / "glossary").exists():
+        shutil.copytree(ROOT / "glossary", out_dir / "glossary")
+    for ch in CHAPTERS:
+        src_d = ROOT / ch["dir"]
+        dst_d = out_dir / ch["dir"]
+        dst_d.mkdir(parents=True, exist_ok=True)
+        for fname in ["index.html", ch["file"], ch["md"]]:
+            sf = src_d / fname
+            if sf.exists():
+                shutil.copyfile(sf, dst_d / fname)
+        if (src_d / "svg").exists():
+            shutil.copytree(src_d / "svg", dst_d / "svg")
+    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    print(f"Assembled static deployment bundle -> {out_dir}")
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Build JEV Handbook, SEO/GEO artifacts, and optional static bundle.")
+    parser.add_argument("--out", help="Assemble clean static bundle into this directory (e.g. _site or dist)")
+    args = parser.parse_args()
     build()
+    generate_edge_headers()
+    if args.out:
+        assemble_site(Path(args.out))

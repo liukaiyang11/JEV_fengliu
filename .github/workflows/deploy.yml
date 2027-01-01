@@ -30,27 +30,19 @@ jobs:
       - name: Install build dependencies
         run: pip install beautifulsoup4
 
-      - name: Build JEV Handbook
-        run: python3 build_handbook.py
+      - name: Build JEV Handbook & assemble static site
+        run: python3 build_handbook.py --out _site
 
-      - name: Assemble static site artifact
+      - name: Set up Node.js for Playwright smoke test
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Playwright runtime smoke test
         run: |
-          mkdir -p _site
-          cp index.html JEV-Handbook.html robots.txt sitemap.xml llms.txt llms-full.txt og-cover.svg _site/
-          if [ -d "glossary" ]; then
-            cp -r glossary _site/
-          fi
-          for dir in jev-chapter*; do
-            if [ -d "$dir" ]; then
-              mkdir -p "_site/$dir"
-              cp "$dir"/*.html "_site/$dir/" 2>/dev/null || true
-              cp "$dir"/jev-chapter*.md "_site/$dir/" 2>/dev/null || true
-              if [ -d "$dir/svg" ]; then
-                cp -r "$dir/svg" "_site/$dir/"
-              fi
-            fi
-          done
-          touch _site/.nojekyll
+          mkdir -p /tmp/pw-smoke
+          npm install --prefix /tmp/pw-smoke --no-audit --no-fund playwright-core
+          NODE_PATH=/tmp/pw-smoke/node_modules node scripts/smoke_test.mjs _site
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -5,6 +5,9 @@ __pycache__/
 .pytest_cache/
 *.tmp
 *.zip
+dist/
+_site/
+docs/体检报告/
 
 # AI drafting, QA, and internal process artifacts (kept locally only)
 交付与验收说明.md
@@ -19,5 +22,6 @@ jev-chapter03/research/
 research-debt.json
 jev-chapter*/png/
 
-# Local Zhihu publishing workspace (never pushed to GitHub)
+# Local Zhihu & X (Twitter) publishing workspaces (never pushed to GitHub)
 zhihu/
+x/

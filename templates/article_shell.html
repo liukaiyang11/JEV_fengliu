@@ -6,8 +6,8 @@
 <title>{{PAGE_TITLE}} · 风柳骑士</title>
 <style>
 *{box-sizing:border-box}
-:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;color-scheme:light;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums}
-html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
+:root{--n:#172B3A;--p:#F5F4EF;--o:#D96C37;--o-text:#B54D1E;--g:#56616C;--line:#172b3a33;--wash:#172b3a08;--o-wash:#d96c3714;color-scheme:light;font:16px/1.8 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--n);background:var(--p);scroll-padding-top:86px;font-variant-numeric:tabular-nums;overflow-x:clip}
+html[data-theme="dark"]{--n:#E8E6DF;--p:#0F141B;--o:#E8824D;--o-text:#F29A6B;--g:#98A4B3;--line:rgba(232,230,223,.15);--wash:rgba(232,230,223,.048);--o-wash:rgba(232,130,77,.15);color-scheme:dark}
 html[data-theme="dark"] body,html[data-theme="dark"] header,html[data-theme="dark"] aside{background:var(--p);color:var(--n)}
 html[data-theme="dark"] th{background:#1B2533;color:#F2F0E9;border-bottom:2px solid var(--o)}
 html[data-theme="dark"] tr:nth-child(even){background:rgba(232,230,223,.035)}
@@ -219,8 +219,9 @@ footer a{float:right;font-weight:600;border:0}
   .sub{font-size:16px}
   h2{font-size:23px;margin:54px 0 20px;padding-top:20px}
   h3,h4{font-size:19.5px;margin-top:28px}
+  .tbl{max-width:100%!important;overflow-x:auto!important}
   .tbl:before{content:"左右滑动查看表格";font-size:13px;color:var(--g)}
-  table{min-width:540px;font-size:14.5px}
+  table{min-width:0!important;max-width:100%!important;font-size:14.5px}
   .tool,.lab,.quiz{padding:18px 14px;font-size:15px}
   .tool .sc{grid-template-columns:1fr auto auto}
   .tool .sc input{grid-row:2;grid-column:1/-1}
